@@ -141,5 +141,27 @@
 		<string id="BB_135" text="L'opacité maximale que les icônes de boost au-dessus de la tête des troupes peuvent atteindre à distance moyenne. Les icônes continuent de s'estomper de très près ou de très loin, quel que soit ce réglage ; le réduire les rend globalement plus transparentes. [Défaut : 1.00]" />
 		<string id="BB_136" text="Activer les icônes de boost" />
 		<string id="BB_137" text="Affiche des icônes au-dessus de la tête des troupes en bataille lorsqu'elles ont un boost actif. Désactivez pour masquer complètement toutes les icônes de boost. [Défaut : activé]" />
+		<string id="BB_138" text="Boosts de départ" />
+		<string id="BB_139" text="Utilisations max par boost" />
+		<string id="BB_140" text="Troupes affectées" />
+		<string id="BB_141" text="Durée du boost" />
+		<string id="BB_142" text="Temps de recharge du boost" />
+		<string id="BB_143" text="+{MIN}% – +{MAX}%" />
+		<string id="BB_144" text="+{GAIN} de moral" />
+		<string id="BB_145" text="+{AMOUNT} PV / {INTERVAL}s" />
+		<string id="BB_146" text="{PCT}%" />
+		<string id="BB_147" text="{SECONDS}s" />
+		<string id="BB_148" text="Utilisations de boost accordées au début de la bataille selon l'âge et la Générosité." />
+		<string id="BB_149" text="Âge {AGE} : {BASE}" />
+		<string id="BB_150" text="{TRAIT} {LEVEL} : {EFFECT}" />
+		<string id="BB_151" text="Nombre maximal d'utilisations d'un seul type de boost que ce héros peut conserver dans une bataille." />
+		<string id="BB_152" text="Commandement {VALUE} : {BASE}" />
+		<string id="BB_153" text="Part des suivants qui reçoivent les boosts de ce héros, selon le Commandement ({VALUE}/{MAX})." />
+		<string id="BB_154" text="Durée des boosts de ce héros. Base : {BASE}s." />
+		<string id="BB_155" text="Temps avant que le même type de boost soit à nouveau prêt. Base : {BASE}s." />
+		<string id="BB_156" text="Effet sur les troupes, de non entraînées (compétence de troupe 0) à élite (compétence de troupe {MAXSKILL}). Le Commandement pèse 30%, la compétence propre de la troupe 70%." />
+		<string id="BB_157" text="Aucune influence de trait." />
+		<string id="BB_158" text="Valeur exacte — basée sur le Commandement et le Charme ({CHARM}) de ce héros." />
+		<string id="BB_159" text="Valeur exacte — basée sur le Commandement et la Médecine ({MEDICINE}) de ce héros. Soigne toutes les {INTERVAL}s tant que le boost est actif." />
 	</strings>
 </base>

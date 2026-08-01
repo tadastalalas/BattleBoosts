@@ -141,5 +141,27 @@
         <string id="BB_135" text="The highest opacity the boost icons above troops' heads can reach at medium distance. Icons still fade out when very close or very far away regardless of this setting; lowering it makes them more transparent overall. [Default: 1.00]" />
         <string id="BB_136" text="Enable Boost Icons" />
         <string id="BB_137" text="Shows icons above troops' heads in battle when they have an active boost. Disable to hide all boost icons entirely. [Default: enabled]" />
+        <string id="BB_138" text="Starting Boosts" />
+        <string id="BB_139" text="Max Uses per Boost" />
+        <string id="BB_140" text="Troops Affected" />
+        <string id="BB_141" text="Boost Duration" />
+        <string id="BB_142" text="Boost Cooldown" />
+        <string id="BB_143" text="+{MIN}% – +{MAX}%" />
+        <string id="BB_144" text="+{GAIN} morale" />
+        <string id="BB_145" text="+{AMOUNT} HP / {INTERVAL}s" />
+        <string id="BB_146" text="{PCT}%" />
+        <string id="BB_147" text="{SECONDS}s" />
+        <string id="BB_148" text="Boost uses granted when a battle starts, based on age and Generosity." />
+        <string id="BB_149" text="Age {AGE}: {BASE}" />
+        <string id="BB_150" text="{TRAIT} {LEVEL}: {EFFECT}" />
+        <string id="BB_151" text="Most uses of a single boost type this hero can hold in one battle." />
+        <string id="BB_152" text="Leadership {VALUE}: {BASE}" />
+        <string id="BB_153" text="Share of followers that receive this hero's boosts, based on Leadership ({VALUE}/{MAX})." />
+        <string id="BB_154" text="How long this hero's boosts last. Base: {BASE}s." />
+        <string id="BB_155" text="Time before the same boost type is ready again. Base: {BASE}s." />
+        <string id="BB_156" text="Effect on troops, from untrained (troop skill 0) to elite (troop skill {MAXSKILL}). Leadership weighs 30%, the troop's own skill 70%." />
+        <string id="BB_157" text="No trait influence." />
+        <string id="BB_158" text="Exact value — based on this hero's Leadership and Charm ({CHARM})." />
+        <string id="BB_159" text="Exact value — based on this hero's Leadership and Medicine ({MEDICINE}). Heals every {INTERVAL}s while the boost is active." />
     </strings>
 </base>

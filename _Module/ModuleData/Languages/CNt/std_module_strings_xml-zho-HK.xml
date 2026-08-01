@@ -141,5 +141,27 @@
         <string id="BB_135" text="隊伍頭頂顯示的增益圖示在中等距離下可達到的最大不透明度。無論此設定如何，圖示在極近或極遠處仍會變淡；調低此值會讓圖示整體更透明。[預設: 1.00]" />
         <string id="BB_136" text="啟用增益圖示" />
         <string id="BB_137" text="當部隊擁有生效中的增益時，在戰鬥中於其頭頂顯示圖示。停用可完全隱藏所有增益圖示。[預設: 啟用]" />
+        <string id="BB_138" text="開戰初始增益" />
+        <string id="BB_139" text="每種增益最大次數" />
+        <string id="BB_140" text="受影響部隊比例" />
+        <string id="BB_141" text="增益持續時間" />
+        <string id="BB_142" text="增益冷卻時間" />
+        <string id="BB_143" text="+{MIN}% – +{MAX}%" />
+        <string id="BB_144" text="+{GAIN} 士氣" />
+        <string id="BB_145" text="+{AMOUNT} HP / {INTERVAL}秒" />
+        <string id="BB_146" text="{PCT}%" />
+        <string id="BB_147" text="{SECONDS}秒" />
+        <string id="BB_148" text="戰鬥開始時根據年齡與慷慨特質獲得的增益使用次數。" />
+        <string id="BB_149" text="年齡 {AGE}: {BASE}" />
+        <string id="BB_150" text="{TRAIT} {LEVEL}: {EFFECT}" />
+        <string id="BB_151" text="該英雄在一場戰鬥中可持有的單一增益類型最大使用次數。" />
+        <string id="BB_152" text="統御 {VALUE}: {BASE}" />
+        <string id="BB_153" text="根據統御（{VALUE}/{MAX}）決定可獲得該英雄增益的追隨者比例。" />
+        <string id="BB_154" text="該英雄增益持續多久。基礎值：{BASE}秒。" />
+        <string id="BB_155" text="同一種增益再次可用前所需時間。基礎值：{BASE}秒。" />
+        <string id="BB_156" text="對部隊的效果範圍：從未訓練（部隊技能0）到精銳（部隊技能{MAXSKILL}）。統御佔30%，部隊自身技能佔70%。" />
+        <string id="BB_157" text="無特質影響。" />
+        <string id="BB_158" text="精確數值——基於該英雄的統御與魅力（{CHARM}）。" />
+        <string id="BB_159" text="精確數值——基於該英雄的統御與醫術（{MEDICINE}）。增益生效期間每{INTERVAL}秒治療一次。" />
     </strings>
 </base>

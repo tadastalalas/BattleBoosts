@@ -9,60 +9,73 @@ using MathF = TaleWorlds.Library.MathF;
 
 namespace BattleBoosts.Boosts
 {
+    internal enum TraitKind { Valor, Calculating, Honor, Generosity, Mercy }
+    internal readonly record struct TraitContribution(TraitKind Kind, int Level, float Fraction);
+    
     internal static class BoostHelper
     {
-        private const float LeadershipWeight = 0.3f;
-        private const float TroopSkillWeight = 0.7f;
+        internal const float LeadershipWeight = 0.3f;
+        internal const float TroopSkillWeight = 0.7f;
 
         public static float CalculateBoostMultiplier(Agent leader, Agent troop, BoostType boostType, MCMSettings settings, TraitProfile traits)
-{
-    int leadershipValue = leader.GetEffectiveLeaderSkillValue(DefaultSkills.Leadership);
-    int troopSkillValue = GetTroopSkillValue(leader, troop, boostType);
+        {
+            int leadershipValue = leader.GetEffectiveLeaderSkillValue(DefaultSkills.Leadership);
+            int troopSkillValue = GetTroopSkillValue(leader, troop, boostType);
 
-    float leadershipFactor = MathF.Min(leadershipValue / (float)settings.SkillLevelForMaximumBoost, 1f);
-    float troopSkillFactor = MathF.Min(troopSkillValue / (float)settings.SkillLevelForMaximumBoost, 1f);
-    float weightedFactor = LeadershipWeight * leadershipFactor + TroopSkillWeight * troopSkillFactor;
+            float leadershipFactor = MathF.Min(leadershipValue / (float)settings.SkillLevelForMaximumBoost, 1f);
+            float troopSkillFactor = MathF.Min(troopSkillValue / (float)settings.SkillLevelForMaximumBoost, 1f);
+            float weightedFactor = LeadershipWeight * leadershipFactor + TroopSkillWeight * troopSkillFactor;
 
-    float traitFraction = GetPowerTraitFraction(boostType, traits, settings.TraitInfluenceStrength, troop == leader);
-    float effectiveMaxBonus = MathF.Clamp(settings.MaxBoostBonusMultiplier * (1f + traitFraction), 0f, 3f);
-    return 1f + effectiveMaxBonus * weightedFactor;
-}
+            float traitFraction = GetPowerTraitFraction(boostType, traits, settings.TraitInfluenceStrength, troop == leader);
+            float effectiveMaxBonus = MathF.Clamp(settings.MaxBoostBonusMultiplier * (1f + traitFraction), 0f, 3f);
+            return 1f + effectiveMaxBonus * weightedFactor;
+        }
 
-private static float GetPowerTraitFraction(BoostType boostType, TraitProfile traits, int strength, bool isSelf)
-{
-    float fraction = 0f;
+        internal static float GetPowerTraitFraction(BoostType boostType, TraitProfile traits, int strength, bool isSelf, List<TraitContribution>? breakdown = null)
+        {
+            float fraction = 0f;
 
-    if (IsCombatBoost(boostType))
-    {
-        float valor = TraitInfluence.SignedFraction(traits.Valor, strength);
-        if (boostType == BoostType.DefenceBoost && valor < 0f) valor = 0f; // Cautious fully recovers Defence
-        fraction += valor;
-    }
+            if (IsCombatBoost(boostType))
+            {
+                float valor = TraitInfluence.SignedFraction(traits.Valor, strength);
+                if (boostType == BoostType.DefenceBoost && valor < 0f) valor = 0f; // Cautious fully recovers Defence
+                fraction += Contribute(TraitKind.Valor, traits.Valor, valor, breakdown);
+            }
 
-    if (boostType == BoostType.AttackDamageBoost)
-        fraction += TraitInfluence.Rider(traits.Honor, strength) + TraitInfluence.Rider(traits.Mercy, strength);
+            if (boostType == BoostType.AttackDamageBoost)
+            {
+                fraction += Contribute(TraitKind.Honor, traits.Honor, TraitInfluence.Rider(traits.Honor, strength), breakdown);
+                fraction += Contribute(TraitKind.Mercy, traits.Mercy, TraitInfluence.Rider(traits.Mercy, strength), breakdown);
+            }
 
-    if (boostType is BoostType.AttackSpeedBoost or BoostType.MovementSpeedBoost)
-        fraction += TraitInfluence.Rider(traits.Calculating, strength);
+            if (boostType is BoostType.AttackSpeedBoost or BoostType.MovementSpeedBoost)
+                fraction += Contribute(TraitKind.Calculating, traits.Calculating, TraitInfluence.Rider(traits.Calculating, strength), breakdown);
 
-    if (isSelf)
-        fraction += TraitInfluence.Rider(traits.Generosity, strength);
+            if (isSelf)
+                fraction += Contribute(TraitKind.Generosity, traits.Generosity, TraitInfluence.Rider(traits.Generosity, strength), breakdown);
 
-    float cap = GetPowerCap(boostType, strength, isSelf);
-    return MathF.Clamp(fraction, -cap, cap);
-}
+            float cap = GetPowerCap(boostType, strength, isSelf);
+            return MathF.Clamp(fraction, -cap, cap);
+        }
 
-private static bool IsCombatBoost(BoostType boostType) =>
-    boostType is BoostType.AttackDamageBoost or BoostType.AttackSpeedBoost or BoostType.MovementSpeedBoost or BoostType.DefenceBoost;
+        private static float Contribute(TraitKind kind, int level, float fraction, List<TraitContribution>? breakdown)
+        {
+            if (fraction != 0f)
+                breakdown?.Add(new TraitContribution(kind, level, fraction));
+            return fraction;
+        }
 
-private static float GetPowerCap(BoostType boostType, int strength, bool isSelf)
-{
-    if (boostType is BoostType.AttackSpeedBoost or BoostType.MovementSpeedBoost)
-        return TraitInfluence.NormalCap(strength);
-    return boostType == BoostType.AttackDamageBoost || isSelf
-        ? TraitInfluence.OverdriveCap(strength)
-        : TraitInfluence.NormalCap(strength);
-}
+        private static bool IsCombatBoost(BoostType boostType) =>
+            boostType is BoostType.AttackDamageBoost or BoostType.AttackSpeedBoost or BoostType.MovementSpeedBoost or BoostType.DefenceBoost;
+
+        private static float GetPowerCap(BoostType boostType, int strength, bool isSelf)
+        {
+            if (boostType is BoostType.AttackSpeedBoost or BoostType.MovementSpeedBoost)
+                return TraitInfluence.NormalCap(strength);
+            return boostType == BoostType.AttackDamageBoost || isSelf
+                ? TraitInfluence.OverdriveCap(strength)
+                : TraitInfluence.NormalCap(strength);
+        }
 
         private static int GetTroopSkillValue(Agent leader, Agent troop, BoostType boostType) => boostType switch
         {

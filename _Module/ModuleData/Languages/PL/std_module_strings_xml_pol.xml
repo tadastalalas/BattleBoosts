@@ -141,5 +141,27 @@
 		<string id="BB_135" text="Maksymalne krycie, jakie mogą osiągnąć ikony wzmocnień nad głowami oddziałów w średniej odległości. Ikony i tak przygasają z bliska i z daleka, niezależnie od tego ustawienia; zmniejszenie tej wartości czyni je ogólnie bardziej przezroczystymi. [Domyślnie: 1.00]" />
 		<string id="BB_136" text="Włącz ikony wzmocnień" />
 		<string id="BB_137" text="Wyświetla ikony nad głowami oddziałów w bitwie, gdy mają aktywne wzmocnienie. Wyłącz, aby całkowicie ukryć wszystkie ikony wzmocnień. [Domyślnie: włączone]" />
+		<string id="BB_138" text="Początkowe wzmocnienia" />
+		<string id="BB_139" text="Maks. użyć na wzmocnienie" />
+		<string id="BB_140" text="Objęte oddziały" />
+		<string id="BB_141" text="Czas trwania wzmocnienia" />
+		<string id="BB_142" text="Czas odnowienia wzmocnienia" />
+		<string id="BB_143" text="+{MIN}% – +{MAX}%" />
+		<string id="BB_144" text="+{GAIN} morale" />
+		<string id="BB_145" text="+{AMOUNT} HP / {INTERVAL}s" />
+		<string id="BB_146" text="{PCT}%" />
+		<string id="BB_147" text="{SECONDS}s" />
+		<string id="BB_148" text="Użycia wzmocnień przyznawane na początku bitwy na podstawie wieku i Cechy Szczodrości." />
+		<string id="BB_149" text="Wiek {AGE}: {BASE}" />
+		<string id="BB_150" text="{TRAIT} {LEVEL}: {EFFECT}" />
+		<string id="BB_151" text="Maksymalna liczba użyć jednego typu wzmocnienia, jaką ten bohater może mieć w jednej bitwie." />
+		<string id="BB_152" text="Dowodzenie {VALUE}: {BASE}" />
+		<string id="BB_153" text="Udział podwładnych otrzymujących wzmocnienia tego bohatera, na podstawie Dowodzenia ({VALUE}/{MAX})." />
+		<string id="BB_154" text="Jak długo trwają wzmocnienia tego bohatera. Bazowo: {BASE}s." />
+		<string id="BB_155" text="Czas do ponownej gotowości tego samego typu wzmocnienia. Bazowo: {BASE}s." />
+		<string id="BB_156" text="Wpływ na oddziały: od niewyszkolonych (umiejętność oddziału 0) do elitarnych (umiejętność oddziału {MAXSKILL}). Dowodzenie waży 30%, własna umiejętność oddziału 70%." />
+		<string id="BB_157" text="Brak wpływu cech." />
+		<string id="BB_158" text="Dokładna wartość — na podstawie Dowodzenia i Uroku ({CHARM}) tego bohatera." />
+		<string id="BB_159" text="Dokładna wartość — na podstawie Dowodzenia i Medycyny ({MEDICINE}) tego bohatera. Leczy co {INTERVAL}s, gdy wzmocnienie jest aktywne." />
 	</strings>
 </base>

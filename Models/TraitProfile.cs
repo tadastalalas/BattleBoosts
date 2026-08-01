@@ -10,17 +10,17 @@ namespace BattleBoosts.Models
     {
         public static readonly TraitProfile Neutral = new(0, 0, 0, 0, 0);
 
-        public static TraitProfile Create(Agent leader)
-        {
-            if (Campaign.Current == null || leader.Character is not CharacterObject character)
-                return Neutral;
+        public static TraitProfile Create(Agent leader) =>
+            Campaign.Current == null || leader.Character is not CharacterObject character ? Neutral : FromCharacter(character);
 
-            return new TraitProfile(
-                character.GetTraitLevel(DefaultTraits.Valor),
-                character.GetTraitLevel(DefaultTraits.Calculating),
-                character.GetTraitLevel(DefaultTraits.Honor),
-                character.GetTraitLevel(DefaultTraits.Generosity),
-                character.GetTraitLevel(DefaultTraits.Mercy));
-        }
+        public static TraitProfile Create(Hero hero) =>
+            hero.CharacterObject is CharacterObject character ? FromCharacter(character) : Neutral;
+
+        private static TraitProfile FromCharacter(CharacterObject character) => new(
+            character.GetTraitLevel(DefaultTraits.Valor),
+            character.GetTraitLevel(DefaultTraits.Calculating),
+            character.GetTraitLevel(DefaultTraits.Honor),
+            character.GetTraitLevel(DefaultTraits.Generosity),
+            character.GetTraitLevel(DefaultTraits.Mercy));
     }
 }

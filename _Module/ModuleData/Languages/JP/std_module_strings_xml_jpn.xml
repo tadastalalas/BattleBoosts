@@ -141,5 +141,27 @@
         <string id="BB_135" text="部隊の頭上に表示されるブーストアイコンが中距離で到達できる最大の不透明度です。この設定に関わらず、非常に近い場合や遠い場合にはアイコンは引き続き薄くなります。この値を下げると、アイコン全体がより透明になります。[デフォルト: 1.00]" />
         <string id="BB_136" text="ブーストアイコンを有効化" />
         <string id="BB_137" text="アクティブなブーストがある場合、戦闘で部隊の頭上にアイコンを表示します。すべてのブーストアイコンを完全に非表示にするには無効にしてください。[デフォルト: 有効]" />
+        <string id="BB_138" text="初期ブースト" />
+        <string id="BB_139" text="ブーストごとの最大使用回数" />
+        <string id="BB_140" text="効果を受ける兵の割合" />
+        <string id="BB_141" text="ブースト持続時間" />
+        <string id="BB_142" text="ブースト再使用時間" />
+        <string id="BB_143" text="+{MIN}% – +{MAX}%" />
+        <string id="BB_144" text="士気 +{GAIN}" />
+        <string id="BB_145" text="+{AMOUNT} HP / {INTERVAL}秒" />
+        <string id="BB_146" text="{PCT}%" />
+        <string id="BB_147" text="{SECONDS}秒" />
+        <string id="BB_148" text="戦闘開始時に、年齢と寛大さに基づいて付与されるブースト使用回数。" />
+        <string id="BB_149" text="年齢 {AGE}: {BASE}" />
+        <string id="BB_150" text="{TRAIT} {LEVEL}: {EFFECT}" />
+        <string id="BB_151" text="この英雄が1戦闘で保持できる、単一ブースト種別の最大使用回数。" />
+        <string id="BB_152" text="統率 {VALUE}: {BASE}" />
+        <string id="BB_153" text="この英雄のブーストを受ける従者の割合（統率に依存: {VALUE}/{MAX}）。" />
+        <string id="BB_154" text="この英雄のブースト持続時間。基本値: {BASE}秒。" />
+        <string id="BB_155" text="同じブースト種別が再び使用可能になるまでの時間。基本値: {BASE}秒。" />
+        <string id="BB_156" text="兵への効果（未熟: 兵スキル0 ～ 精鋭: 兵スキル{MAXSKILL}）。統率30%、兵自身のスキル70%で計算。" />
+        <string id="BB_157" text="特性の影響なし。" />
+        <string id="BB_158" text="正確な値 — この英雄の統率と魅力（{CHARM}）に基づく。" />
+        <string id="BB_159" text="正確な値 — この英雄の統率と医術（{MEDICINE}）に基づく。ブースト中は{INTERVAL}秒ごとに回復。" />
     </strings>
 </base>
