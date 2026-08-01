@@ -1,0 +1,22 @@
+﻿<Prefab>
+    <Window>
+        <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+            <Children>
+                <Widget DataSource="{Icons}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+                    <ItemTemplate>
+                        <Widget DataSource="{.}" IsVisible="@IsVisible" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed"
+                                SuggestedWidth="@IconSize" SuggestedHeight="@IconSize" HorizontalAlignment="Left" VerticalAlignment="Top"
+                                ScaledPositionXOffset="@PositionX" ScaledPositionYOffset="@PositionY">
+                            <Children>
+                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                        Sprite="@Sprite" Color="#E0E0E0FF" AlphaFactor="@Opacity" IsVisible="@IsAlly" />
+                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                        Sprite="@Sprite" Color="#FF3B3BFF" AlphaFactor="@Opacity" IsVisible="@IsEnemy" />
+                            </Children>
+                        </Widget>
+                    </ItemTemplate>
+                </Widget>
+            </Children>
+        </Widget>
+    </Window>
+</Prefab>

@@ -1,0 +1,145 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+    <tags>
+        <tag language="English" />
+    </tags>
+    <strings>
+        <string id="BB_001" text="Battle Boosts" />
+        <string id="BB_002" text="Selected Cheer Boost: {BOOST}" />
+        <string id="BB_003" text="Only an Army General or Formation Captain can use boosts." />
+        <string id="BB_004" text="A boost is already active — wait for it to expire. ({BOOST}, {SECONDS}s left)" />
+        <string id="BB_005" text="Conditions not met or no uses remaining for this boost." />
+        <string id="BB_006" text="You slew an enemy hero and gained a bonus {BOOST} boost!" />
+        <string id="BB_007" text="{LEADER} slew a hero and rallied every boost — trouble is coming!" />
+        <string id="BB_008" text="{LEADER} boosted {PRONOUN} {GROUP} with the {BOOST} boost." />
+        <string id="BB_009" text="his" />
+        <string id="BB_010" text="her" />
+        <string id="BB_011" text="army" />
+        <string id="BB_012" text="platoon" />
+        <string id="BB_013" text="Attack Damage" />
+        <string id="BB_014" text="Attack Speed" />
+        <string id="BB_015" text="Defence" />
+        <string id="BB_016" text="Movement Speed" />
+        <string id="BB_017" text="Morale" />
+        <string id="BB_018" text="Health Regeneration" />
+        <string id="BB_019" text="Main settings" />
+        <string id="BB_020" text="AI Boosting" />
+        <string id="BB_021" text="Personality (Traits)" />
+        <string id="BB_022" text="Boost Benefits" />
+        <string id="BB_023" text="Boost Conditions: General" />
+        <string id="BB_024" text="Boost Conditions: Attack Damage, Attack Speed &amp; Defence" />
+        <string id="BB_025" text="Boost Conditions: Movement Speed" />
+        <string id="BB_026" text="Boost Conditions: Morale" />
+        <string id="BB_027" text="Boost Conditions: Health Regeneration" />
+        <string id="BB_028" text="Boost Refills" />
+        <string id="BB_029" text="Formation Captain Assignment" />
+        <string id="BB_030" text="Technical settings" />
+        <string id="BB_031" text="Enable This Modification" />
+        <string id="BB_032" text="Toggle this modification. [Default: enabled]" />
+        <string id="BB_033" text="Boost Key" />
+        <string id="BB_034" text="Key to press to boost troops in battle. If this value is not set correctly, it will default to V. [Default: V]" />
+        <string id="BB_035" text="Cycle Boost Key" />
+        <string id="BB_036" text="Key to press to cycle through available boosts. If this value is not set correctly, it will default to B. [Default: B]" />
+        <string id="BB_037" text="Boost Duration" />
+        <string id="BB_038" text="How long the selected boost should last, in seconds. Applies to both AI and player boosts. Lengthened or shortened by the leader's Calculating trait. [Default: 30.0]" />
+        <string id="BB_039" text="Show Selected Boost Message" />
+        <string id="BB_040" text="Shows an on-screen message announcing the selected boost when you cycle through them with the Cycle Boost Key. [Default: enabled]" />
+        <string id="BB_041" text="Boost Cooldown" />
+        <string id="BB_042" text="How long a leader must wait before using a boost again, in seconds. Applies to both AI and player, shortened by the leader's Honor trait. [Default: 60.0]" />
+        <string id="BB_043" text="Enable AI Boosting" />
+        <string id="BB_044" text="Allows AI lords as generals and captains to boost their troops in battle. [Default: true]" />
+        <string id="BB_045" text="Announce Friendly Boosts" />
+        <string id="BB_046" text="Shows a battle message when a friendly Army General or Formation Captain boosts their troops. [Default: enabled]" />
+        <string id="BB_047" text="Announce Enemy Boosts" />
+        <string id="BB_048" text="Shows a battle message when an enemy Army General or Formation Captain boosts their troops. [Default: disabled]" />
+        <string id="BB_049" text="AI Boost Decision Chance" />
+        <string id="BB_050" text="Chance an AI leader actually acts when a boost's conditions are met during a decision check. [Default: 0.40]" />
+        <string id="BB_051" text="Trait Influence Strength" />
+        <string id="BB_052" text="How strongly a leader's personality traits shape their boost benefits — applies equally to AI and the player. Positive: Valor powers combat boosts, Calculating extends duration (and AI reliability), Honor shortens cooldown, Generosity adds uses, Mercy raises healing/morale ceilings. Negative traits pay those prices but gain an edge: Devious/Cruel lords deal extra boosted damage, Impulsive lords swing and move faster, Cautious lords keep Defence and heal more, Closefisted lords empower themselves. 0 = Off, 1 = Subtle (±15%), 2 = Moderate (±30%), 3 = Strong (±50%). Has no effect in Custom Battles, where no character traits exist. [Default: 2]" />
+        <string id="BB_053" text="Maximum Morale Gain" />
+        <string id="BB_054" text="The maximum morale gain for troops when boosting. Applies to both AI and player, before being scaled by the leader's Mercy trait. [Default: 25]" />
+        <string id="BB_055" text="Health Regeneration Amount" />
+        <string id="BB_056" text="How much health is restored per regeneration tick. Applies to both AI and player, before being scaled by the leader's Mercy trait. [Default: 2.0]" />
+        <string id="BB_057" text="Health Regeneration Interval" />
+        <string id="BB_058" text="Seconds between each health regeneration tick. Capped to Boost Duration so at least one tick always occurs. Applies to both AI and player. [Default: 5.0]" />
+        <string id="BB_059" text="Maximum Boost Bonus Multiplier" />
+        <string id="BB_060" text="Scales how powerful all boosts become at full skill — the bonus added on top of the base strength. Applies to Attack Damage, Attack Speed, Defence, Movement Speed, Morale, and Health Regeneration boosts, for both AI and player. Raised or lowered further by the leader's personality traits. E.g. 1.00 = up to +100% at max skill, 0.50 = up to +50%. [Default: 1.00]" />
+        <string id="BB_061" text="Skill Level for Maximum Boost" />
+        <string id="BB_062" text="The Leadership/skill level at which maximum boost strength and follower coverage is achieved. Applies to both AI and player. [Default: 300]" />
+        <string id="BB_063" text="Enemy Distance (Infantry)" />
+        <string id="BB_064" text="The biggest infantry formation must be this close (or closer) to its nearest enemy formation for the Attack Damage, Attack Speed and Defence Boosts to become available. AI decision-making only. [Default: 20]" />
+        <string id="BB_065" text="Enemy Distance (Cavalry)" />
+        <string id="BB_066" text="Same as above, for the biggest cavalry formation. AI decision-making only. [Default: 50]" />
+        <string id="BB_067" text="Enemy Distance (Archers)" />
+        <string id="BB_068" text="Same as above, for any archer formation. Also requires archers to exceed the ratio below. AI decision-making only. [Default: 150]" />
+        <string id="BB_069" text="Enemy Distance (Mounted Archers)" />
+        <string id="BB_070" text="Same as above, for any mounted archer formation. Also requires mounted archers to exceed the ratio below. AI decision-making only. [Default: 150]" />
+        <string id="BB_071" text="Ranged Troop Ratio" />
+        <string id="BB_072" text="Archers must exceed this fraction of the army's total troops for the archer distance check above to apply. General only, AI decision-making only. [Default: 0.40]" />
+        <string id="BB_073" text="Mounted Archer Troop Ratio" />
+        <string id="BB_074" text="Mounted archers must exceed this fraction of the army's total troops for the mounted archer distance check above to apply. General only, AI decision-making only. [Default: 0.30]" />
+        <string id="BB_075" text="Minimum Enemy Distance (Infantry)" />
+        <string id="BB_076" text="Enemies closer than this to the biggest infantry formation are already in contact, so Movement Speed Boost won't trigger. AI decision-making only. [Default: 50]" />
+        <string id="BB_077" text="Enemy Radius (Infantry)" />
+        <string id="BB_078" text="Maximum distance the nearest enemy formation can be from the biggest infantry formation for Movement Speed Boost to become available. AI decision-making only. [Default: 200]" />
+        <string id="BB_079" text="Minimum Enemy Distance (Cavalry)" />
+        <string id="BB_080" text="Same as above, for the biggest cavalry formation. AI decision-making only. [Default: 50]" />
+        <string id="BB_081" text="Enemy Radius (Cavalry)" />
+        <string id="BB_082" text="Same as above, for the biggest cavalry formation. AI decision-making only. [Default: 200]" />
+        <string id="BB_083" text="Minimum Enemy Distance (Archers)" />
+        <string id="BB_084" text="Same as above, for any archer formation. AI decision-making only. [Default: 30]" />
+        <string id="BB_085" text="Enemy Radius (Archers)" />
+        <string id="BB_086" text="Same as above, for any archer formation. AI decision-making only. [Default: 200]" />
+        <string id="BB_087" text="Minimum Enemy Distance (Mounted Archers)" />
+        <string id="BB_088" text="Same as above, for any mounted archer formation. AI decision-making only. [Default: 50]" />
+        <string id="BB_089" text="Enemy Radius (Mounted Archers)" />
+        <string id="BB_090" text="Same as above, for any mounted archer formation. AI decision-making only. [Default: 300]" />
+        <string id="BB_091" text="Morale Threshold" />
+        <string id="BB_092" text="Morale at or below which Morale Boost becomes available — army average for the general, own-formation average for captains. AI decision-making only. [Default: 60]" />
+        <string id="BB_093" text="General Safe Distance" />
+        <string id="BB_094" text="For the general: every formation except mounted archers must be at least this far from its nearest enemy formation for Morale Boost to be considered safe. AI decision-making only. [Default: 50]" />
+        <string id="BB_095" text="Captain Safe Distance (Infantry)" />
+        <string id="BB_096" text="For captains: an infantry formation must be at least this far from its nearest enemy formation for Morale Boost to be considered safe. AI decision-making only. [Default: 100]" />
+        <string id="BB_097" text="Captain Safe Distance (Cavalry)" />
+        <string id="BB_098" text="Same as above, for a cavalry formation. AI decision-making only. [Default: 100]" />
+        <string id="BB_099" text="Captain Safe Distance (Archers)" />
+        <string id="BB_100" text="Same as above, for an archer formation. AI decision-making only. [Default: 100]" />
+        <string id="BB_101" text="Captain Safe Distance (Mounted Archers)" />
+        <string id="BB_102" text="Same as above, for a mounted archer formation. AI decision-making only. [Default: 50]" />
+        <string id="BB_103" text="Wounded Troop Ratio" />
+        <string id="BB_104" text="Fraction of a formation's troops that must be below full health for Health Regeneration Boost to become available. AI decision-making only. [Default: 0.20]" />
+        <string id="BB_105" text="Minimum Safe Distance (Infantry)" />
+        <string id="BB_106" text="The biggest infantry formation's nearest enemy formation (excluding mounted archers) must be at least this far away for Health Regeneration Boost to become available. AI decision-making only. [Default: 150]" />
+        <string id="BB_107" text="Minimum Safe Distance (Cavalry)" />
+        <string id="BB_108" text="Same as above, for a cavalry formation. AI decision-making only. [Default: 100]" />
+        <string id="BB_109" text="Minimum Safe Distance (Archers)" />
+        <string id="BB_110" text="Same as above, for an archer formation. AI decision-making only. [Default: 150]" />
+        <string id="BB_111" text="Minimum Safe Distance (Mounted Archers)" />
+        <string id="BB_112" text="Same as above, for a mounted archer formation. AI decision-making only. [Default: 100]" />
+        <string id="BB_113" text="Enable Boost Refills on Kill" />
+        <string id="BB_114" text="Killing enemies in battle refills bonus boost uses for leaders. Applies to both AI and player. [Default: enabled]" />
+        <string id="BB_115" text="Kills Required for AI Refill" />
+        <string id="BB_116" text="Regular kills an AI leader needs to refill 1 random boost use. AI only. [Default: 1]" />
+        <string id="BB_117" text="Kills Required for Player Refill" />
+        <string id="BB_118" text="Regular kills the player needs to refill 1 random boost use. Player only. [Default: 5]" />
+        <string id="BB_119" text="Max Uses Per Boost" />
+        <string id="BB_120" text="The maximum number of uses a leader can hold for any single boost type, before being scaled by Leadership skill and the leader's Generosity trait. Applies to both AI and player. [Default: 5]" />
+        <string id="BB_121" text="Announce AI Hero-Kill Refill" />
+        <string id="BB_122" text="Shows a warning message when an AI leader kills an enemy hero and refills every boost. AI only. [Default: enabled]" />
+        <string id="BB_123" text="Adopt Immersive Battlefields Captains" />
+        <string id="BB_124" text="If Immersive Battlefields is detected, adopt the captain it privately tracks for each formation as the real Formation Captain, so our boost system can recognize them. [Default: enabled]" />
+        <string id="BB_125" text="Assign Fallback Formation Captains" />
+        <string id="BB_126" text="If Immersive Battlefields is not present, assign our own formation captains to formations that lack one (prefers heroes, falls back to the highest-level troop). [Default: enabled]" />
+        <string id="BB_127" text="Logging for debugging" />
+        <string id="BB_128" text="Logging for debugging. [Default: disabled]" />
+        <string id="BB_129" text="Log for Player Only" />
+        <string id="BB_130" text="If logging is enabled, this will only show logs for boosts initiated by the player. [Default: disabled]" />
+        <string id="BB_131" text="Infinite Boosts (Debug)" />
+        <string id="BB_132" text="Captains, generals, and the player never run out of boost uses or cooldowns. For testing only, not intended for normal play. [Default: disabled]" />
+        <string id="BB_133" text="Boost Icons" />
+        <string id="BB_134" text="Maximum Icon Opacity" />
+        <string id="BB_135" text="The highest opacity the boost icons above troops' heads can reach at medium distance. Icons still fade out when very close or very far away regardless of this setting; lowering it makes them more transparent overall. [Default: 1.00]" />
+        <string id="BB_136" text="Enable Boost Icons" />
+        <string id="BB_137" text="Shows icons above troops' heads in battle when they have an active boost. Disable to hide all boost icons entirely. [Default: enabled]" />
+    </strings>
+</base>

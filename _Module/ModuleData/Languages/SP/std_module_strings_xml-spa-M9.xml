@@ -1,0 +1,145 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Español (LA)" />
+	</tags>
+	<strings>
+		<string id="BB_001" text="Mejoras de batalla" />
+		<string id="BB_002" text="Mejora de arenga seleccionada: {BOOST}" />
+		<string id="BB_003" text="Solo un general del ejército o un capitán de formación puede usar las mejoras." />
+		<string id="BB_004" text="Ya hay una mejora activa — espera a que expire. ({BOOST}, quedan {SECONDS}s)" />
+		<string id="BB_005" text="Condiciones no cumplidas o sin usos restantes para esta mejora." />
+		<string id="BB_006" text="¡Has matado a un héroe enemigo y ganado una mejora extra de {BOOST}!" />
+		<string id="BB_007" text="¡{LEADER} ha matado a un héroe y recargado todas sus mejoras — se avecinan problemas!" />
+		<string id="BB_008" text="{LEADER} reforzó {PRONOUN} {GROUP} con la mejora {BOOST}." />
+		<string id="BB_009" text="su" />
+		<string id="BB_010" text="su" />
+		<string id="BB_011" text="ejército" />
+		<string id="BB_012" text="pelotón" />
+		<string id="BB_013" text="Daño de ataque" />
+		<string id="BB_014" text="Velocidad de ataque" />
+		<string id="BB_015" text="Defensa" />
+		<string id="BB_016" text="Velocidad de movimiento" />
+		<string id="BB_017" text="Moral" />
+		<string id="BB_018" text="Regeneración de salud" />
+		<string id="BB_019" text="Configuración principal" />
+		<string id="BB_020" text="Mejoras de la IA" />
+		<string id="BB_021" text="Personalidad (rasgos)" />
+		<string id="BB_022" text="Beneficios de las mejoras" />
+		<string id="BB_023" text="Condiciones de las mejoras: general" />
+		<string id="BB_024" text="Condiciones de las mejoras: daño de ataque, velocidad de ataque y defensa" />
+		<string id="BB_025" text="Condiciones de las mejoras: velocidad de movimiento" />
+		<string id="BB_026" text="Condiciones de las mejoras: moral" />
+		<string id="BB_027" text="Condiciones de las mejoras: regeneración de salud" />
+		<string id="BB_028" text="Recargas de mejoras" />
+		<string id="BB_029" text="Asignación de capitanes de formación" />
+		<string id="BB_030" text="Configuración técnica" />
+		<string id="BB_031" text="Activar esta modificación" />
+		<string id="BB_032" text="Activa o desactiva esta modificación. [Por defecto: activado]" />
+		<string id="BB_033" text="Tecla de mejora" />
+		<string id="BB_034" text="Tecla para reforzar a las tropas en batalla. Si el valor no es correcto, se usará V por defecto. [Por defecto: V]" />
+		<string id="BB_035" text="Tecla de cambio de mejora" />
+		<string id="BB_036" text="Tecla para alternar entre las mejoras disponibles. Si el valor no es correcto, se usará B por defecto. [Por defecto: B]" />
+		<string id="BB_037" text="Duración de la mejora" />
+		<string id="BB_038" text="Cuánto dura la mejora seleccionada, en segundos. Se aplica a las mejoras de la IA y del jugador. Alargada o acortada por el rasgo Calculador del líder. [Por defecto: 30.0]" />
+		<string id="BB_039" text="Mostrar mensaje de mejora seleccionada" />
+		<string id="BB_040" text="Muestra un mensaje en pantalla anunciando la mejora seleccionada al alternar con la tecla de cambio de mejora. [Por defecto: activado]" />
+		<string id="BB_041" text="Tiempo de recarga de la mejora" />
+		<string id="BB_042" text="Cuánto debe esperar un líder antes de volver a usar una mejora, en segundos. Se aplica a la IA y al jugador, acortado por el rasgo Honor del líder. [Por defecto: 60.0]" />
+		<string id="BB_043" text="Activar mejoras de la IA" />
+		<string id="BB_044" text="Permite que los señores de la IA, como generales y capitanes, refuercen a sus tropas en batalla. [Por defecto: activado]" />
+		<string id="BB_045" text="Anunciar mejoras aliadas" />
+		<string id="BB_046" text="Muestra un mensaje de batalla cuando un general del ejército o capitán de formación aliado refuerza a sus tropas. [Por defecto: activado]" />
+		<string id="BB_047" text="Anunciar mejoras enemigas" />
+		<string id="BB_048" text="Muestra un mensaje de batalla cuando un general del ejército o capitán de formación enemigo refuerza a sus tropas. [Por defecto: desactivado]" />
+		<string id="BB_049" text="Probabilidad de decisión de mejora de la IA" />
+		<string id="BB_050" text="Probabilidad de que un líder de la IA actúe realmente cuando se cumplen las condiciones de una mejora durante una comprobación de decisión. [Por defecto: 0.40]" />
+		<string id="BB_051" text="Fuerza de la influencia de los rasgos" />
+		<string id="BB_052" text="Cuánto influyen los rasgos de personalidad de un líder en sus beneficios de mejora — se aplica por igual a la IA y al jugador. Positivos: Valor potencia las mejoras de combate, Calculador amplía la duración (y la fiabilidad de la IA), Honor acorta la recarga, Generosidad añade usos, Misericordia eleva los límites de curación/moral. Los rasgos negativos pagan ese precio, pero ganan ventaja: los lores Astutos/Crueles infligen daño potenciado adicional, los lores Impulsivos atacan y se mueven más rápido, los lores Cautelosos mantienen más Defensa y curan más, los lores Tacaños se potencian a sí mismos. 0 = desactivado, 1 = sutil (±15%), 2 = moderado (±30%), 3 = fuerte (±50%). No tiene efecto en batallas personalizadas, donde no existen rasgos de personaje. [Por defecto: 2]" />
+		<string id="BB_053" text="Ganancia máxima de moral" />
+		<string id="BB_054" text="La ganancia máxima de moral de las tropas al reforzar. Se aplica a la IA y al jugador, antes de ser escalada por el rasgo Misericordia del líder. [Por defecto: 25]" />
+		<string id="BB_055" text="Cantidad de regeneración de salud" />
+		<string id="BB_056" text="Cuánta salud se restaura por cada ciclo de regeneración. Se aplica a la IA y al jugador, antes de ser escalada por el rasgo Misericordia del líder. [Por defecto: 2.0]" />
+		<string id="BB_057" text="Intervalo de regeneración de salud" />
+		<string id="BB_058" text="Segundos entre cada ciclo de regeneración de salud. Limitado a la duración de la mejora para que siempre ocurra al menos un ciclo. Se aplica a la IA y al jugador. [Por defecto: 5.0]" />
+		<string id="BB_059" text="Multiplicador máximo de bono de mejora" />
+		<string id="BB_060" text="Escala cuán poderosas se vuelven todas las mejoras con la habilidad al máximo — el bono añadido sobre la fuerza base. Se aplica a las mejoras de daño de ataque, velocidad de ataque, defensa, velocidad de movimiento, moral y regeneración de salud, para la IA y el jugador. Aumentado o reducido además por los rasgos de personalidad del líder. P. ej. 1.00 = hasta +100% con habilidad máxima, 0.50 = hasta +50%. [Por defecto: 1.00]" />
+		<string id="BB_061" text="Nivel de habilidad para la mejora máxima" />
+		<string id="BB_062" text="El nivel de Liderazgo/habilidad con el que se alcanza la fuerza máxima de la mejora y la cobertura de seguidores. Se aplica a la IA y al jugador. [Por defecto: 300]" />
+		<string id="BB_063" text="Distancia al enemigo (infantería)" />
+		<string id="BB_064" text="La formación de infantería más grande debe estar así de cerca (o más) de su formación enemiga más cercana para que las mejoras de daño de ataque, velocidad de ataque y defensa estén disponibles. Solo para decisiones de la IA. [Por defecto: 20]" />
+		<string id="BB_065" text="Distancia al enemigo (caballería)" />
+		<string id="BB_066" text="Igual que arriba, para la formación de caballería más grande. Solo para decisiones de la IA. [Por defecto: 50]" />
+		<string id="BB_067" text="Distancia al enemigo (arqueros)" />
+		<string id="BB_068" text="Igual que arriba, para cualquier formación de arqueros. También requiere que los arqueros superen la proporción de abajo. Solo para decisiones de la IA. [Por defecto: 150]" />
+		<string id="BB_069" text="Distancia al enemigo (arqueros a caballo)" />
+		<string id="BB_070" text="Igual que arriba, para cualquier formación de arqueros a caballo. También requiere que los arqueros a caballo superen la proporción de abajo. Solo para decisiones de la IA. [Por defecto: 150]" />
+		<string id="BB_071" text="Proporción de tropas a distancia" />
+		<string id="BB_072" text="Los arqueros deben superar esta fracción del total de tropas del ejército para que se aplique la comprobación de distancia de arqueros de arriba. Solo general, solo decisiones de la IA. [Por defecto: 0.40]" />
+		<string id="BB_073" text="Proporción de arqueros a caballo" />
+		<string id="BB_074" text="Los arqueros a caballo deben superar esta fracción del total de tropas del ejército para que se aplique la comprobación de distancia de arqueros a caballo de arriba. Solo general, solo decisiones de la IA. [Por defecto: 0.30]" />
+		<string id="BB_075" text="Distancia mínima al enemigo (infantería)" />
+		<string id="BB_076" text="Los enemigos más cerca de esta distancia de la formación de infantería más grande ya están en contacto, así que la mejora de velocidad de movimiento no se activará. Solo para decisiones de la IA. [Por defecto: 50]" />
+		<string id="BB_077" text="Radio enemigo (infantería)" />
+		<string id="BB_078" text="Distancia máxima a la que puede estar la formación enemiga más cercana de la formación de infantería más grande para que la mejora de velocidad de movimiento esté disponible. Solo para decisiones de la IA. [Por defecto: 200]" />
+		<string id="BB_079" text="Distancia mínima al enemigo (caballería)" />
+		<string id="BB_080" text="Igual que arriba, para la formación de caballería más grande. Solo para decisiones de la IA. [Por defecto: 50]" />
+		<string id="BB_081" text="Radio enemigo (caballería)" />
+		<string id="BB_082" text="Igual que arriba, para la formación de caballería más grande. Solo para decisiones de la IA. [Por defecto: 200]" />
+		<string id="BB_083" text="Distancia mínima al enemigo (arqueros)" />
+		<string id="BB_084" text="Igual que arriba, para cualquier formación de arqueros. Solo para decisiones de la IA. [Por defecto: 30]" />
+		<string id="BB_085" text="Radio enemigo (arqueros)" />
+		<string id="BB_086" text="Igual que arriba, para cualquier formación de arqueros. Solo para decisiones de la IA. [Por defecto: 200]" />
+		<string id="BB_087" text="Distancia mínima al enemigo (arqueros a caballo)" />
+		<string id="BB_088" text="Igual que arriba, para cualquier formación de arqueros a caballo. Solo para decisiones de la IA. [Por defecto: 50]" />
+		<string id="BB_089" text="Radio enemigo (arqueros a caballo)" />
+		<string id="BB_090" text="Igual que arriba, para cualquier formación de arqueros a caballo. Solo para decisiones de la IA. [Por defecto: 300]" />
+		<string id="BB_091" text="Umbral de moral" />
+		<string id="BB_092" text="Moral en la que o por debajo de la cual la mejora de moral está disponible — media del ejército para el general, media de su propia formación para los capitanes. Solo para decisiones de la IA. [Por defecto: 60]" />
+		<string id="BB_093" text="Distancia segura del general" />
+		<string id="BB_094" text="Para el general: cada formación, excepto los arqueros a caballo, debe estar al menos a esta distancia de su formación enemiga más cercana para que la mejora de moral se considere segura. Solo para decisiones de la IA. [Por defecto: 50]" />
+		<string id="BB_095" text="Distancia segura del capitán (infantería)" />
+		<string id="BB_096" text="Para los capitanes: una formación de infantería debe estar al menos a esta distancia de su formación enemiga más cercana para que la mejora de moral se considere segura. Solo para decisiones de la IA. [Por defecto: 100]" />
+		<string id="BB_097" text="Distancia segura del capitán (caballería)" />
+		<string id="BB_098" text="Igual que arriba, para una formación de caballería. Solo para decisiones de la IA. [Por defecto: 100]" />
+		<string id="BB_099" text="Distancia segura del capitán (arqueros)" />
+		<string id="BB_100" text="Igual que arriba, para una formación de arqueros. Solo para decisiones de la IA. [Por defecto: 100]" />
+		<string id="BB_101" text="Distancia segura del capitán (arqueros a caballo)" />
+		<string id="BB_102" text="Igual que arriba, para una formación de arqueros a caballo. Solo para decisiones de la IA. [Por defecto: 50]" />
+		<string id="BB_103" text="Proporción de tropas heridas" />
+		<string id="BB_104" text="Fracción de las tropas de una formación que debe estar por debajo de la salud completa para que la mejora de regeneración de salud esté disponible. Solo para decisiones de la IA. [Por defecto: 0.20]" />
+		<string id="BB_105" text="Distancia segura mínima (infantería)" />
+		<string id="BB_106" text="La formación enemiga más cercana a la formación de infantería más grande (excluyendo arqueros a caballo) debe estar al menos a esta distancia para que la mejora de regeneración de salud esté disponible. Solo para decisiones de la IA. [Por defecto: 150]" />
+		<string id="BB_107" text="Distancia segura mínima (caballería)" />
+		<string id="BB_108" text="Igual que arriba, para una formación de caballería. Solo para decisiones de la IA. [Por defecto: 100]" />
+		<string id="BB_109" text="Distancia segura mínima (arqueros)" />
+		<string id="BB_110" text="Igual que arriba, para una formación de arqueros. Solo para decisiones de la IA. [Por defecto: 150]" />
+		<string id="BB_111" text="Distancia segura mínima (arqueros a caballo)" />
+		<string id="BB_112" text="Igual que arriba, para una formación de arqueros a caballo. Solo para decisiones de la IA. [Por defecto: 100]" />
+		<string id="BB_113" text="Activar recargas de mejora por muertes" />
+		<string id="BB_114" text="Matar enemigos en batalla recarga usos extra de mejora para los líderes. Se aplica a la IA y al jugador. [Por defecto: activado]" />
+		<string id="BB_115" text="Muertes necesarias para recarga de la IA" />
+		<string id="BB_116" text="Muertes normales que necesita un líder de la IA para recargar 1 uso de mejora aleatorio. Solo IA. [Por defecto: 1]" />
+		<string id="BB_117" text="Muertes necesarias para recarga del jugador" />
+		<string id="BB_118" text="Muertes normales que necesita el jugador para recargar 1 uso de mejora aleatorio. Solo jugador. [Por defecto: 5]" />
+		<string id="BB_119" text="Usos máximos por mejora" />
+		<string id="BB_120" text="El número máximo de usos que un líder puede tener de un mismo tipo de mejora, antes de ser escalado por la habilidad de Liderazgo y el rasgo Generosidad del líder. Se aplica a la IA y al jugador. [Por defecto: 5]" />
+		<string id="BB_121" text="Anunciar recarga de la IA por matar a un héroe" />
+		<string id="BB_122" text="Muestra un mensaje de advertencia cuando un líder de la IA mata a un héroe enemigo y recarga todas las mejoras. Solo IA. [Por defecto: activado]" />
+		<string id="BB_123" text="Adoptar capitanes de Immersive Battlefields" />
+		<string id="BB_124" text="Si se detecta Immersive Battlefields, adopta al capitán que este rastrea internamente para cada formación como el verdadero capitán de formación, para que nuestro sistema de mejoras pueda reconocerlo. [Por defecto: activado]" />
+		<string id="BB_125" text="Asignar capitanes de formación de reserva" />
+		<string id="BB_126" text="Si Immersive Battlefields no está presente, asigna nuestros propios capitanes a las formaciones que carecen de uno (prefiere héroes; si no, la tropa de mayor nivel). [Por defecto: activado]" />
+		<string id="BB_127" text="Registro para depuración" />
+		<string id="BB_128" text="Registro para depuración. [Por defecto: desactivado]" />
+		<string id="BB_129" text="Registro solo para el jugador" />
+		<string id="BB_130" text="Si el registro está activado, solo se mostrarán los registros de las mejoras iniciadas por el jugador. [Por defecto: desactivado]" />
+		<string id="BB_131" text="Mejoras infinitas (depuración)" />
+		<string id="BB_132" text="Los capitanes, los generales y el jugador nunca se quedan sin usos de mejora ni recargas. Solo para pruebas, no está pensado para el juego normal. [Por defecto: desactivado]" />
+		<string id="BB_133" text="Iconos de mejora" />
+		<string id="BB_134" text="Opacidad máxima de los iconos" />
+		<string id="BB_135" text="La opacidad máxima que pueden alcanzar los iconos de mejora sobre la cabeza de las tropas a media distancia. Los iconos igualmente se atenúan de muy cerca o muy lejos, sin importar este ajuste; reducirlo los hace más transparentes en general. [Por defecto: 1.00]" />
+		<string id="BB_136" text="Activar iconos de mejora" />
+		<string id="BB_137" text="Muestra iconos sobre la cabeza de las tropas en batalla cuando tienen una mejora activa. Desactívalo para ocultar por completo todos los iconos de mejora. [Por defecto: activado]" />
+	</strings>
+</base>

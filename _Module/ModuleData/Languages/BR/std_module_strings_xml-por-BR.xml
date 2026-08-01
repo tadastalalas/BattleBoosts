@@ -1,0 +1,145 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Português (BR)" />
+	</tags>
+	<strings>
+		<string id="BB_001" text="Reforços de Batalha" />
+		<string id="BB_002" text="Reforço de incentivo selecionado: {BOOST}" />
+		<string id="BB_003" text="Apenas um general do exército ou um capitão de formação pode usar reforços." />
+		<string id="BB_004" text="Um reforço já está ativo — aguarde até expirar. ({BOOST}, restam {SECONDS}s)" />
+		<string id="BB_005" text="Condições não atendidas ou sem usos restantes para este reforço." />
+		<string id="BB_006" text="Você matou um herói inimigo e ganhou um reforço bônus de {BOOST}!" />
+		<string id="BB_007" text="{LEADER} matou um herói e recarregou todos os reforços — problemas à vista!" />
+		<string id="BB_008" text="{LEADER} reforçou {PRONOUN} {GROUP} com o reforço {BOOST}." />
+		<string id="BB_009" text="seu" />
+		<string id="BB_010" text="seu" />
+		<string id="BB_011" text="exército" />
+		<string id="BB_012" text="pelotão" />
+		<string id="BB_013" text="Dano de ataque" />
+		<string id="BB_014" text="Velocidade de ataque" />
+		<string id="BB_015" text="Defesa" />
+		<string id="BB_016" text="Velocidade de movimento" />
+		<string id="BB_017" text="Moral" />
+		<string id="BB_018" text="Regeneração de saúde" />
+		<string id="BB_019" text="Configurações principais" />
+		<string id="BB_020" text="Reforços da IA" />
+		<string id="BB_021" text="Personalidade (traços)" />
+		<string id="BB_022" text="Benefícios dos reforços" />
+		<string id="BB_023" text="Condições dos reforços: geral" />
+		<string id="BB_024" text="Condições dos reforços: dano de ataque, velocidade de ataque e defesa" />
+		<string id="BB_025" text="Condições dos reforços: velocidade de movimento" />
+		<string id="BB_026" text="Condições dos reforços: moral" />
+		<string id="BB_027" text="Condições dos reforços: regeneração de saúde" />
+		<string id="BB_028" text="Recargas de reforços" />
+		<string id="BB_029" text="Atribuição de capitães de formação" />
+		<string id="BB_030" text="Configurações técnicas" />
+		<string id="BB_031" text="Ativar esta modificação" />
+		<string id="BB_032" text="Ativa ou desativa esta modificação. [Padrão: ativado]" />
+		<string id="BB_033" text="Tecla de reforço" />
+		<string id="BB_034" text="Tecla para reforçar as tropas em batalha. Se o valor não estiver correto, V será usada por padrão. [Padrão: V]" />
+		<string id="BB_035" text="Tecla de troca de reforço" />
+		<string id="BB_036" text="Tecla para alternar entre os reforços disponíveis. Se o valor não estiver correto, B será usada por padrão. [Padrão: B]" />
+		<string id="BB_037" text="Duração do reforço" />
+		<string id="BB_038" text="Quanto tempo o reforço selecionado dura, em segundos. Aplica-se aos reforços da IA e do jogador. Alongada ou encurtada pelo traço Calculista do líder. [Padrão: 30.0]" />
+		<string id="BB_039" text="Mostrar mensagem do reforço selecionado" />
+		<string id="BB_040" text="Mostra uma mensagem na tela anunciando o reforço selecionado ao alternar com a tecla de troca de reforço. [Padrão: ativado]" />
+		<string id="BB_041" text="Tempo de recarga do reforço" />
+		<string id="BB_042" text="Quanto tempo um líder deve esperar antes de usar um reforço novamente, em segundos. Aplica-se à IA e ao jogador, encurtado pelo traço Honra do líder. [Padrão: 60.0]" />
+		<string id="BB_043" text="Ativar reforços da IA" />
+		<string id="BB_044" text="Permite que os lordes da IA, como generais e capitães, reforcem suas tropas em batalha. [Padrão: ativado]" />
+		<string id="BB_045" text="Anunciar reforços aliados" />
+		<string id="BB_046" text="Mostra uma mensagem de batalha quando um general do exército ou capitão de formação aliado reforça suas tropas. [Padrão: ativado]" />
+		<string id="BB_047" text="Anunciar reforços inimigos" />
+		<string id="BB_048" text="Mostra uma mensagem de batalha quando um general do exército ou capitão de formação inimigo reforça suas tropas. [Padrão: desativado]" />
+		<string id="BB_049" text="Chance de decisão de reforço da IA" />
+		<string id="BB_050" text="Chance de um líder da IA realmente agir quando as condições de um reforço são atendidas durante uma verificação de decisão. [Padrão: 0.40]" />
+		<string id="BB_051" text="Força da influência dos traços" />
+		<string id="BB_052" text="O quanto os traços de personalidade de um líder moldam seus benefícios de reforço — aplica-se igualmente à IA e ao jogador. Positivos: Valor fortalece reforços de combate, Calculista estende a duração (e a confiabilidade da IA), Honra encurta a recarga, Generosidade adiciona usos, Misericórdia eleva os limites de cura/moral. Traços negativos pagam esse preço, mas ganham vantagem: lordes Astutos/Cruéis causam dano extra com reforço, lordes Impulsivos atacam e se movem mais rápido, lordes Cautelosos mantêm mais Defesa e curam mais, lordes Mesquinhos fortalecem a si mesmos. 0 = desligado, 1 = sutil (±15%), 2 = moderado (±30%), 3 = forte (±50%). Não tem efeito em batalhas personalizadas, onde não existem traços de personagem. [Padrão: 2]" />
+		<string id="BB_053" text="Ganho máximo de moral" />
+		<string id="BB_054" text="O ganho máximo de moral das tropas ao reforçar. Aplica-se à IA e ao jogador, antes de ser escalado pelo traço Misericórdia do líder. [Padrão: 25]" />
+		<string id="BB_055" text="Quantidade de regeneração de saúde" />
+		<string id="BB_056" text="Quanta saúde é restaurada por ciclo de regeneração. Aplica-se à IA e ao jogador, antes de ser escalada pelo traço Misericórdia do líder. [Padrão: 2.0]" />
+		<string id="BB_057" text="Intervalo de regeneração de saúde" />
+		<string id="BB_058" text="Segundos entre cada ciclo de regeneração de saúde. Limitado à duração do reforço para que sempre ocorra pelo menos um ciclo. Aplica-se à IA e ao jogador. [Padrão: 5.0]" />
+		<string id="BB_059" text="Multiplicador máximo de bônus de reforço" />
+		<string id="BB_060" text="Escala o quão poderosos todos os reforços se tornam com habilidade máxima — o bônus adicionado sobre a força base. Aplica-se aos reforços de dano de ataque, velocidade de ataque, defesa, velocidade de movimento, moral e regeneração de saúde, para IA e jogador. Aumentado ou reduzido ainda mais pelos traços de personalidade do líder. Ex.: 1.00 = até +100% com habilidade máxima, 0.50 = até +50%. [Padrão: 1.00]" />
+		<string id="BB_061" text="Nível de habilidade para reforço máximo" />
+		<string id="BB_062" text="O nível de Liderança/habilidade no qual a força máxima do reforço e a cobertura de seguidores são alcançadas. Aplica-se à IA e ao jogador. [Padrão: 300]" />
+		<string id="BB_063" text="Distância do inimigo (infantaria)" />
+		<string id="BB_064" text="A maior formação de infantaria deve estar tão perto (ou mais) da formação inimiga mais próxima para que os reforços de dano de ataque, velocidade de ataque e defesa fiquem disponíveis. Apenas para decisões da IA. [Padrão: 20]" />
+		<string id="BB_065" text="Distância do inimigo (cavalaria)" />
+		<string id="BB_066" text="Igual ao anterior, para a maior formação de cavalaria. Apenas para decisões da IA. [Padrão: 50]" />
+		<string id="BB_067" text="Distância do inimigo (arqueiros)" />
+		<string id="BB_068" text="Igual ao anterior, para qualquer formação de arqueiros. Também requer que os arqueiros excedam a proporção abaixo. Apenas para decisões da IA. [Padrão: 150]" />
+		<string id="BB_069" text="Distância do inimigo (arqueiros montados)" />
+		<string id="BB_070" text="Igual ao anterior, para qualquer formação de arqueiros montados. Também requer que os arqueiros montados excedam a proporção abaixo. Apenas para decisões da IA. [Padrão: 150]" />
+		<string id="BB_071" text="Proporção de tropas à distância" />
+		<string id="BB_072" text="Os arqueiros devem exceder esta fração do total de tropas do exército para que a verificação de distância de arqueiros acima se aplique. Apenas general, apenas decisões da IA. [Padrão: 0.40]" />
+		<string id="BB_073" text="Proporção de arqueiros montados" />
+		<string id="BB_074" text="Os arqueiros montados devem exceder esta fração do total de tropas do exército para que a verificação de distância de arqueiros montados acima se aplique. Apenas general, apenas decisões da IA. [Padrão: 0.30]" />
+		<string id="BB_075" text="Distância mínima do inimigo (infantaria)" />
+		<string id="BB_076" text="Inimigos mais próximos que isso da maior formação de infantaria já estão em contato, então o reforço de velocidade de movimento não será acionado. Apenas para decisões da IA. [Padrão: 50]" />
+		<string id="BB_077" text="Raio inimigo (infantaria)" />
+		<string id="BB_078" text="Distância máxima em que a formação inimiga mais próxima pode estar da maior formação de infantaria para que o reforço de velocidade de movimento fique disponível. Apenas para decisões da IA. [Padrão: 200]" />
+		<string id="BB_079" text="Distância mínima do inimigo (cavalaria)" />
+		<string id="BB_080" text="Igual ao anterior, para a maior formação de cavalaria. Apenas para decisões da IA. [Padrão: 50]" />
+		<string id="BB_081" text="Raio inimigo (cavalaria)" />
+		<string id="BB_082" text="Igual ao anterior, para a maior formação de cavalaria. Apenas para decisões da IA. [Padrão: 200]" />
+		<string id="BB_083" text="Distância mínima do inimigo (arqueiros)" />
+		<string id="BB_084" text="Igual ao anterior, para qualquer formação de arqueiros. Apenas para decisões da IA. [Padrão: 30]" />
+		<string id="BB_085" text="Raio inimigo (arqueiros)" />
+		<string id="BB_086" text="Igual ao anterior, para qualquer formação de arqueiros. Apenas para decisões da IA. [Padrão: 200]" />
+		<string id="BB_087" text="Distância mínima do inimigo (arqueiros montados)" />
+		<string id="BB_088" text="Igual ao anterior, para qualquer formação de arqueiros montados. Apenas para decisões da IA. [Padrão: 50]" />
+		<string id="BB_089" text="Raio inimigo (arqueiros montados)" />
+		<string id="BB_090" text="Igual ao anterior, para qualquer formação de arqueiros montados. Apenas para decisões da IA. [Padrão: 300]" />
+		<string id="BB_091" text="Limite de moral" />
+		<string id="BB_092" text="Moral na qual ou abaixo da qual o reforço de moral fica disponível — média do exército para o general, média da própria formação para capitães. Apenas para decisões da IA. [Padrão: 60]" />
+		<string id="BB_093" text="Distância segura do general" />
+		<string id="BB_094" text="Para o general: cada formação, exceto arqueiros montados, deve estar pelo menos a esta distância da formação inimiga mais próxima para que o reforço de moral seja considerado seguro. Apenas para decisões da IA. [Padrão: 50]" />
+		<string id="BB_095" text="Distância segura do capitão (infantaria)" />
+		<string id="BB_096" text="Para capitães: uma formação de infantaria deve estar pelo menos a esta distância da formação inimiga mais próxima para que o reforço de moral seja considerado seguro. Apenas para decisões da IA. [Padrão: 100]" />
+		<string id="BB_097" text="Distância segura do capitão (cavalaria)" />
+		<string id="BB_098" text="Igual ao anterior, para uma formação de cavalaria. Apenas para decisões da IA. [Padrão: 100]" />
+		<string id="BB_099" text="Distância segura do capitão (arqueiros)" />
+		<string id="BB_100" text="Igual ao anterior, para uma formação de arqueiros. Apenas para decisões da IA. [Padrão: 100]" />
+		<string id="BB_101" text="Distância segura do capitão (arqueiros montados)" />
+		<string id="BB_102" text="Igual ao anterior, para uma formação de arqueiros montados. Apenas para decisões da IA. [Padrão: 50]" />
+		<string id="BB_103" text="Proporção de tropas feridas" />
+		<string id="BB_104" text="Fração das tropas de uma formação que deve estar abaixo da saúde total para que o reforço de regeneração de saúde fique disponível. Apenas para decisões da IA. [Padrão: 0.20]" />
+		<string id="BB_105" text="Distância segura mínima (infantaria)" />
+		<string id="BB_106" text="A formação inimiga mais próxima da maior formação de infantaria (excluindo arqueiros montados) deve estar pelo menos a esta distância para que o reforço de regeneração de saúde fique disponível. Apenas para decisões da IA. [Padrão: 150]" />
+		<string id="BB_107" text="Distância segura mínima (cavalaria)" />
+		<string id="BB_108" text="Igual ao anterior, para uma formação de cavalaria. Apenas para decisões da IA. [Padrão: 100]" />
+		<string id="BB_109" text="Distância segura mínima (arqueiros)" />
+		<string id="BB_110" text="Igual ao anterior, para uma formação de arqueiros. Apenas para decisões da IA. [Padrão: 150]" />
+		<string id="BB_111" text="Distância segura mínima (arqueiros montados)" />
+		<string id="BB_112" text="Igual ao anterior, para uma formação de arqueiros montados. Apenas para decisões da IA. [Padrão: 100]" />
+		<string id="BB_113" text="Ativar recargas de reforço por abates" />
+		<string id="BB_114" text="Matar inimigos em batalha recarrega usos bônus de reforço para os líderes. Aplica-se à IA e ao jogador. [Padrão: ativado]" />
+		<string id="BB_115" text="Abates necessários para recarga da IA" />
+		<string id="BB_116" text="Abates comuns de que um líder da IA precisa para recarregar 1 uso de reforço aleatório. Apenas IA. [Padrão: 1]" />
+		<string id="BB_117" text="Abates necessários para recarga do jogador" />
+		<string id="BB_118" text="Abates comuns de que o jogador precisa para recarregar 1 uso de reforço aleatório. Apenas jogador. [Padrão: 5]" />
+		<string id="BB_119" text="Usos máximos por reforço" />
+		<string id="BB_120" text="O número máximo de usos que um líder pode manter de um único tipo de reforço, antes de ser escalado pela habilidade de Liderança e pelo traço Generosidade do líder. Aplica-se à IA e ao jogador. [Padrão: 5]" />
+		<string id="BB_121" text="Anunciar recarga da IA por abate de herói" />
+		<string id="BB_122" text="Mostra uma mensagem de aviso quando um líder da IA mata um herói inimigo e recarrega todos os reforços. Apenas IA. [Padrão: ativado]" />
+		<string id="BB_123" text="Adotar capitães do Immersive Battlefields" />
+		<string id="BB_124" text="Se o Immersive Battlefields for detectado, adota o capitão que ele rastreia internamente para cada formação como o verdadeiro capitão de formação, para que nosso sistema de reforços possa reconhecê-lo. [Padrão: ativado]" />
+		<string id="BB_125" text="Atribuir capitães de formação reserva" />
+		<string id="BB_126" text="Se o Immersive Battlefields não estiver presente, atribui nossos próprios capitães às formações sem um (prefere heróis; senão, a tropa de nível mais alto). [Padrão: ativado]" />
+		<string id="BB_127" text="Registro para depuração" />
+		<string id="BB_128" text="Registro para depuração. [Padrão: desativado]" />
+		<string id="BB_129" text="Registro apenas para o jogador" />
+		<string id="BB_130" text="Se o registro estiver ativado, apenas os registros de reforços iniciados pelo jogador serão mostrados. [Padrão: desativado]" />
+		<string id="BB_131" text="Reforços infinitos (depuração)" />
+		<string id="BB_132" text="Capitães, generais e o jogador nunca ficam sem usos de reforço ou recargas. Apenas para testes, não destinado ao jogo normal. [Padrão: desativado]" />
+		<string id="BB_133" text="Ícones de Reforço" />
+		<string id="BB_134" text="Opacidade Máxima dos Ícones" />
+		<string id="BB_135" text="A opacidade máxima que os ícones de reforço acima da cabeça das tropas podem atingir a média distância. Os ícones continuam a diminuir de muito perto ou muito longe, independentemente desta configuração; reduzir esse valor os torna mais transparentes no geral. [Padrão: 1.00]" />
+		<string id="BB_136" text="Ativar Ícones de Reforço" />
+		<string id="BB_137" text="Mostra ícones acima da cabeça das tropas em batalha quando elas têm um reforço ativo. Desative para ocultar completamente todos os ícones de reforço. [Padrão: ativado]" />
+	</strings>
+</base>

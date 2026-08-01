@@ -1,0 +1,145 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Italiano" />
+	</tags>
+	<strings>
+		<string id="BB_001" text="Potenziamenti di battaglia" />
+		<string id="BB_002" text="Potenziamento d'incitamento selezionato: {BOOST}" />
+		<string id="BB_003" text="Solo un generale dell'esercito o un capitano di formazione può usare i potenziamenti." />
+		<string id="BB_004" text="Un potenziamento è già attivo — attendi che scada. ({BOOST}, {SECONDS}s rimanenti)" />
+		<string id="BB_005" text="Condizioni non soddisfatte o nessun uso rimanente per questo potenziamento." />
+		<string id="BB_006" text="Hai ucciso un eroe nemico e ottenuto un potenziamento bonus {BOOST}!" />
+		<string id="BB_007" text="{LEADER} ha ucciso un eroe e ricaricato tutti i potenziamenti — guai in arrivo!" />
+		<string id="BB_008" text="{LEADER} ha potenziato {PRONOUN} {GROUP} con il potenziamento {BOOST}." />
+		<string id="BB_009" text="il suo" />
+		<string id="BB_010" text="il suo" />
+		<string id="BB_011" text="esercito" />
+		<string id="BB_012" text="plotone" />
+		<string id="BB_013" text="Danno d'attacco" />
+		<string id="BB_014" text="Velocità d'attacco" />
+		<string id="BB_015" text="Difesa" />
+		<string id="BB_016" text="Velocità di movimento" />
+		<string id="BB_017" text="Morale" />
+		<string id="BB_018" text="Rigenerazione della salute" />
+		<string id="BB_019" text="Impostazioni principali" />
+		<string id="BB_020" text="Potenziamenti dell'IA" />
+		<string id="BB_021" text="Personalità (tratti)" />
+		<string id="BB_022" text="Benefici dei potenziamenti" />
+		<string id="BB_023" text="Condizioni dei potenziamenti: generale" />
+		<string id="BB_024" text="Condizioni dei potenziamenti: danno d'attacco, velocità d'attacco e difesa" />
+		<string id="BB_025" text="Condizioni dei potenziamenti: velocità di movimento" />
+		<string id="BB_026" text="Condizioni dei potenziamenti: morale" />
+		<string id="BB_027" text="Condizioni dei potenziamenti: rigenerazione della salute" />
+		<string id="BB_028" text="Ricariche dei potenziamenti" />
+		<string id="BB_029" text="Assegnazione dei capitani di formazione" />
+		<string id="BB_030" text="Impostazioni tecniche" />
+		<string id="BB_031" text="Attiva questa modifica" />
+		<string id="BB_032" text="Attiva o disattiva questa modifica. [Predefinito: attivato]" />
+		<string id="BB_033" text="Tasto potenziamento" />
+		<string id="BB_034" text="Tasto da premere per potenziare le truppe in battaglia. Se il valore non è corretto, verrà usato V. [Predefinito: V]" />
+		<string id="BB_035" text="Tasto cambio potenziamento" />
+		<string id="BB_036" text="Tasto da premere per scorrere i potenziamenti disponibili. Se il valore non è corretto, verrà usato B. [Predefinito: B]" />
+		<string id="BB_037" text="Durata del potenziamento" />
+		<string id="BB_038" text="Quanto dura il potenziamento selezionato, in secondi. Si applica ai potenziamenti dell'IA e del giocatore. Allungata o accorciata dal tratto Calcolatore del condottiero. [Predefinito: 30.0]" />
+		<string id="BB_039" text="Mostra messaggio del potenziamento selezionato" />
+		<string id="BB_040" text="Mostra un messaggio a schermo che annuncia il potenziamento selezionato quando li scorri con il tasto cambio potenziamento. [Predefinito: attivato]" />
+		<string id="BB_041" text="Tempo di ricarica del potenziamento" />
+		<string id="BB_042" text="Quanto un condottiero deve attendere prima di usare di nuovo un potenziamento, in secondi. Si applica all'IA e al giocatore, accorciato dal tratto Onore del condottiero. [Predefinito: 60.0]" />
+		<string id="BB_043" text="Attiva potenziamenti dell'IA" />
+		<string id="BB_044" text="Consente ai lord dell'IA, come generali e capitani, di potenziare le proprie truppe in battaglia. [Predefinito: attivato]" />
+		<string id="BB_045" text="Annuncia potenziamenti alleati" />
+		<string id="BB_046" text="Mostra un messaggio di battaglia quando un generale dell'esercito o un capitano di formazione alleato potenzia le proprie truppe. [Predefinito: attivato]" />
+		<string id="BB_047" text="Annuncia potenziamenti nemici" />
+		<string id="BB_048" text="Mostra un messaggio di battaglia quando un generale dell'esercito o un capitano di formazione nemico potenzia le proprie truppe. [Predefinito: disattivato]" />
+		<string id="BB_049" text="Probabilità di decisione dell'IA" />
+		<string id="BB_050" text="Probabilità che un condottiero dell'IA agisca davvero quando le condizioni di un potenziamento sono soddisfatte durante un controllo decisionale. [Predefinito: 0.40]" />
+		<string id="BB_051" text="Forza dell'influenza dei tratti" />
+		<string id="BB_052" text="Quanto i tratti della personalità di un condottiero plasmano i suoi benefici di potenziamento — si applica allo stesso modo all'IA e al giocatore. Positivi: Valore potenzia i bonus da combattimento, Calcolatore estende la durata (e l'affidabilità dell'IA), Onore riduce la ricarica, Generosità aggiunge usi, Misericordia alza i limiti di cura/morale. I tratti negativi pagano quel prezzo ma ottengono un vantaggio: i lord Subdoli/Crudeli infliggono danni potenziati extra, i lord Impulsivi attaccano e si muovono più in fretta, i lord Cauti mantengono più Difesa e curano di più, i lord Taccagni potenziano se stessi. 0 = disattivato, 1 = sottile (±15%), 2 = moderato (±30%), 3 = forte (±50%). Non ha effetto nelle battaglie personalizzate, dove non esistono tratti dei personaggi. [Predefinito: 2]" />
+		<string id="BB_053" text="Guadagno massimo di morale" />
+		<string id="BB_054" text="Il guadagno massimo di morale delle truppe durante il potenziamento. Si applica all'IA e al giocatore, prima di essere scalato dal tratto Misericordia del condottiero. [Predefinito: 25]" />
+		<string id="BB_055" text="Quantità di rigenerazione della salute" />
+		<string id="BB_056" text="Quanta salute viene ripristinata per ogni ciclo di rigenerazione. Si applica all'IA e al giocatore, prima di essere scalata dal tratto Misericordia del condottiero. [Predefinito: 2.0]" />
+		<string id="BB_057" text="Intervallo di rigenerazione della salute" />
+		<string id="BB_058" text="Secondi tra ogni ciclo di rigenerazione della salute. Limitato alla durata del potenziamento affinché avvenga sempre almeno un ciclo. Si applica all'IA e al giocatore. [Predefinito: 5.0]" />
+		<string id="BB_059" text="Moltiplicatore massimo del bonus di potenziamento" />
+		<string id="BB_060" text="Scala quanto diventano potenti tutti i potenziamenti con abilità al massimo — il bonus aggiunto sopra la forza base. Si applica ai potenziamenti di danno d'attacco, velocità d'attacco, difesa, velocità di movimento, morale e rigenerazione della salute, per IA e giocatore. Ulteriormente aumentato o ridotto dai tratti della personalità del condottiero. Es. 1.00 = fino a +100% con abilità massima, 0.50 = fino a +50%. [Predefinito: 1.00]" />
+		<string id="BB_061" text="Livello di abilità per il potenziamento massimo" />
+		<string id="BB_062" text="Il livello di Comando/abilità al quale si raggiungono la forza massima del potenziamento e la copertura dei seguaci. Si applica all'IA e al giocatore. [Predefinito: 300]" />
+		<string id="BB_063" text="Distanza dal nemico (fanteria)" />
+		<string id="BB_064" text="La formazione di fanteria più grande deve essere così vicina (o più) alla formazione nemica più vicina perché i potenziamenti di danno d'attacco, velocità d'attacco e difesa diventino disponibili. Solo per le decisioni dell'IA. [Predefinito: 20]" />
+		<string id="BB_065" text="Distanza dal nemico (cavalleria)" />
+		<string id="BB_066" text="Come sopra, per la formazione di cavalleria più grande. Solo per le decisioni dell'IA. [Predefinito: 50]" />
+		<string id="BB_067" text="Distanza dal nemico (arcieri)" />
+		<string id="BB_068" text="Come sopra, per qualsiasi formazione di arcieri. Richiede anche che gli arcieri superino il rapporto sottostante. Solo per le decisioni dell'IA. [Predefinito: 150]" />
+		<string id="BB_069" text="Distanza dal nemico (arcieri a cavallo)" />
+		<string id="BB_070" text="Come sopra, per qualsiasi formazione di arcieri a cavallo. Richiede anche che gli arcieri a cavallo superino il rapporto sottostante. Solo per le decisioni dell'IA. [Predefinito: 150]" />
+		<string id="BB_071" text="Rapporto truppe a distanza" />
+		<string id="BB_072" text="Gli arcieri devono superare questa frazione del totale delle truppe dell'esercito perché si applichi il controllo di distanza degli arcieri sopra. Solo generale, solo decisioni dell'IA. [Predefinito: 0.40]" />
+		<string id="BB_073" text="Rapporto arcieri a cavallo" />
+		<string id="BB_074" text="Gli arcieri a cavallo devono superare questa frazione del totale delle truppe dell'esercito perché si applichi il controllo di distanza degli arcieri a cavallo sopra. Solo generale, solo decisioni dell'IA. [Predefinito: 0.30]" />
+		<string id="BB_075" text="Distanza minima dal nemico (fanteria)" />
+		<string id="BB_076" text="I nemici più vicini di così alla formazione di fanteria più grande sono già a contatto, quindi il potenziamento di velocità di movimento non si attiverà. Solo per le decisioni dell'IA. [Predefinito: 50]" />
+		<string id="BB_077" text="Raggio nemico (fanteria)" />
+		<string id="BB_078" text="Distanza massima alla quale la formazione nemica più vicina può trovarsi dalla formazione di fanteria più grande perché il potenziamento di velocità di movimento diventi disponibile. Solo per le decisioni dell'IA. [Predefinito: 200]" />
+		<string id="BB_079" text="Distanza minima dal nemico (cavalleria)" />
+		<string id="BB_080" text="Come sopra, per la formazione di cavalleria più grande. Solo per le decisioni dell'IA. [Predefinito: 50]" />
+		<string id="BB_081" text="Raggio nemico (cavalleria)" />
+		<string id="BB_082" text="Come sopra, per la formazione di cavalleria più grande. Solo per le decisioni dell'IA. [Predefinito: 200]" />
+		<string id="BB_083" text="Distanza minima dal nemico (arcieri)" />
+		<string id="BB_084" text="Come sopra, per qualsiasi formazione di arcieri. Solo per le decisioni dell'IA. [Predefinito: 30]" />
+		<string id="BB_085" text="Raggio nemico (arcieri)" />
+		<string id="BB_086" text="Come sopra, per qualsiasi formazione di arcieri. Solo per le decisioni dell'IA. [Predefinito: 200]" />
+		<string id="BB_087" text="Distanza minima dal nemico (arcieri a cavallo)" />
+		<string id="BB_088" text="Come sopra, per qualsiasi formazione di arcieri a cavallo. Solo per le decisioni dell'IA. [Predefinito: 50]" />
+		<string id="BB_089" text="Raggio nemico (arcieri a cavallo)" />
+		<string id="BB_090" text="Come sopra, per qualsiasi formazione di arcieri a cavallo. Solo per le decisioni dell'IA. [Predefinito: 300]" />
+		<string id="BB_091" text="Soglia di morale" />
+		<string id="BB_092" text="Morale pari o inferiore al quale il potenziamento del morale diventa disponibile — media dell'esercito per il generale, media della propria formazione per i capitani. Solo per le decisioni dell'IA. [Predefinito: 60]" />
+		<string id="BB_093" text="Distanza di sicurezza del generale" />
+		<string id="BB_094" text="Per il generale: ogni formazione, tranne gli arcieri a cavallo, deve trovarsi almeno a questa distanza dalla formazione nemica più vicina perché il potenziamento del morale sia considerato sicuro. Solo per le decisioni dell'IA. [Predefinito: 50]" />
+		<string id="BB_095" text="Distanza di sicurezza del capitano (fanteria)" />
+		<string id="BB_096" text="Per i capitani: una formazione di fanteria deve trovarsi almeno a questa distanza dalla formazione nemica più vicina perché il potenziamento del morale sia considerato sicuro. Solo per le decisioni dell'IA. [Predefinito: 100]" />
+		<string id="BB_097" text="Distanza di sicurezza del capitano (cavalleria)" />
+		<string id="BB_098" text="Come sopra, per una formazione di cavalleria. Solo per le decisioni dell'IA. [Predefinito: 100]" />
+		<string id="BB_099" text="Distanza di sicurezza del capitano (arcieri)" />
+		<string id="BB_100" text="Come sopra, per una formazione di arcieri. Solo per le decisioni dell'IA. [Predefinito: 100]" />
+		<string id="BB_101" text="Distanza di sicurezza del capitano (arcieri a cavallo)" />
+		<string id="BB_102" text="Come sopra, per una formazione di arcieri a cavallo. Solo per le decisioni dell'IA. [Predefinito: 50]" />
+		<string id="BB_103" text="Rapporto truppe ferite" />
+		<string id="BB_104" text="Frazione delle truppe di una formazione che deve essere sotto la piena salute perché il potenziamento di rigenerazione della salute diventi disponibile. Solo per le decisioni dell'IA. [Predefinito: 0.20]" />
+		<string id="BB_105" text="Distanza di sicurezza minima (fanteria)" />
+		<string id="BB_106" text="La formazione nemica più vicina alla formazione di fanteria più grande (esclusi gli arcieri a cavallo) deve trovarsi almeno a questa distanza perché il potenziamento di rigenerazione della salute diventi disponibile. Solo per le decisioni dell'IA. [Predefinito: 150]" />
+		<string id="BB_107" text="Distanza di sicurezza minima (cavalleria)" />
+		<string id="BB_108" text="Come sopra, per una formazione di cavalleria. Solo per le decisioni dell'IA. [Predefinito: 100]" />
+		<string id="BB_109" text="Distanza di sicurezza minima (arcieri)" />
+		<string id="BB_110" text="Come sopra, per una formazione di arcieri. Solo per le decisioni dell'IA. [Predefinito: 150]" />
+		<string id="BB_111" text="Distanza di sicurezza minima (arcieri a cavallo)" />
+		<string id="BB_112" text="Come sopra, per una formazione di arcieri a cavallo. Solo per le decisioni dell'IA. [Predefinito: 100]" />
+		<string id="BB_113" text="Attiva ricariche di potenziamento per uccisioni" />
+		<string id="BB_114" text="Uccidere nemici in battaglia ricarica usi bonus dei potenziamenti per i condottieri. Si applica all'IA e al giocatore. [Predefinito: attivato]" />
+		<string id="BB_115" text="Uccisioni richieste per la ricarica dell'IA" />
+		<string id="BB_116" text="Uccisioni normali di cui un condottiero dell'IA ha bisogno per ricaricare 1 uso casuale di potenziamento. Solo IA. [Predefinito: 1]" />
+		<string id="BB_117" text="Uccisioni richieste per la ricarica del giocatore" />
+		<string id="BB_118" text="Uccisioni normali di cui il giocatore ha bisogno per ricaricare 1 uso casuale di potenziamento. Solo giocatore. [Predefinito: 5]" />
+		<string id="BB_119" text="Usi massimi per potenziamento" />
+		<string id="BB_120" text="Il numero massimo di usi che un condottiero può detenere per un singolo tipo di potenziamento, prima di essere scalato dall'abilità Comando e dal tratto Generosità del condottiero. Si applica all'IA e al giocatore. [Predefinito: 5]" />
+		<string id="BB_121" text="Annuncia ricarica dell'IA per uccisione di un eroe" />
+		<string id="BB_122" text="Mostra un messaggio di avviso quando un condottiero dell'IA uccide un eroe nemico e ricarica tutti i potenziamenti. Solo IA. [Predefinito: attivato]" />
+		<string id="BB_123" text="Adotta i capitani di Immersive Battlefields" />
+		<string id="BB_124" text="Se Immersive Battlefields viene rilevato, adotta il capitano che esso traccia internamente per ogni formazione come vero capitano di formazione, così che il nostro sistema di potenziamenti possa riconoscerlo. [Predefinito: attivato]" />
+		<string id="BB_125" text="Assegna capitani di formazione di riserva" />
+		<string id="BB_126" text="Se Immersive Battlefields non è presente, assegna i nostri capitani alle formazioni che ne sono prive (preferisce gli eroi, altrimenti la truppa di livello più alto). [Predefinito: attivato]" />
+		<string id="BB_127" text="Registrazione per il debug" />
+		<string id="BB_128" text="Registrazione per il debug. [Predefinito: disattivato]" />
+		<string id="BB_129" text="Registro solo per il giocatore" />
+		<string id="BB_130" text="Se la registrazione è attivata, verranno mostrati solo i registri dei potenziamenti avviati dal giocatore. [Predefinito: disattivato]" />
+		<string id="BB_131" text="Potenziamenti infiniti (debug)" />
+		<string id="BB_132" text="Capitani, generali e giocatore non esauriscono mai usi dei potenziamenti né ricariche. Solo per i test, non destinato al gioco normale. [Predefinito: disattivato]" />
+		<string id="BB_133" text="Icone dei potenziamenti" />
+		<string id="BB_134" text="Opacità massima delle icone" />
+		<string id="BB_135" text="L'opacità massima che le icone dei potenziamenti sopra la testa delle truppe possono raggiungere a distanza media. Le icone continuano a dissolversi da molto vicino o molto lontano, indipendentemente da questa impostazione; abbassandola diventano più trasparenti in generale. [Predefinito: 1.00]" />
+		<string id="BB_136" text="Attiva le icone dei potenziamenti" />
+		<string id="BB_137" text="Mostra icone sopra la testa delle truppe in battaglia quando hanno un potenziamento attivo. Disattiva per nascondere completamente tutte le icone dei potenziamenti. [Predefinito: attivato]" />
+	</strings>
+</base>

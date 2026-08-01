@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="module_sound">
+    <module_sounds>
+        <module_sound name="battleboosts_shout_morale_male" is_2d="false" sound_category="mission_voice_shout" min_pitch_multiplier="0.9" max_pitch_multiplier="1.1">
+            <variation path="battleboosts_shout_morale_male.ogg" weight="1.0" />
+        </module_sound>
+        <module_sound name="battleboosts_shout_morale_female" is_2d="false" sound_category="mission_voice_shout" min_pitch_multiplier="0.9" max_pitch_multiplier="1.1">
+            <variation path="battleboosts_shout_morale_female.ogg" weight="1.0" />
+        </module_sound>
+        <module_sound name="battleboosts_shout_movement_speed_male" is_2d="false" sound_category="mission_voice_shout" min_pitch_multiplier="0.9" max_pitch_multiplier="1.1">
+            <variation path="battleboosts_shout_movement_speed_male.ogg" weight="1.0" />
+        </module_sound>
+        <module_sound name="battleboosts_shout_movement_speed_female" is_2d="false" sound_category="mission_voice_shout" min_pitch_multiplier="0.9" max_pitch_multiplier="1.1">
+            <variation path="battleboosts_shout_movement_speed_female.ogg" weight="1.0" />
+        </module_sound>
+        <module_sound name="battleboosts_shout_attack_speed_male" is_2d="false" sound_category="mission_voice_shout" min_pitch_multiplier="0.9" max_pitch_multiplier="1.1">
+            <variation path="battleboosts_shout_attack_speed_male.ogg" weight="1.0" />
+        </module_sound>
+        <module_sound name="battleboosts_shout_attack_speed_female" is_2d="false" sound_category="mission_voice_shout" min_pitch_multiplier="0.9" max_pitch_multiplier="1.1">
+            <variation path="battleboosts_shout_attack_speed_female.ogg" weight="1.0" />
+        </module_sound>
+        <module_sound name="battleboosts_shout_defence_male" is_2d="false" sound_category="mission_voice_shout" min_pitch_multiplier="0.9" max_pitch_multiplier="1.1">
+            <variation path="battleboosts_shout_defence_male.ogg" weight="1.0" />
+        </module_sound>
+        <module_sound name="battleboosts_shout_defence_female" is_2d="false" sound_category="mission_voice_shout" min_pitch_multiplier="0.9" max_pitch_multiplier="1.1">
+            <variation path="battleboosts_shout_defence_female.ogg" weight="1.0" />
+        </module_sound>
+        <module_sound name="battleboosts_shout_attack_damage_male" is_2d="false" sound_category="mission_voice_shout" min_pitch_multiplier="0.9" max_pitch_multiplier="1.1">
+            <variation path="battleboosts_shout_attack_damage_male.ogg" weight="1.0" />
+        </module_sound>
+        <module_sound name="battleboosts_shout_attack_damage_female" is_2d="false" sound_category="mission_voice_shout" min_pitch_multiplier="0.9" max_pitch_multiplier="1.1">
+            <variation path="battleboosts_shout_attack_damage_female.ogg" weight="1.0" />
+        </module_sound>
+        <module_sound name="battleboosts_shout_health_regeneration_male" is_2d="false" sound_category="mission_voice_shout" min_pitch_multiplier="0.9" max_pitch_multiplier="1.1">
+            <variation path="battleboosts_shout_health_regeneration_male.ogg" weight="1.0" />
+        </module_sound>
+        <module_sound name="battleboosts_shout_health_regeneration_female" is_2d="false" sound_category="mission_voice_shout" min_pitch_multiplier="0.9" max_pitch_multiplier="1.1">
+            <variation path="battleboosts_shout_health_regeneration_female.ogg" weight="1.0" />
+        </module_sound>
+        <module_sound name="battleboosts_receive_morale_male" is_2d="false" sound_category="mission_voice" min_pitch_multiplier="0.9" max_pitch_multiplier="1.1">
+            <variation path="battleboosts_receive_morale_male.ogg" weight="1.0" />
+        </module_sound>
+        <module_sound name="battleboosts_receive_morale_female" is_2d="false" sound_category="mission_voice" min_pitch_multiplier="0.9" max_pitch_multiplier="1.1">
+            <variation path="battleboosts_receive_morale_female.ogg" weight="1.0" />
+        </module_sound>
+        <module_sound name="battleboosts_receive_movement_speed_male" is_2d="false" sound_category="mission_voice" min_pitch_multiplier="0.9" max_pitch_multiplier="1.1">
+            <variation path="battleboosts_receive_movement_speed_male.ogg" weight="1.0" />
+        </module_sound>
+        <module_sound name="battleboosts_receive_movement_speed_female" is_2d="false" sound_category="mission_voice" min_pitch_multiplier="0.9" max_pitch_multiplier="1.1">
+            <variation path="battleboosts_receive_movement_speed_female.ogg" weight="1.0" />
+        </module_sound>
+        <module_sound name="battleboosts_receive_attack_speed_male" is_2d="false" sound_category="mission_voice" min_pitch_multiplier="0.9" max_pitch_multiplier="1.1">
+            <variation path="battleboosts_receive_attack_speed_male.ogg" weight="1.0" />
+        </module_sound>
+        <module_sound name="battleboosts_receive_attack_speed_female" is_2d="false" sound_category="mission_voice" min_pitch_multiplier="0.9" max_pitch_multiplier="1.1">
+            <variation path="battleboosts_receive_attack_speed_female.ogg" weight="1.0" />
+        </module_sound>
+        <module_sound name="battleboosts_receive_defence_male" is_2d="false" sound_category="mission_voice" min_pitch_multiplier="0.9" max_pitch_multiplier="1.1">
+            <variation path="battleboosts_receive_defence_male.ogg" weight="1.0" />
+        </module_sound>
+        <module_sound name="battleboosts_receive_defence_female" is_2d="false" sound_category="mission_voice" min_pitch_multiplier="0.9" max_pitch_multiplier="1.1">
+            <variation path="battleboosts_receive_defence_female.ogg" weight="1.0" />
+        </module_sound>
+        <module_sound name="battleboosts_receive_attack_damage_male" is_2d="false" sound_category="mission_voice" min_pitch_multiplier="0.9" max_pitch_multiplier="1.1">
+            <variation path="battleboosts_receive_attack_damage_male.ogg" weight="1.0" />
+        </module_sound>
+        <module_sound name="battleboosts_receive_attack_damage_female" is_2d="false" sound_category="mission_voice" min_pitch_multiplier="0.9" max_pitch_multiplier="1.1">
+            <variation path="battleboosts_receive_attack_damage_female.ogg" weight="1.0" />
+        </module_sound>
+        <module_sound name="battleboosts_receive_health_regeneration_male" is_2d="false" sound_category="mission_voice" min_pitch_multiplier="0.9" max_pitch_multiplier="1.1">
+            <variation path="battleboosts_receive_health_regeneration_male.ogg" weight="1.0" />
+        </module_sound>
+        <module_sound name="battleboosts_receive_health_regeneration_female" is_2d="false" sound_category="mission_voice" min_pitch_multiplier="0.9" max_pitch_multiplier="1.1">
+            <variation path="battleboosts_receive_health_regeneration_female.ogg" weight="1.0" />
+        </module_sound>
+    </module_sounds>
+</base>

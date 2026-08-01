@@ -1,0 +1,145 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Deutsch" />
+	</tags>
+	<strings>
+		<string id="BB_001" text="Kampf-Boosts" />
+		<string id="BB_002" text="Ausgewählter Anfeuerungs-Boost: {BOOST}" />
+		<string id="BB_003" text="Nur ein Armeegeneral oder Formationshauptmann kann Boosts einsetzen." />
+		<string id="BB_004" text="Ein Boost ist bereits aktiv — warte, bis er abläuft. ({BOOST}, noch {SECONDS}s)" />
+		<string id="BB_005" text="Bedingungen nicht erfüllt oder keine Einsätze für diesen Boost übrig." />
+		<string id="BB_006" text="Du hast einen feindlichen Helden erschlagen und einen Bonus-Boost {BOOST} erhalten!" />
+		<string id="BB_007" text="{LEADER} hat einen Helden erschlagen und alle Boosts aufgefüllt — Ärger zieht auf!" />
+		<string id="BB_008" text="{LEADER} hat {PRONOUN} {GROUP} mit dem Boost {BOOST} verstärkt." />
+		<string id="BB_009" text="seine" />
+		<string id="BB_010" text="ihre" />
+		<string id="BB_011" text="Armee" />
+		<string id="BB_012" text="Einheit" />
+		<string id="BB_013" text="Angriffsschaden" />
+		<string id="BB_014" text="Angriffsgeschwindigkeit" />
+		<string id="BB_015" text="Verteidigung" />
+		<string id="BB_016" text="Bewegungsgeschwindigkeit" />
+		<string id="BB_017" text="Moral" />
+		<string id="BB_018" text="Gesundheitsregeneration" />
+		<string id="BB_019" text="Haupteinstellungen" />
+		<string id="BB_020" text="KI-Boosts" />
+		<string id="BB_021" text="Persönlichkeit (Eigenschaften)" />
+		<string id="BB_022" text="Boost-Vorteile" />
+		<string id="BB_023" text="Boost-Bedingungen: Allgemein" />
+		<string id="BB_024" text="Boost-Bedingungen: Angriffsschaden, Angriffsgeschwindigkeit &amp; Verteidigung" />
+		<string id="BB_025" text="Boost-Bedingungen: Bewegungsgeschwindigkeit" />
+		<string id="BB_026" text="Boost-Bedingungen: Moral" />
+		<string id="BB_027" text="Boost-Bedingungen: Gesundheitsregeneration" />
+		<string id="BB_028" text="Boost-Auffüllungen" />
+		<string id="BB_029" text="Zuweisung von Formationshauptleuten" />
+		<string id="BB_030" text="Technische Einstellungen" />
+		<string id="BB_031" text="Diese Modifikation aktivieren" />
+		<string id="BB_032" text="Diese Modifikation ein- oder ausschalten. [Standard: aktiviert]" />
+		<string id="BB_033" text="Boost-Taste" />
+		<string id="BB_034" text="Taste zum Verstärken der Truppen in der Schlacht. Bei ungültigem Wert wird standardmäßig V verwendet. [Standard: V]" />
+		<string id="BB_035" text="Boost-Wechseltaste" />
+		<string id="BB_036" text="Taste zum Durchschalten der verfügbaren Boosts. Bei ungültigem Wert wird standardmäßig B verwendet. [Standard: B]" />
+		<string id="BB_037" text="Boost-Dauer" />
+		<string id="BB_038" text="Wie lange der gewählte Boost anhält, in Sekunden. Gilt für KI- und Spieler-Boosts. Wird durch die Eigenschaft Berechnend des Anführers verlängert oder verkürzt. [Standard: 30.0]" />
+		<string id="BB_039" text="Nachricht zum gewählten Boost anzeigen" />
+		<string id="BB_040" text="Zeigt eine Bildschirmnachricht mit dem gewählten Boost an, wenn du mit der Boost-Wechseltaste durchschaltest. [Standard: aktiviert]" />
+		<string id="BB_041" text="Boost-Abklingzeit" />
+		<string id="BB_042" text="Wie lange ein Anführer warten muss, bevor er erneut einen Boost einsetzen kann, in Sekunden. Gilt für KI und Spieler, verkürzt durch die Eigenschaft Ehre des Anführers. [Standard: 60.0]" />
+		<string id="BB_043" text="KI-Boosts aktivieren" />
+		<string id="BB_044" text="Erlaubt KI-Lords als Generälen und Hauptleuten, ihre Truppen in der Schlacht zu verstärken. [Standard: aktiviert]" />
+		<string id="BB_045" text="Verbündete Boosts ankündigen" />
+		<string id="BB_046" text="Zeigt eine Schlachtnachricht, wenn ein verbündeter Armeegeneral oder Formationshauptmann seine Truppen verstärkt. [Standard: aktiviert]" />
+		<string id="BB_047" text="Feindliche Boosts ankündigen" />
+		<string id="BB_048" text="Zeigt eine Schlachtnachricht, wenn ein feindlicher Armeegeneral oder Formationshauptmann seine Truppen verstärkt. [Standard: deaktiviert]" />
+		<string id="BB_049" text="KI-Boost-Entscheidungschance" />
+		<string id="BB_050" text="Chance, dass ein KI-Anführer tatsächlich handelt, wenn die Bedingungen eines Boosts bei einer Entscheidungsprüfung erfüllt sind. [Standard: 0.40]" />
+		<string id="BB_051" text="Stärke des Eigenschaftseinflusses" />
+		<string id="BB_052" text="Wie stark die Persönlichkeitseigenschaften eines Anführers seine Boost-Vorteile prägen — gilt gleichermaßen für KI und Spieler. Positive: Tapferkeit stärkt Kampf-Boosts, Berechnend verlängert die Dauer (und die KI-Zuverlässigkeit), Ehre verkürzt die Abklingzeit, Großzügigkeit erhöht die Einsätze, Gnade hebt Heilungs-/Moralobergrenzen an. Negative Eigenschaften zahlen diesen Preis, bekommen aber einen Vorteil: hinterhältige/grausame Anführer verursachen zusätzlichen verstärkten Schaden, impulsive Anführer schlagen und bewegen sich schneller, vorsichtige Anführer halten mehr Verteidigung und heilen mehr, geizige Anführer stärken sich selbst. 0 = Aus, 1 = Subtil (±15%), 2 = Moderat (±30%), 3 = Stark (±50%). Hat keine Wirkung in benutzerdefinierten Schlachten, wo keine Charaktereigenschaften existieren. [Standard: 2]" />
+		<string id="BB_053" text="Maximaler Moralgewinn" />
+		<string id="BB_054" text="Der maximale Moralgewinn für Truppen beim Verstärken. Gilt für KI und Spieler, bevor er durch die Eigenschaft Gnade des Anführers skaliert wird. [Standard: 25]" />
+		<string id="BB_055" text="Menge der Gesundheitsregeneration" />
+		<string id="BB_056" text="Wie viel Gesundheit pro Regenerations-Tick wiederhergestellt wird. Gilt für KI und Spieler, bevor sie durch die Eigenschaft Gnade des Anführers skaliert wird. [Standard: 2.0]" />
+		<string id="BB_057" text="Intervall der Gesundheitsregeneration" />
+		<string id="BB_058" text="Sekunden zwischen den Regenerations-Ticks. Auf die Boost-Dauer begrenzt, damit immer mindestens ein Tick stattfindet. Gilt für KI und Spieler. [Standard: 5.0]" />
+		<string id="BB_059" text="Maximaler Boost-Bonus-Multiplikator" />
+		<string id="BB_060" text="Skaliert, wie mächtig alle Boosts bei voller Fertigkeit werden — der Bonus, der auf die Grundstärke aufgeschlagen wird. Gilt für die Boosts Angriffsschaden, Angriffsgeschwindigkeit, Verteidigung, Bewegungsgeschwindigkeit, Moral und Gesundheitsregeneration, für KI und Spieler. Wird durch die Persönlichkeitseigenschaften des Anführers weiter erhöht oder gesenkt. Z. B. 1.00 = bis zu +100% bei maximaler Fertigkeit, 0.50 = bis zu +50%. [Standard: 1.00]" />
+		<string id="BB_061" text="Fertigkeitsstufe für maximalen Boost" />
+		<string id="BB_062" text="Die Führungs-/Fertigkeitsstufe, bei der maximale Boost-Stärke und Gefolgsabdeckung erreicht werden. Gilt für KI und Spieler. [Standard: 300]" />
+		<string id="BB_063" text="Feindentfernung (Infanterie)" />
+		<string id="BB_064" text="Die größte Infanterieformation muss so nah (oder näher) an ihrer nächsten Feindformation sein, damit die Boosts Angriffsschaden, Angriffsgeschwindigkeit und Verteidigung verfügbar werden. Nur für KI-Entscheidungen. [Standard: 20]" />
+		<string id="BB_065" text="Feindentfernung (Kavallerie)" />
+		<string id="BB_066" text="Wie oben, für die größte Kavallerieformation. Nur für KI-Entscheidungen. [Standard: 50]" />
+		<string id="BB_067" text="Feindentfernung (Bogenschützen)" />
+		<string id="BB_068" text="Wie oben, für jede Bogenschützenformation. Erfordert zudem, dass der Bogenschützenanteil das untenstehende Verhältnis übersteigt. Nur für KI-Entscheidungen. [Standard: 150]" />
+		<string id="BB_069" text="Feindentfernung (berittene Bogenschützen)" />
+		<string id="BB_070" text="Wie oben, für jede Formation berittener Bogenschützen. Erfordert zudem, dass der Anteil berittener Bogenschützen das untenstehende Verhältnis übersteigt. Nur für KI-Entscheidungen. [Standard: 150]" />
+		<string id="BB_071" text="Fernkämpfer-Anteil" />
+		<string id="BB_072" text="Bogenschützen müssen diesen Anteil an den Gesamttruppen der Armee übersteigen, damit die obige Distanzprüfung für Bogenschützen gilt. Nur General, nur KI-Entscheidungen. [Standard: 0.40]" />
+		<string id="BB_073" text="Anteil berittener Bogenschützen" />
+		<string id="BB_074" text="Berittene Bogenschützen müssen diesen Anteil an den Gesamttruppen der Armee übersteigen, damit die obige Distanzprüfung für berittene Bogenschützen gilt. Nur General, nur KI-Entscheidungen. [Standard: 0.30]" />
+		<string id="BB_075" text="Minimale Feindentfernung (Infanterie)" />
+		<string id="BB_076" text="Feinde, die näher als dieser Wert an der größten Infanterieformation sind, stehen bereits im Kontakt, daher löst der Bewegungsgeschwindigkeits-Boost nicht aus. Nur für KI-Entscheidungen. [Standard: 50]" />
+		<string id="BB_077" text="Feindradius (Infanterie)" />
+		<string id="BB_078" text="Maximale Entfernung der nächsten Feindformation zur größten Infanterieformation, damit der Bewegungsgeschwindigkeits-Boost verfügbar wird. Nur für KI-Entscheidungen. [Standard: 200]" />
+		<string id="BB_079" text="Minimale Feindentfernung (Kavallerie)" />
+		<string id="BB_080" text="Wie oben, für die größte Kavallerieformation. Nur für KI-Entscheidungen. [Standard: 50]" />
+		<string id="BB_081" text="Feindradius (Kavallerie)" />
+		<string id="BB_082" text="Wie oben, für die größte Kavallerieformation. Nur für KI-Entscheidungen. [Standard: 200]" />
+		<string id="BB_083" text="Minimale Feindentfernung (Bogenschützen)" />
+		<string id="BB_084" text="Wie oben, für jede Bogenschützenformation. Nur für KI-Entscheidungen. [Standard: 30]" />
+		<string id="BB_085" text="Feindradius (Bogenschützen)" />
+		<string id="BB_086" text="Wie oben, für jede Bogenschützenformation. Nur für KI-Entscheidungen. [Standard: 200]" />
+		<string id="BB_087" text="Minimale Feindentfernung (berittene Bogenschützen)" />
+		<string id="BB_088" text="Wie oben, für jede Formation berittener Bogenschützen. Nur für KI-Entscheidungen. [Standard: 50]" />
+		<string id="BB_089" text="Feindradius (berittene Bogenschützen)" />
+		<string id="BB_090" text="Wie oben, für jede Formation berittener Bogenschützen. Nur für KI-Entscheidungen. [Standard: 300]" />
+		<string id="BB_091" text="Moralschwelle" />
+		<string id="BB_092" text="Moral, bei der oder unter der der Moral-Boost verfügbar wird — Armeedurchschnitt für den General, Durchschnitt der eigenen Formation für Hauptleute. Nur für KI-Entscheidungen. [Standard: 60]" />
+		<string id="BB_093" text="Sichere Distanz des Generals" />
+		<string id="BB_094" text="Für den General: Jede Formation außer berittenen Bogenschützen muss mindestens so weit von ihrer nächsten Feindformation entfernt sein, damit der Moral-Boost als sicher gilt. Nur für KI-Entscheidungen. [Standard: 50]" />
+		<string id="BB_095" text="Sichere Distanz des Hauptmanns (Infanterie)" />
+		<string id="BB_096" text="Für Hauptleute: Eine Infanterieformation muss mindestens so weit von ihrer nächsten Feindformation entfernt sein, damit der Moral-Boost als sicher gilt. Nur für KI-Entscheidungen. [Standard: 100]" />
+		<string id="BB_097" text="Sichere Distanz des Hauptmanns (Kavallerie)" />
+		<string id="BB_098" text="Wie oben, für eine Kavallerieformation. Nur für KI-Entscheidungen. [Standard: 100]" />
+		<string id="BB_099" text="Sichere Distanz des Hauptmanns (Bogenschützen)" />
+		<string id="BB_100" text="Wie oben, für eine Bogenschützenformation. Nur für KI-Entscheidungen. [Standard: 100]" />
+		<string id="BB_101" text="Sichere Distanz des Hauptmanns (berittene Bogenschützen)" />
+		<string id="BB_102" text="Wie oben, für eine Formation berittener Bogenschützen. Nur für KI-Entscheidungen. [Standard: 50]" />
+		<string id="BB_103" text="Anteil verwundeter Truppen" />
+		<string id="BB_104" text="Anteil der Truppen einer Formation, die unter voller Gesundheit sein müssen, damit der Gesundheitsregenerations-Boost verfügbar wird. Nur für KI-Entscheidungen. [Standard: 0.20]" />
+		<string id="BB_105" text="Minimale sichere Distanz (Infanterie)" />
+		<string id="BB_106" text="Die nächste Feindformation der größten Infanterieformation (ohne berittene Bogenschützen) muss mindestens so weit entfernt sein, damit der Gesundheitsregenerations-Boost verfügbar wird. Nur für KI-Entscheidungen. [Standard: 150]" />
+		<string id="BB_107" text="Minimale sichere Distanz (Kavallerie)" />
+		<string id="BB_108" text="Wie oben, für eine Kavallerieformation. Nur für KI-Entscheidungen. [Standard: 100]" />
+		<string id="BB_109" text="Minimale sichere Distanz (Bogenschützen)" />
+		<string id="BB_110" text="Wie oben, für eine Bogenschützenformation. Nur für KI-Entscheidungen. [Standard: 150]" />
+		<string id="BB_111" text="Minimale sichere Distanz (berittene Bogenschützen)" />
+		<string id="BB_112" text="Wie oben, für eine Formation berittener Bogenschützen. Nur für KI-Entscheidungen. [Standard: 100]" />
+		<string id="BB_113" text="Boost-Auffüllung bei Tötungen aktivieren" />
+		<string id="BB_114" text="Das Töten von Feinden in der Schlacht füllt Bonus-Boost-Einsätze für Anführer auf. Gilt für KI und Spieler. [Standard: aktiviert]" />
+		<string id="BB_115" text="Erforderliche Tötungen für KI-Auffüllung" />
+		<string id="BB_116" text="Normale Tötungen, die ein KI-Anführer benötigt, um 1 zufälligen Boost-Einsatz aufzufüllen. Nur KI. [Standard: 1]" />
+		<string id="BB_117" text="Erforderliche Tötungen für Spieler-Auffüllung" />
+		<string id="BB_118" text="Normale Tötungen, die der Spieler benötigt, um 1 zufälligen Boost-Einsatz aufzufüllen. Nur Spieler. [Standard: 5]" />
+		<string id="BB_119" text="Max. Einsätze pro Boost" />
+		<string id="BB_120" text="Die maximale Anzahl an Einsätzen, die ein Anführer für einen einzelnen Boost-Typ halten kann, bevor sie durch die Führungsfertigkeit und die Eigenschaft Großzügigkeit des Anführers skaliert wird. Gilt für KI und Spieler. [Standard: 5]" />
+		<string id="BB_121" text="KI-Auffüllung bei Heldentötung ankündigen" />
+		<string id="BB_122" text="Zeigt eine Warnmeldung, wenn ein KI-Anführer einen feindlichen Helden tötet und alle Boosts auffüllt. Nur KI. [Standard: aktiviert]" />
+		<string id="BB_123" text="Immersive-Battlefields-Hauptleute übernehmen" />
+		<string id="BB_124" text="Wenn Immersive Battlefields erkannt wird, wird der dort intern verfolgte Hauptmann jeder Formation als echter Formationshauptmann übernommen, damit unser Boost-System ihn erkennen kann. [Standard: aktiviert]" />
+		<string id="BB_125" text="Ersatz-Formationshauptleute zuweisen" />
+		<string id="BB_126" text="Wenn Immersive Battlefields nicht vorhanden ist, werden eigenen Formationen ohne Hauptmann eigene Hauptleute zugewiesen (bevorzugt Helden, sonst der Trupp mit der höchsten Stufe). [Standard: aktiviert]" />
+		<string id="BB_127" text="Protokollierung zur Fehlersuche" />
+		<string id="BB_128" text="Protokollierung zur Fehlersuche. [Standard: deaktiviert]" />
+		<string id="BB_129" text="Nur für Spieler protokollieren" />
+		<string id="BB_130" text="Wenn die Protokollierung aktiviert ist, werden nur Protokolle für vom Spieler ausgelöste Boosts angezeigt. [Standard: deaktiviert]" />
+		<string id="BB_131" text="Unendliche Boosts (Debug)" />
+		<string id="BB_132" text="Hauptleuten, Generälen und dem Spieler gehen Boost-Einsätze und Abklingzeiten nie aus. Nur zum Testen, nicht für normales Spielen gedacht. [Standard: deaktiviert]" />
+		<string id="BB_133" text="Boost-Symbole" />
+		<string id="BB_134" text="Maximale Symbol-Deckkraft" />
+		<string id="BB_135" text="Die höchste Deckkraft, die die Boost-Symbole über den Köpfen der Truppen bei mittlerer Entfernung erreichen können. Die Symbole werden aus der Nähe und der Ferne unabhängig von dieser Einstellung weiterhin ausgeblendet; ein niedrigerer Wert macht sie insgesamt transparenter. [Standard: 1.00]" />
+		<string id="BB_136" text="Boost-Symbole aktivieren" />
+		<string id="BB_137" text="Zeigt Symbole über den Köpfen der Truppen in der Schlacht an, wenn sie einen aktiven Boost haben. Deaktivieren, um alle Boost-Symbole vollständig auszublenden. [Standard: aktiviert]" />
+	</strings>
+</base>

@@ -1,0 +1,20 @@
+﻿﻿<Config>
+    <SpriteCategory Name="ui_battleboosts_attack_damage">
+        <AlwaysLoad/>
+    </SpriteCategory>
+    <SpriteCategory Name="ui_battleboosts_attack_speed">
+        <AlwaysLoad/>
+    </SpriteCategory>
+    <SpriteCategory Name="ui_battleboosts_defence">
+        <AlwaysLoad/>
+    </SpriteCategory>
+    <SpriteCategory Name="ui_battleboosts_health_regeneration">
+        <AlwaysLoad/>
+    </SpriteCategory>
+    <SpriteCategory Name="ui_battleboosts_morale">
+        <AlwaysLoad/>
+    </SpriteCategory>
+    <SpriteCategory Name="ui_battleboosts_movement_speed">
+        <AlwaysLoad/>
+    </SpriteCategory>
+</Config>
