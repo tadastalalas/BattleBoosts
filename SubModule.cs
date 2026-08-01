@@ -3,13 +3,14 @@ using BattleBoosts.Logging;
 using BattleBoosts.Patches;
 using BattleBoosts.Views;
 using TaleWorlds.MountAndBlade;
-
+using Bannerlord.UIExtenderEx;
 
 namespace BattleBoosts
 {
     public class SubModule : MBSubModuleBase
     {
         private const string HarmonyId = "BattleBoosts";
+        private readonly UIExtender _extender = new("BattleBoosts");
 
         private Harmony? _harmony;
         private bool _patched;
@@ -18,6 +19,8 @@ namespace BattleBoosts
         {
             base.OnSubModuleLoad();
             ModLogger.Open();
+            _extender.Register(typeof(SubModule).Assembly);
+            _extender.Enable();
         }
 
         protected override void OnBeforeInitialModuleScreenSetAsRoot()

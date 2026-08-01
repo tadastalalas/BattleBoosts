@@ -1,0 +1,26 @@
+<DummyRoot>
+
+    <EncyclopediaDivider MarginTop="30" Parameter.Title="@BattleBoostsText" Parameter.ItemList="..\BattleBoostsGrid" IsVisible="@IsBattleBoostsVisible"/>
+
+    <GridWidget Id="BattleBoostsGrid" DataSource="{BattleBoostsInfo}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" DefaultCellWidth="330" DefaultCellHeight="30" HorizontalAlignment="Left" ColumnCount="2" MarginTop="10" MarginLeft="15" IsVisible="@IsBattleBoostsVisible">
+        <ItemTemplate>
+
+            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="15" MarginTop="3">
+                <Children>
+
+                    <ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" VerticalAlignment="Center">
+                        <Children>
+                            <AutoHideRichTextWidget HeightSizePolicy="CoverChildren" WidthSizePolicy="CoverChildren" VerticalAlignment="Center" Brush="Encyclopedia.Stat.DefinitionText" Text="@Definition" MarginRight="5"/>
+                            <AutoHideRichTextWidget HeightSizePolicy="CoverChildren" WidthSizePolicy="CoverChildren" VerticalAlignment="Center" Brush="Encyclopedia.Stat.ValueText" Text="@Value" PositionYOffset="2"/>
+                        </Children>
+                    </ListPanel>
+
+                    <HintWidget DataSource="{Hint}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint"/>
+
+                </Children>
+            </Widget>
+
+        </ItemTemplate>
+    </GridWidget>
+
+</DummyRoot>

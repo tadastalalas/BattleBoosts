@@ -141,5 +141,27 @@
         <string id="BB_135" text="队伍头顶显示的增益图标在中等距离下可达到的最大不透明度。无论此设置如何，图标在极近或极远处仍会变淡；调低此值会让图标整体更透明。[默认: 1.00]" />
         <string id="BB_136" text="启用增益图标" />
         <string id="BB_137" text="当部队拥有生效中的增益时，在战斗中于其头顶显示图标。禁用可完全隐藏所有增益图标。[默认: 启用]" />
+        <string id="BB_138" text="开战初始增益" />
+        <string id="BB_139" text="每种增益最大次数" />
+        <string id="BB_140" text="受影响部队比例" />
+        <string id="BB_141" text="增益持续时间" />
+        <string id="BB_142" text="增益冷却时间" />
+        <string id="BB_143" text="+{MIN}% – +{MAX}%" />
+        <string id="BB_144" text="+{GAIN} 士气" />
+        <string id="BB_145" text="+{AMOUNT} HP / {INTERVAL}秒" />
+        <string id="BB_146" text="{PCT}%" />
+        <string id="BB_147" text="{SECONDS}秒" />
+        <string id="BB_148" text="战斗开始时根据年龄与慷慨特质获得的增益使用次数。" />
+        <string id="BB_149" text="年龄 {AGE}: {BASE}" />
+        <string id="BB_150" text="{TRAIT} {LEVEL}: {EFFECT}" />
+        <string id="BB_151" text="该英雄在一场战斗中可持有的单种增益最大使用次数。" />
+        <string id="BB_152" text="统御 {VALUE}: {BASE}" />
+        <string id="BB_153" text="根据统御（{VALUE}/{MAX}）决定可获得该英雄增益的追随者比例。" />
+        <string id="BB_154" text="该英雄增益持续多久。基础值：{BASE}秒。" />
+        <string id="BB_155" text="同一种增益再次可用前所需时间。基础值：{BASE}秒。" />
+        <string id="BB_156" text="对部队的效果范围：从未训练（部队技能0）到精锐（部队技能{MAXSKILL}）。统御占30%，部队自身技能占70%。" />
+        <string id="BB_157" text="无特质影响。" />
+        <string id="BB_158" text="精确数值——基于该英雄的统御与魅力（{CHARM}）。" />
+        <string id="BB_159" text="精确数值——基于该英雄的统御与医术（{MEDICINE}）。增益生效期间每{INTERVAL}秒治疗一次。" />
     </strings>
 </base>

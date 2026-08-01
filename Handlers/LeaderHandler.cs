@@ -286,9 +286,10 @@ namespace BattleBoosts.Handlers
             return true;
         }
 
-        private static int ResolveMaxUses(Agent leader)
+        private static int ResolveMaxUses(Agent leader) => ResolveMaxUsesForSkill(leader.GetEffectiveLeaderSkillValue(DefaultSkills.Leadership));
+
+        internal static int ResolveMaxUsesForSkill(int leadership)
         {
-            int leadership = leader.GetEffectiveLeaderSkillValue(DefaultSkills.Leadership);
             if (leadership >= HighSkillThreshold) return UsesAtHighSkill;
             if (leadership >= MidSkillThreshold) return UsesAtMidSkill;
             return UsesAtLowSkill;
@@ -325,7 +326,7 @@ namespace BattleBoosts.Handlers
                 ModLogger.Write($"[StartingBoost] {leader.Name} | Age: {leader.Age:0.0} | AgeBase: {ageBase} | GenBonus: {genBonus} | Granted: {granted}/{count} (cap {state.MaxUses}/type).");
         }
 
-        private static int ResolveStartingBoostCount(float age)
+        internal static int ResolveStartingBoostCount(float age)
         {
             int totalBoosts = BoostTypes.All.Count;
             if (age <= MinStartingBoostAge) return 1;

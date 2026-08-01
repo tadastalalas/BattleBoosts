@@ -141,5 +141,27 @@
         <string id="BB_135" text="부대 머리 위에 표시되는 강화 아이콘이 중간 거리에서 도달할 수 있는 최대 불투명도입니다. 이 설정과 무관하게 아이콘은 매우 가깝거나 멀리 있을 때 계속 옅어집니다. 이 값을 낮추면 아이콘이 전체적으로 더 투명해집니다. [기본값: 1.00]" />
         <string id="BB_136" text="강화 아이콘 활성화" />
         <string id="BB_137" text="활성화된 강화가 있을 때 전투에서 부대 머리 위에 아이콘을 표시합니다. 모든 강화 아이콘을 완전히 숨기려면 비활성화하세요. [기본값: 활성화]" />
+        <string id="BB_138" text="시작 부스트" />
+        <string id="BB_139" text="부스트당 최대 사용 횟수" />
+        <string id="BB_140" text="영향받는 병력" />
+        <string id="BB_141" text="부스트 지속시간" />
+        <string id="BB_142" text="부스트 재사용 대기시간" />
+        <string id="BB_143" text="+{MIN}% – +{MAX}%" />
+        <string id="BB_144" text="사기 +{GAIN}" />
+        <string id="BB_145" text="+{AMOUNT} HP / {INTERVAL}초" />
+        <string id="BB_146" text="{PCT}%" />
+        <string id="BB_147" text="{SECONDS}초" />
+        <string id="BB_148" text="전투 시작 시 나이와 관대함 특성에 따라 부여되는 부스트 사용 횟수." />
+        <string id="BB_149" text="나이 {AGE}: {BASE}" />
+        <string id="BB_150" text="{TRAIT} {LEVEL}: {EFFECT}" />
+        <string id="BB_151" text="이 영웅이 한 전투에서 단일 부스트 유형으로 보유할 수 있는 최대 사용 횟수." />
+        <string id="BB_152" text="리더십 {VALUE}: {BASE}" />
+        <string id="BB_153" text="리더십({VALUE}/{MAX})에 따라 이 영웅의 부스트를 받는 추종자 비율." />
+        <string id="BB_154" text="이 영웅의 부스트 지속 시간. 기본값: {BASE}초." />
+        <string id="BB_155" text="같은 부스트 유형이 다시 준비되기까지 걸리는 시간. 기본값: {BASE}초." />
+        <string id="BB_156" text="병력에 대한 효과: 미숙련(병력 스킬 0)부터 정예(병력 스킬 {MAXSKILL})까지. 리더십 30%, 병력 자체 스킬 70% 비중." />
+        <string id="BB_157" text="특성 영향 없음." />
+        <string id="BB_158" text="정확한 값 — 이 영웅의 리더십과 매력({CHARM}) 기준." />
+        <string id="BB_159" text="정확한 값 — 이 영웅의 리더십과 의술({MEDICINE}) 기준. 부스트 활성 중 {INTERVAL}초마다 치유." />
     </strings>
 </base>

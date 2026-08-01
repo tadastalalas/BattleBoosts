@@ -141,5 +141,27 @@
 		<string id="BB_135" text="La opacidad máxima que pueden alcanzar los iconos de mejora sobre la cabeza de las tropas a media distancia. Los iconos igualmente se atenúan de muy cerca o muy lejos, sin importar este ajuste; reducirlo los hace más transparentes en general. [Por defecto: 1.00]" />
 		<string id="BB_136" text="Activar iconos de mejora" />
 		<string id="BB_137" text="Muestra iconos sobre la cabeza de las tropas en batalla cuando tienen una mejora activa. Desactívalo para ocultar por completo todos los iconos de mejora. [Por defecto: activado]" />
+		<string id="BB_138" text="Impulsos iniciales" />
+		<string id="BB_139" text="Usos máximos por impulso" />
+		<string id="BB_140" text="Tropas afectadas" />
+		<string id="BB_141" text="Duración del impulso" />
+		<string id="BB_142" text="Enfriamiento del impulso" />
+		<string id="BB_143" text="+{MIN}% – +{MAX}%" />
+		<string id="BB_144" text="+{GAIN} de moral" />
+		<string id="BB_145" text="+{AMOUNT} PV / {INTERVAL}s" />
+		<string id="BB_146" text="{PCT}%" />
+		<string id="BB_147" text="{SECONDS}s" />
+		<string id="BB_148" text="Usos de impulso otorgados al inicio de la batalla según edad y Generosidad." />
+		<string id="BB_149" text="Edad {AGE}: {BASE}" />
+		<string id="BB_150" text="{TRAIT} {LEVEL}: {EFFECT}" />
+		<string id="BB_151" text="Máximo de usos de un único tipo de impulso que este héroe puede tener en una batalla." />
+		<string id="BB_152" text="Liderazgo {VALUE}: {BASE}" />
+		<string id="BB_153" text="Porcentaje de seguidores que reciben los impulsos de este héroe, según Liderazgo ({VALUE}/{MAX})." />
+		<string id="BB_154" text="Cuánto duran los impulsos de este héroe. Base: {BASE}s." />
+		<string id="BB_155" text="Tiempo hasta que el mismo tipo de impulso vuelve a estar listo. Base: {BASE}s." />
+		<string id="BB_156" text="Efecto en tropas, desde inexpertas (habilidad de tropa 0) hasta élite (habilidad de tropa {MAXSKILL}). Liderazgo pesa 30% y la habilidad propia de la tropa 70%." />
+		<string id="BB_157" text="Sin influencia de rasgos." />
+		<string id="BB_158" text="Valor exacto — basado en Liderazgo y Encanto ({CHARM}) de este héroe." />
+		<string id="BB_159" text="Valor exacto — basado en Liderazgo y Medicina ({MEDICINE}) de este héroe. Cura cada {INTERVAL}s mientras el impulso está activo." />
 	</strings>
 </base>

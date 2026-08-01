@@ -141,5 +141,27 @@
 		<string id="BB_135" text="Die höchste Deckkraft, die die Boost-Symbole über den Köpfen der Truppen bei mittlerer Entfernung erreichen können. Die Symbole werden aus der Nähe und der Ferne unabhängig von dieser Einstellung weiterhin ausgeblendet; ein niedrigerer Wert macht sie insgesamt transparenter. [Standard: 1.00]" />
 		<string id="BB_136" text="Boost-Symbole aktivieren" />
 		<string id="BB_137" text="Zeigt Symbole über den Köpfen der Truppen in der Schlacht an, wenn sie einen aktiven Boost haben. Deaktivieren, um alle Boost-Symbole vollständig auszublenden. [Standard: aktiviert]" />
+		<string id="BB_138" text="Start-Boosts" />
+		<string id="BB_139" text="Max. Einsätze pro Boost" />
+		<string id="BB_140" text="Betroffene Truppen" />
+		<string id="BB_141" text="Boost-Dauer" />
+		<string id="BB_142" text="Boost-Abklingzeit" />
+		<string id="BB_143" text="+{MIN}% – +{MAX}%" />
+		<string id="BB_144" text="+{GAIN} Moral" />
+		<string id="BB_145" text="+{AMOUNT} LP / {INTERVAL}s" />
+		<string id="BB_146" text="{PCT}%" />
+		<string id="BB_147" text="{SECONDS}s" />
+		<string id="BB_148" text="Boost-Einsätze, die zu Kampfbeginn basierend auf Alter und Großzügigkeit gewährt werden." />
+		<string id="BB_149" text="Alter {AGE}: {BASE}" />
+		<string id="BB_150" text="{TRAIT} {LEVEL}: {EFFECT}" />
+		<string id="BB_151" text="Maximale Einsätze eines einzelnen Boost-Typs, die dieser Held in einer Schlacht halten kann." />
+		<string id="BB_152" text="Führung {VALUE}: {BASE}" />
+		<string id="BB_153" text="Anteil der Gefolgsleute, die die Boosts dieses Helden erhalten, basierend auf Führung ({VALUE}/{MAX})." />
+		<string id="BB_154" text="Wie lange die Boosts dieses Helden anhalten. Basis: {BASE}s." />
+		<string id="BB_155" text="Zeit, bis derselbe Boost-Typ wieder bereit ist. Basis: {BASE}s." />
+		<string id="BB_156" text="Wirkung auf Truppen, von untrainiert (Truppenfertigkeit 0) bis Elite (Truppenfertigkeit {MAXSKILL}). Führung zählt zu 30%, die eigene Truppenfertigkeit zu 70%." />
+		<string id="BB_157" text="Kein Eigenschaftseinfluss." />
+		<string id="BB_158" text="Exakter Wert — basiert auf Führung und Charme ({CHARM}) dieses Helden." />
+		<string id="BB_159" text="Exakter Wert — basiert auf Führung und Medizin ({MEDICINE}) dieses Helden. Heilt alle {INTERVAL}s, solange der Boost aktiv ist." />
 	</strings>
 </base>

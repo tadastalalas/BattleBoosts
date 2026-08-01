@@ -10,3 +10,4 @@ D:\Modding\Bannerlord\My Mod Creation\LordsBoostTheirTroops\obj\x64\Debug\net6\B
 D:\Modding\Bannerlord\My Mod Creation\LordsBoostTheirTroops\obj\x64\Debug\net6\refint\BattleBoosts.dll
 D:\Modding\Bannerlord\My Mod Creation\LordsBoostTheirTroops\obj\x64\Debug\net6\BattleBoosts.pdb
 D:\Modding\Bannerlord\My Mod Creation\LordsBoostTheirTroops\obj\x64\Debug\net6\ref\BattleBoosts.dll
+D:\Modding\Bannerlord\My Mod Creation\LordsBoostTheirTroops\obj\x64\Debug\net6\LordsBoostTheirTroops.sourcelink.json

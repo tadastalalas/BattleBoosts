@@ -141,5 +141,27 @@
 		<string id="BB_135" text="Askerlerin başı üzerindeki güçlendirme simgelerinin orta mesafede erişebileceği azami opaklık. Simgeler bu ayardan bağımsız olarak çok yakında veya çok uzakta yine de solar; bu değeri düşürmek onları genel olarak daha saydam yapar. [Varsayılan: 1.00]" />
 		<string id="BB_136" text="Güçlendirme Simgelerini Etkinleştir" />
 		<string id="BB_137" text="Aktif bir güçlendirmeye sahip olduklarında askerlerin başı üzerinde savaşta simgeler gösterir. Tüm güçlendirme simgelerini tamamen gizlemek için devre dışı bırakın. [Varsayılan: etkin]" />
+		<string id="BB_138" text="Başlangıç Takviyeleri" />
+		<string id="BB_139" text="Takviye Başına Azami Kullanım" />
+		<string id="BB_140" text="Etkilenen Birlikler" />
+		<string id="BB_141" text="Takviye Süresi" />
+		<string id="BB_142" text="Takviye Bekleme Süresi" />
+		<string id="BB_143" text="+{MIN}% – +{MAX}%" />
+		<string id="BB_144" text="+{GAIN} moral" />
+		<string id="BB_145" text="+{AMOUNT} HP / {INTERVAL}sn" />
+		<string id="BB_146" text="%{PCT}" />
+		<string id="BB_147" text="{SECONDS}sn" />
+		<string id="BB_148" text="Savaş başında yaşa ve Cömertlik özelliğine göre verilen takviye kullanımları." />
+		<string id="BB_149" text="Yaş {AGE}: {BASE}" />
+		<string id="BB_150" text="{TRAIT} {LEVEL}: {EFFECT}" />
+		<string id="BB_151" text="Bu kahramanın tek bir takviye türü için bir savaşta tutabileceği en yüksek kullanım sayısı." />
+		<string id="BB_152" text="Liderlik {VALUE}: {BASE}" />
+		<string id="BB_153" text="Bu kahramanın takviyelerinden etkilenen takipçi oranı, Liderlik değerine göre ({VALUE}/{MAX})." />
+		<string id="BB_154" text="Bu kahramanın takviyeleri ne kadar sürer. Temel: {BASE}sn." />
+		<string id="BB_155" text="Aynı takviye türünün yeniden hazır olması için gereken süre. Temel: {BASE}sn." />
+		<string id="BB_156" text="Birlikler üzerindeki etki: eğitimsizden (birlik becerisi 0) elite (birlik becerisi {MAXSKILL}) kadar. Ağırlık: Liderlik %30, birliğin kendi becerisi %70." />
+		<string id="BB_157" text="Özellik etkisi yok." />
+		<string id="BB_158" text="Kesin değer — bu kahramanın Liderlik ve Cazibe ({CHARM}) değerlerine göre." />
+		<string id="BB_159" text="Kesin değer — bu kahramanın Liderlik ve Tıp ({MEDICINE}) değerlerine göre. Takviye aktifken her {INTERVAL}sn iyileştirir." />
 	</strings>
 </base>
