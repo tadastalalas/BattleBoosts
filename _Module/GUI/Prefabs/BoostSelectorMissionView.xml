@@ -1,0 +1,57 @@
+﻿<Prefab>
+    <Window>
+        <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DoNotAcceptEvents="true" IsVisible="@IsVisible">
+            <Children>
+                <ListPanel DataSource="{Icons}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren"
+                           HorizontalAlignment="Right" VerticalAlignment="Bottom"
+                           MarginRight="25" MarginBottom="210" MarginLeft="16"
+                           StackLayout.LayoutMethod="HorizontalLeftToRight">
+                    <ItemTemplate>
+                        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed"
+                                SuggestedWidth="42" SuggestedHeight="58" MarginRight="16">
+                            <Children>
+                                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed"
+                                        SuggestedWidth="42" SuggestedHeight="42"
+                                        HorizontalAlignment="Center" VerticalAlignment="Top">
+                                    <Children>
+                                        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed"
+                                                SuggestedWidth="@IconSize" SuggestedHeight="@IconSize"
+                                                HorizontalAlignment="Center" VerticalAlignment="Center"
+                                                Sprite="@Sprite" Color="#FFFFFFFF" AlphaFactor="@IconOpacity" />
+                                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                    HorizontalAlignment="Center" VerticalAlignment="Center"
+                                                    Text="@TimerText" Brush="LoadoutPresets.Status.Text"
+                                                    Brush.FontSize="16" Brush.TextHorizontalAlignment="Center"
+                                                    Color="#FFFFFFFF" IsVisible="@IsActive" />
+                                    </Children>
+                                </Widget>
+                                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed"
+                                            SuggestedHeight="16"
+                                            HorizontalAlignment="Center" VerticalAlignment="Bottom"
+                                            Text="@UsesRemainingText" Brush="LoadoutPresets.Status.Text"
+                                            Brush.FontSize="14" Brush.TextHorizontalAlignment="Center"
+                                            Color="#8C8C8CFF" IsVisible="@IsUnavailable" />
+                                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed"
+                                            SuggestedHeight="16"
+                                            HorizontalAlignment="Center" VerticalAlignment="Bottom"
+                                            Text="@UsesRemainingText" Brush="LoadoutPresets.Status.Text"
+                                            Brush.FontSize="14" Brush.TextHorizontalAlignment="Center"
+                                            Color="#C9B996FF" IsVisible="@IsAvailable" />
+                            </Children>
+                        </Widget>
+                    </ItemTemplate>
+                </ListPanel>
+                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed"
+                        SuggestedWidth="@RefillBarWidth" SuggestedHeight="2"
+                        HorizontalAlignment="Right" VerticalAlignment="Bottom"
+                        MarginRight="25" MarginBottom="201">
+                    <Children>
+                        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent"
+                                SuggestedWidth="@RefillFillWidth" HorizontalAlignment="Left"
+                                Sprite="BlankWhiteSquare_9" Color="#D1B662DD" />
+                    </Children>
+                </Widget>
+            </Children>
+        </Widget>
+    </Window>
+</Prefab>

@@ -1,0 +1,145 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Polski" />
+	</tags>
+	<strings>
+		<string id="BB_001" text="Wzmocnienia bojowe" />
+		<string id="BB_002" text="Wybrane wzmocnienie okrzyku: {BOOST}" />
+		<string id="BB_003" text="Tylko generał armii lub kapitan formacji może używać wzmocnień." />
+		<string id="BB_004" text="Wzmocnienie jest już aktywne — poczekaj, aż wygaśnie. ({BOOST}, pozostało {SECONDS}s)" />
+		<string id="BB_005" text="Warunki niespełnione lub brak pozostałych użyć tego wzmocnienia." />
+		<string id="BB_006" text="Pokonano wrogiego bohatera — otrzymujesz dodatkowe wzmocnienie {BOOST}!" />
+		<string id="BB_007" text="{LEADER} zabija bohatera i odnawia wszystkie wzmocnienia — szykują się kłopoty!" />
+		<string id="BB_008" text="{LEADER} wzmacnia {PRONOUN} {GROUP} wzmocnieniem {BOOST}." />
+		<string id="BB_009" text="swoją" />
+		<string id="BB_010" text="swoją" />
+		<string id="BB_011" text="armię" />
+		<string id="BB_012" text="kompanię" />
+		<string id="BB_013" text="Obrażenia ataku" />
+		<string id="BB_014" text="Szybkość ataku" />
+		<string id="BB_015" text="Obrona" />
+		<string id="BB_016" text="Szybkość ruchu" />
+		<string id="BB_017" text="Morale" />
+		<string id="BB_018" text="Regeneracja zdrowia" />
+		<string id="BB_019" text="Ustawienia główne" />
+		<string id="BB_020" text="Wzmocnienia SI" />
+		<string id="BB_021" text="Osobowość (cechy)" />
+		<string id="BB_022" text="Korzyści ze wzmocnień" />
+		<string id="BB_023" text="Warunki wzmocnień: ogólne" />
+		<string id="BB_024" text="Warunki wzmocnień: obrażenia ataku, szybkość ataku i obrona" />
+		<string id="BB_025" text="Warunki wzmocnień: szybkość ruchu" />
+		<string id="BB_026" text="Warunki wzmocnień: morale" />
+		<string id="BB_027" text="Warunki wzmocnień: regeneracja zdrowia" />
+		<string id="BB_028" text="Odnawianie wzmocnień" />
+		<string id="BB_029" text="Przydzielanie kapitanów formacji" />
+		<string id="BB_030" text="Ustawienia techniczne" />
+		<string id="BB_031" text="Włącz tę modyfikację" />
+		<string id="BB_032" text="Włącza lub wyłącza tę modyfikację. [Domyślnie: włączone]" />
+		<string id="BB_033" text="Klawisz wzmocnienia" />
+		<string id="BB_034" text="Klawisz do wzmacniania oddziałów w bitwie. Jeśli wartość jest nieprawidłowa, domyślnie będzie to V. [Domyślnie: V]" />
+		<string id="BB_035" text="Klawisz zmiany wzmocnienia" />
+		<string id="BB_036" text="Klawisz do przełączania dostępnych wzmocnień. Jeśli wartość jest nieprawidłowa, domyślnie będzie to B. [Domyślnie: B]" />
+		<string id="BB_037" text="Czas trwania wzmocnienia" />
+		<string id="BB_038" text="Jak długo działa wybrane wzmocnienie, w sekundach. Dotyczy wzmocnień SI i gracza. Wydłużany lub skracany przez cechę Wyrachowanie dowódcy. [Domyślnie: 30.0]" />
+		<string id="BB_039" text="Pokazuj komunikat o wybranym wzmocnieniu" />
+		<string id="BB_040" text="Pokazuje komunikat na ekranie z wybranym wzmocnieniem podczas przełączania klawiszem zmiany wzmocnienia. [Domyślnie: włączone]" />
+		<string id="BB_041" text="Czas odnowienia wzmocnienia" />
+		<string id="BB_042" text="Jak długo dowódca musi czekać przed ponownym użyciem wzmocnienia, w sekundach. Dotyczy SI i gracza, skracany przez cechę Honor dowódcy. [Domyślnie: 60.0]" />
+		<string id="BB_043" text="Włącz wzmocnienia SI" />
+		<string id="BB_044" text="Pozwala lordom SI jako generałom i kapitanom wzmacniać swoje oddziały w bitwie. [Domyślnie: włączone]" />
+		<string id="BB_045" text="Ogłaszaj wzmocnienia sojuszników" />
+		<string id="BB_046" text="Pokazuje komunikat bitewny, gdy sojuszniczy generał armii lub kapitan formacji wzmacnia swoje oddziały. [Domyślnie: włączone]" />
+		<string id="BB_047" text="Ogłaszaj wzmocnienia wrogów" />
+		<string id="BB_048" text="Pokazuje komunikat bitewny, gdy wrogi generał armii lub kapitan formacji wzmacnia swoje oddziały. [Domyślnie: wyłączone]" />
+		<string id="BB_049" text="Szansa decyzji SI o wzmocnieniu" />
+		<string id="BB_050" text="Szansa, że dowódca SI faktycznie zadziała, gdy warunki wzmocnienia są spełnione podczas sprawdzania decyzji. [Domyślnie: 0.40]" />
+		<string id="BB_051" text="Siła wpływu cech" />
+		<string id="BB_052" text="Jak mocno cechy osobowości dowódcy kształtują korzyści ze wzmocnień — dotyczy w równym stopniu SI i gracza. Pozytywne: Męstwo wzmacnia bojowe wzmocnienia, Wyrachowanie wydłuża czas trwania (i niezawodność decyzji SI), Honor skraca odnowienie, Hojność dodaje użycia, Miłosierdzie podnosi limity leczenia/morale. Negatywne cechy płacą tę cenę, ale zyskują przewagę: podstępni/okrutni lordowie zadają dodatkowe obrażenia ze wzmocnień, impulsywni lordowie atakują i poruszają się szybciej, ostrożni lordowie utrzymują wyższą Obronę i leczą więcej, skąpi lordowie wzmacniają samych siebie. 0 = wył., 1 = subtelnie (±15%), 2 = umiarkowanie (±30%), 3 = mocno (±50%). Nie działa w bitwach niestandardowych, gdzie nie istnieją cechy postaci. [Domyślnie: 2]" />
+		<string id="BB_053" text="Maksymalny przyrost morale" />
+		<string id="BB_054" text="Maksymalny przyrost morale oddziałów przy wzmocnieniu. Dotyczy SI i gracza, przed skalowaniem przez cechę Miłosierdzie dowódcy. [Domyślnie: 25]" />
+		<string id="BB_055" text="Ilość regeneracji zdrowia" />
+		<string id="BB_056" text="Ile zdrowia jest przywracane na jeden cykl regeneracji. Dotyczy SI i gracza, przed skalowaniem przez cechę Miłosierdzie dowódcy. [Domyślnie: 2.0]" />
+		<string id="BB_057" text="Interwał regeneracji zdrowia" />
+		<string id="BB_058" text="Sekundy między cyklami regeneracji zdrowia. Ograniczony do czasu trwania wzmocnienia, aby zawsze nastąpił co najmniej jeden cykl. Dotyczy SI i gracza. [Domyślnie: 5.0]" />
+		<string id="BB_059" text="Maksymalny mnożnik premii wzmocnienia" />
+		<string id="BB_060" text="Skaluje, jak potężne stają się wszystkie wzmocnienia przy maksymalnej umiejętności — premia dodawana ponad siłę bazową. Dotyczy wzmocnień obrażeń ataku, szybkości ataku, obrony, szybkości ruchu, morale i regeneracji zdrowia, dla SI i gracza. Dodatkowo podnoszona lub obniżana przez cechy osobowości dowódcy. Np. 1.00 = do +100% przy maksymalnej umiejętności, 0.50 = do +50%. [Domyślnie: 1.00]" />
+		<string id="BB_061" text="Poziom umiejętności dla maksymalnego wzmocnienia" />
+		<string id="BB_062" text="Poziom Przywództwa/umiejętności, przy którym osiągana jest maksymalna siła wzmocnienia i pokrycie towarzyszy. Dotyczy SI i gracza. [Domyślnie: 300]" />
+		<string id="BB_063" text="Odległość wroga (piechota)" />
+		<string id="BB_064" text="Największa formacja piechoty musi być tak blisko (lub bliżej) najbliższej formacji wroga, aby wzmocnienia obrażeń ataku, szybkości ataku i obrony stały się dostępne. Tylko dla decyzji SI. [Domyślnie: 20]" />
+		<string id="BB_065" text="Odległość wroga (kawaleria)" />
+		<string id="BB_066" text="Tak samo jak wyżej, dla największej formacji kawalerii. Tylko dla decyzji SI. [Domyślnie: 50]" />
+		<string id="BB_067" text="Odległość wroga (łucznicy)" />
+		<string id="BB_068" text="Tak samo jak wyżej, dla dowolnej formacji łuczników. Wymaga też, aby łucznicy przekraczali poniższy odsetek. Tylko dla decyzji SI. [Domyślnie: 150]" />
+		<string id="BB_069" text="Odległość wroga (łucznicy konni)" />
+		<string id="BB_070" text="Tak samo jak wyżej, dla dowolnej formacji łuczników konnych. Wymaga też, aby łucznicy konni przekraczali poniższy odsetek. Tylko dla decyzji SI. [Domyślnie: 150]" />
+		<string id="BB_071" text="Odsetek strzelców" />
+		<string id="BB_072" text="Łucznicy muszą przekraczać ten ułamek wszystkich oddziałów armii, aby powyższe sprawdzenie odległości łuczników miało zastosowanie. Tylko generał, tylko decyzje SI. [Domyślnie: 0.40]" />
+		<string id="BB_073" text="Odsetek łuczników konnych" />
+		<string id="BB_074" text="Łucznicy konni muszą przekraczać ten ułamek wszystkich oddziałów armii, aby powyższe sprawdzenie odległości łuczników konnych miało zastosowanie. Tylko generał, tylko decyzje SI. [Domyślnie: 0.30]" />
+		<string id="BB_075" text="Minimalna odległość wroga (piechota)" />
+		<string id="BB_076" text="Wrogowie bliżej niż ta odległość od największej formacji piechoty są już w kontakcie, więc wzmocnienie szybkości ruchu się nie uruchomi. Tylko dla decyzji SI. [Domyślnie: 50]" />
+		<string id="BB_077" text="Promień wroga (piechota)" />
+		<string id="BB_078" text="Maksymalna odległość, w jakiej najbliższa formacja wroga może znajdować się od największej formacji piechoty, aby wzmocnienie szybkości ruchu stało się dostępne. Tylko dla decyzji SI. [Domyślnie: 200]" />
+		<string id="BB_079" text="Minimalna odległość wroga (kawaleria)" />
+		<string id="BB_080" text="Tak samo jak wyżej, dla największej formacji kawalerii. Tylko dla decyzji SI. [Domyślnie: 50]" />
+		<string id="BB_081" text="Promień wroga (kawaleria)" />
+		<string id="BB_082" text="Tak samo jak wyżej, dla największej formacji kawalerii. Tylko dla decyzji SI. [Domyślnie: 200]" />
+		<string id="BB_083" text="Minimalna odległość wroga (łucznicy)" />
+		<string id="BB_084" text="Tak samo jak wyżej, dla dowolnej formacji łuczników. Tylko dla decyzji SI. [Domyślnie: 30]" />
+		<string id="BB_085" text="Promień wroga (łucznicy)" />
+		<string id="BB_086" text="Tak samo jak wyżej, dla dowolnej formacji łuczników. Tylko dla decyzji SI. [Domyślnie: 200]" />
+		<string id="BB_087" text="Minimalna odległość wroga (łucznicy konni)" />
+		<string id="BB_088" text="Tak samo jak wyżej, dla dowolnej formacji łuczników konnych. Tylko dla decyzji SI. [Domyślnie: 50]" />
+		<string id="BB_089" text="Promień wroga (łucznicy konni)" />
+		<string id="BB_090" text="Tak samo jak wyżej, dla dowolnej formacji łuczników konnych. Tylko dla decyzji SI. [Domyślnie: 300]" />
+		<string id="BB_091" text="Próg morale" />
+		<string id="BB_092" text="Morale, przy którym lub poniżej którego wzmocnienie morale staje się dostępne — średnia armii dla generała, średnia własnej formacji dla kapitanów. Tylko dla decyzji SI. [Domyślnie: 60]" />
+		<string id="BB_093" text="Bezpieczna odległość generała" />
+		<string id="BB_094" text="Dla generała: każda formacja z wyjątkiem łuczników konnych musi znajdować się co najmniej w tej odległości od najbliższej formacji wroga, aby wzmocnienie morale było uznane za bezpieczne. Tylko dla decyzji SI. [Domyślnie: 50]" />
+		<string id="BB_095" text="Bezpieczna odległość kapitana (piechota)" />
+		<string id="BB_096" text="Dla kapitanów: formacja piechoty musi znajdować się co najmniej w tej odległości od najbliższej formacji wroga, aby wzmocnienie morale było uznane za bezpieczne. Tylko dla decyzji SI. [Domyślnie: 100]" />
+		<string id="BB_097" text="Bezpieczna odległość kapitana (kawaleria)" />
+		<string id="BB_098" text="Tak samo jak wyżej, dla formacji kawalerii. Tylko dla decyzji SI. [Domyślnie: 100]" />
+		<string id="BB_099" text="Bezpieczna odległość kapitana (łucznicy)" />
+		<string id="BB_100" text="Tak samo jak wyżej, dla formacji łuczników. Tylko dla decyzji SI. [Domyślnie: 100]" />
+		<string id="BB_101" text="Bezpieczna odległość kapitana (łucznicy konni)" />
+		<string id="BB_102" text="Tak samo jak wyżej, dla formacji łuczników konnych. Tylko dla decyzji SI. [Domyślnie: 50]" />
+		<string id="BB_103" text="Odsetek rannych oddziałów" />
+		<string id="BB_104" text="Ułamek oddziałów formacji, które muszą mieć zdrowie poniżej pełnego, aby wzmocnienie regeneracji zdrowia stało się dostępne. Tylko dla decyzji SI. [Domyślnie: 0.20]" />
+		<string id="BB_105" text="Minimalna bezpieczna odległość (piechota)" />
+		<string id="BB_106" text="Najbliższa formacja wroga względem największej formacji piechoty (z wyłączeniem łuczników konnych) musi znajdować się co najmniej w tej odległości, aby wzmocnienie regeneracji zdrowia stało się dostępne. Tylko dla decyzji SI. [Domyślnie: 150]" />
+		<string id="BB_107" text="Minimalna bezpieczna odległość (kawaleria)" />
+		<string id="BB_108" text="Tak samo jak wyżej, dla formacji kawalerii. Tylko dla decyzji SI. [Domyślnie: 100]" />
+		<string id="BB_109" text="Minimalna bezpieczna odległość (łucznicy)" />
+		<string id="BB_110" text="Tak samo jak wyżej, dla formacji łuczników. Tylko dla decyzji SI. [Domyślnie: 150]" />
+		<string id="BB_111" text="Minimalna bezpieczna odległość (łucznicy konni)" />
+		<string id="BB_112" text="Tak samo jak wyżej, dla formacji łuczników konnych. Tylko dla decyzji SI. [Domyślnie: 100]" />
+		<string id="BB_113" text="Włącz odnawianie wzmocnień za zabójstwa" />
+		<string id="BB_114" text="Zabijanie wrogów w bitwie odnawia dodatkowe użycia wzmocnień dowódcom. Dotyczy SI i gracza. [Domyślnie: włączone]" />
+		<string id="BB_115" text="Zabójstwa wymagane do odnowienia SI" />
+		<string id="BB_116" text="Zwykłe zabójstwa, których dowódca SI potrzebuje, aby odnowić 1 losowe użycie wzmocnienia. Tylko SI. [Domyślnie: 1]" />
+		<string id="BB_117" text="Zabójstwa wymagane do odnowienia gracza" />
+		<string id="BB_118" text="Zwykłe zabójstwa, których gracz potrzebuje, aby odnowić 1 losowe użycie wzmocnienia. Tylko gracz. [Domyślnie: 5]" />
+		<string id="BB_119" text="Maks. użyć na wzmocnienie" />
+		<string id="BB_120" text="Maksymalna liczba użyć, jaką dowódca może posiadać dla jednego typu wzmocnienia, przed skalowaniem przez umiejętność Przywództwa i cechę Hojność dowódcy. Dotyczy SI i gracza. [Domyślnie: 5]" />
+		<string id="BB_121" text="Ogłaszaj odnowienie SI za zabicie bohatera" />
+		<string id="BB_122" text="Pokazuje ostrzeżenie, gdy dowódca SI zabija wrogiego bohatera i odnawia wszystkie wzmocnienia. Tylko SI. [Domyślnie: włączone]" />
+		<string id="BB_123" text="Przejmuj kapitanów z Immersive Battlefields" />
+		<string id="BB_124" text="Jeśli wykryto Immersive Battlefields, przejmuje kapitana, którego ten mod wewnętrznie śledzi dla każdej formacji, jako prawdziwego kapitana formacji, aby nasz system wzmocnień mógł go rozpoznać. [Domyślnie: włączone]" />
+		<string id="BB_125" text="Przydzielaj zastępczych kapitanów formacji" />
+		<string id="BB_126" text="Jeśli Immersive Battlefields nie jest obecny, przydziela własnych kapitanów formacjom, którym go brakuje (preferuje bohaterów, w przeciwnym razie oddział o najwyższym poziomie). [Domyślnie: włączone]" />
+		<string id="BB_127" text="Logowanie do debugowania" />
+		<string id="BB_128" text="Logowanie do debugowania. [Domyślnie: wyłączone]" />
+		<string id="BB_129" text="Logi tylko dla gracza" />
+		<string id="BB_130" text="Jeśli logowanie jest włączone, będą pokazywane tylko logi wzmocnień zainicjowanych przez gracza. [Domyślnie: wyłączone]" />
+		<string id="BB_131" text="Nieskończone wzmocnienia (debug)" />
+		<string id="BB_132" text="Kapitanom, generałom i graczowi nigdy nie kończą się użycia wzmocnień ani czasy odnowienia. Tylko do testów, nieprzeznaczone do normalnej gry. [Domyślnie: wyłączone]" />
+		<string id="BB_133" text="Ikony wzmocnień" />
+		<string id="BB_134" text="Maksymalne krycie ikon" />
+		<string id="BB_135" text="Maksymalne krycie, jakie mogą osiągnąć ikony wzmocnień nad głowami oddziałów w średniej odległości. Ikony i tak przygasają z bliska i z daleka, niezależnie od tego ustawienia; zmniejszenie tej wartości czyni je ogólnie bardziej przezroczystymi. [Domyślnie: 1.00]" />
+		<string id="BB_136" text="Włącz ikony wzmocnień" />
+		<string id="BB_137" text="Wyświetla ikony nad głowami oddziałów w bitwie, gdy mają aktywne wzmocnienie. Wyłącz, aby całkowicie ukryć wszystkie ikony wzmocnień. [Domyślnie: włączone]" />
+	</strings>
+</base>

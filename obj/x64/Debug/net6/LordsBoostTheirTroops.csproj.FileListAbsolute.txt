@@ -1,0 +1,12 @@
+D:\Modding\Bannerlord\My Mod Creation\LordsBoostTheirTroops\obj\x64\Debug\net6\LordsBoostTheirTroops.csproj.AssemblyReference.cache
+D:\Modding\Bannerlord\My Mod Creation\LordsBoostTheirTroops\obj\x64\Debug\net6\LordsBoostTheirTroops.GeneratedMSBuildEditorConfig.editorconfig
+D:\Modding\Bannerlord\My Mod Creation\LordsBoostTheirTroops\obj\x64\Debug\net6\LordsBoostTheirTroops.AssemblyInfoInputs.cache
+D:\Modding\Bannerlord\My Mod Creation\LordsBoostTheirTroops\obj\x64\Debug\net6\LordsBoostTheirTroops.AssemblyInfo.cs
+D:\Modding\Bannerlord\My Mod Creation\LordsBoostTheirTroops\obj\x64\Debug\net6\LordsBoostTheirTroops.csproj.CoreCompileInputs.cache
+D:\Modding\Bannerlord\My Mod Creation\LordsBoostTheirTroops\bin\x64\Debug\net6\BattleBoosts.deps.json
+D:\Modding\Bannerlord\My Mod Creation\LordsBoostTheirTroops\bin\x64\Debug\net6\BattleBoosts.dll
+D:\Modding\Bannerlord\My Mod Creation\LordsBoostTheirTroops\bin\x64\Debug\net6\BattleBoosts.pdb
+D:\Modding\Bannerlord\My Mod Creation\LordsBoostTheirTroops\obj\x64\Debug\net6\BattleBoosts.dll
+D:\Modding\Bannerlord\My Mod Creation\LordsBoostTheirTroops\obj\x64\Debug\net6\refint\BattleBoosts.dll
+D:\Modding\Bannerlord\My Mod Creation\LordsBoostTheirTroops\obj\x64\Debug\net6\BattleBoosts.pdb
+D:\Modding\Bannerlord\My Mod Creation\LordsBoostTheirTroops\obj\x64\Debug\net6\ref\BattleBoosts.dll

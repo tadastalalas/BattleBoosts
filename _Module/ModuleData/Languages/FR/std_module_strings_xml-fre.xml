@@ -1,0 +1,145 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Français" />
+	</tags>
+	<strings>
+		<string id="BB_001" text="Boosts de bataille" />
+		<string id="BB_002" text="Boost d'encouragement sélectionné : {BOOST}" />
+		<string id="BB_003" text="Seul un général d'armée ou un capitaine de formation peut utiliser les boosts." />
+		<string id="BB_004" text="Un boost est déjà actif — attendez qu'il expire. ({BOOST}, {SECONDS}s restantes)" />
+		<string id="BB_005" text="Conditions non remplies ou aucune utilisation restante pour ce boost." />
+		<string id="BB_006" text="Vous avez terrassé un héros ennemi et gagné un boost bonus {BOOST} !" />
+		<string id="BB_007" text="{LEADER} a terrassé un héros et rechargé tous ses boosts — les ennuis arrivent !" />
+		<string id="BB_008" text="{LEADER} a renforcé {PRONOUN} {GROUP} avec le boost {BOOST}." />
+		<string id="BB_009" text="son" />
+		<string id="BB_010" text="son" />
+		<string id="BB_011" text="armée" />
+		<string id="BB_012" text="peloton" />
+		<string id="BB_013" text="Dégâts d'attaque" />
+		<string id="BB_014" text="Vitesse d'attaque" />
+		<string id="BB_015" text="Défense" />
+		<string id="BB_016" text="Vitesse de déplacement" />
+		<string id="BB_017" text="Moral" />
+		<string id="BB_018" text="Régénération de santé" />
+		<string id="BB_019" text="Paramètres principaux" />
+		<string id="BB_020" text="Boosts de l'IA" />
+		<string id="BB_021" text="Personnalité (traits)" />
+		<string id="BB_022" text="Avantages des boosts" />
+		<string id="BB_023" text="Conditions des boosts : général" />
+		<string id="BB_024" text="Conditions des boosts : dégâts d'attaque, vitesse d'attaque &amp; défense" />
+		<string id="BB_025" text="Conditions des boosts : vitesse de déplacement" />
+		<string id="BB_026" text="Conditions des boosts : moral" />
+		<string id="BB_027" text="Conditions des boosts : régénération de santé" />
+		<string id="BB_028" text="Recharges de boosts" />
+		<string id="BB_029" text="Attribution des capitaines de formation" />
+		<string id="BB_030" text="Paramètres techniques" />
+		<string id="BB_031" text="Activer cette modification" />
+		<string id="BB_032" text="Active ou désactive cette modification. [Défaut : activé]" />
+		<string id="BB_033" text="Touche de boost" />
+		<string id="BB_034" text="Touche à presser pour renforcer les troupes en bataille. Si la valeur est incorrecte, V sera utilisée par défaut. [Défaut : V]" />
+		<string id="BB_035" text="Touche de changement de boost" />
+		<string id="BB_036" text="Touche à presser pour faire défiler les boosts disponibles. Si la valeur est incorrecte, B sera utilisée par défaut. [Défaut : B]" />
+		<string id="BB_037" text="Durée du boost" />
+		<string id="BB_038" text="Durée du boost sélectionné, en secondes. S'applique aux boosts de l'IA et du joueur. Allongée ou raccourcie par le trait Calculateur du chef. [Défaut : 30.0]" />
+		<string id="BB_039" text="Afficher le message du boost sélectionné" />
+		<string id="BB_040" text="Affiche un message à l'écran annonçant le boost sélectionné lorsque vous les faites défiler avec la touche de changement de boost. [Défaut : activé]" />
+		<string id="BB_041" text="Temps de recharge du boost" />
+		<string id="BB_042" text="Temps qu'un chef doit attendre avant de réutiliser un boost, en secondes. S'applique à l'IA et au joueur, raccourci par le trait Honneur du chef. [Défaut : 60.0]" />
+		<string id="BB_043" text="Activer les boosts de l'IA" />
+		<string id="BB_044" text="Permet aux seigneurs IA, en tant que généraux et capitaines, de renforcer leurs troupes en bataille. [Défaut : activé]" />
+		<string id="BB_045" text="Annoncer les boosts alliés" />
+		<string id="BB_046" text="Affiche un message de bataille lorsqu'un général d'armée ou un capitaine de formation allié renforce ses troupes. [Défaut : activé]" />
+		<string id="BB_047" text="Annoncer les boosts ennemis" />
+		<string id="BB_048" text="Affiche un message de bataille lorsqu'un général d'armée ou un capitaine de formation ennemi renforce ses troupes. [Défaut : désactivé]" />
+		<string id="BB_049" text="Chance de décision de boost de l'IA" />
+		<string id="BB_050" text="Chance qu'un chef IA agisse réellement lorsque les conditions d'un boost sont remplies lors d'une vérification de décision. [Défaut : 0.40]" />
+		<string id="BB_051" text="Force de l'influence des traits" />
+		<string id="BB_052" text="L'intensité avec laquelle les traits de personnalité d'un chef façonnent ses avantages de boost — s'applique autant à l'IA qu'au joueur. Positifs : Vaillance renforce les boosts de combat, Calculateur prolonge la durée (et la fiabilité de l'IA), Honneur réduit le temps de recharge, Générosité ajoute des utilisations, Clémence augmente les plafonds de soin/moral. Les traits négatifs paient ce prix mais gagnent un avantage : les seigneurs Sournois/Cruels infligent des dégâts boostés supplémentaires, les seigneurs Impulsifs frappent et se déplacent plus vite, les seigneurs Prudents conservent plus de Défense et soignent davantage, les seigneurs Avares se renforcent eux-mêmes. 0 = désactivé, 1 = subtil (±15%), 2 = modéré (±30%), 3 = fort (±50%). Sans effet dans les batailles personnalisées, où les traits de personnage n'existent pas. [Défaut : 2]" />
+		<string id="BB_053" text="Gain de moral maximal" />
+		<string id="BB_054" text="Le gain de moral maximal des troupes lors d'un boost. S'applique à l'IA et au joueur, avant d'être modulé par le trait Clémence du chef. [Défaut : 25]" />
+		<string id="BB_055" text="Quantité de régénération de santé" />
+		<string id="BB_056" text="Quantité de santé restaurée à chaque cycle de régénération. S'applique à l'IA et au joueur, avant d'être modulée par le trait Clémence du chef. [Défaut : 2.0]" />
+		<string id="BB_057" text="Intervalle de régénération de santé" />
+		<string id="BB_058" text="Secondes entre chaque cycle de régénération de santé. Plafonné à la durée du boost pour qu'au moins un cycle ait toujours lieu. S'applique à l'IA et au joueur. [Défaut : 5.0]" />
+		<string id="BB_059" text="Multiplicateur de bonus de boost maximal" />
+		<string id="BB_060" text="Module la puissance de tous les boosts à compétence maximale — le bonus ajouté à la force de base. S'applique aux boosts de dégâts d'attaque, vitesse d'attaque, défense, vitesse de déplacement, moral et régénération de santé, pour l'IA et le joueur. Augmenté ou réduit davantage par les traits de personnalité du chef. Ex. 1.00 = jusqu'à +100% à compétence maximale, 0.50 = jusqu'à +50%. [Défaut : 1.00]" />
+		<string id="BB_061" text="Niveau de compétence pour le boost maximal" />
+		<string id="BB_062" text="Le niveau de Commandement/compétence auquel la force maximale du boost et la couverture des suivants sont atteintes. S'applique à l'IA et au joueur. [Défaut : 300]" />
+		<string id="BB_063" text="Distance de l'ennemi (infanterie)" />
+		<string id="BB_064" text="La plus grande formation d'infanterie doit être à cette distance (ou plus près) de la formation ennemie la plus proche pour que les boosts de dégâts d'attaque, vitesse d'attaque et défense deviennent disponibles. Décisions de l'IA uniquement. [Défaut : 20]" />
+		<string id="BB_065" text="Distance de l'ennemi (cavalerie)" />
+		<string id="BB_066" text="Comme ci-dessus, pour la plus grande formation de cavalerie. Décisions de l'IA uniquement. [Défaut : 50]" />
+		<string id="BB_067" text="Distance de l'ennemi (archers)" />
+		<string id="BB_068" text="Comme ci-dessus, pour toute formation d'archers. Requiert aussi que les archers dépassent le ratio ci-dessous. Décisions de l'IA uniquement. [Défaut : 150]" />
+		<string id="BB_069" text="Distance de l'ennemi (archers montés)" />
+		<string id="BB_070" text="Comme ci-dessus, pour toute formation d'archers montés. Requiert aussi que les archers montés dépassent le ratio ci-dessous. Décisions de l'IA uniquement. [Défaut : 150]" />
+		<string id="BB_071" text="Ratio de troupes à distance" />
+		<string id="BB_072" text="Les archers doivent dépasser cette fraction du total des troupes de l'armée pour que la vérification de distance des archers ci-dessus s'applique. Général uniquement, décisions de l'IA uniquement. [Défaut : 0.40]" />
+		<string id="BB_073" text="Ratio d'archers montés" />
+		<string id="BB_074" text="Les archers montés doivent dépasser cette fraction du total des troupes de l'armée pour que la vérification de distance des archers montés ci-dessus s'applique. Général uniquement, décisions de l'IA uniquement. [Défaut : 0.30]" />
+		<string id="BB_075" text="Distance minimale de l'ennemi (infanterie)" />
+		<string id="BB_076" text="Les ennemis plus proches que cette distance de la plus grande formation d'infanterie sont déjà au contact, le boost de vitesse de déplacement ne se déclenchera donc pas. Décisions de l'IA uniquement. [Défaut : 50]" />
+		<string id="BB_077" text="Rayon ennemi (infanterie)" />
+		<string id="BB_078" text="Distance maximale entre la formation ennemie la plus proche et la plus grande formation d'infanterie pour que le boost de vitesse de déplacement devienne disponible. Décisions de l'IA uniquement. [Défaut : 200]" />
+		<string id="BB_079" text="Distance minimale de l'ennemi (cavalerie)" />
+		<string id="BB_080" text="Comme ci-dessus, pour la plus grande formation de cavalerie. Décisions de l'IA uniquement. [Défaut : 50]" />
+		<string id="BB_081" text="Rayon ennemi (cavalerie)" />
+		<string id="BB_082" text="Comme ci-dessus, pour la plus grande formation de cavalerie. Décisions de l'IA uniquement. [Défaut : 200]" />
+		<string id="BB_083" text="Distance minimale de l'ennemi (archers)" />
+		<string id="BB_084" text="Comme ci-dessus, pour toute formation d'archers. Décisions de l'IA uniquement. [Défaut : 30]" />
+		<string id="BB_085" text="Rayon ennemi (archers)" />
+		<string id="BB_086" text="Comme ci-dessus, pour toute formation d'archers. Décisions de l'IA uniquement. [Défaut : 200]" />
+		<string id="BB_087" text="Distance minimale de l'ennemi (archers montés)" />
+		<string id="BB_088" text="Comme ci-dessus, pour toute formation d'archers montés. Décisions de l'IA uniquement. [Défaut : 50]" />
+		<string id="BB_089" text="Rayon ennemi (archers montés)" />
+		<string id="BB_090" text="Comme ci-dessus, pour toute formation d'archers montés. Décisions de l'IA uniquement. [Défaut : 300]" />
+		<string id="BB_091" text="Seuil de moral" />
+		<string id="BB_092" text="Moral auquel ou en dessous duquel le boost de moral devient disponible — moyenne de l'armée pour le général, moyenne de sa propre formation pour les capitaines. Décisions de l'IA uniquement. [Défaut : 60]" />
+		<string id="BB_093" text="Distance de sécurité du général" />
+		<string id="BB_094" text="Pour le général : chaque formation, sauf les archers montés, doit être au moins à cette distance de la formation ennemie la plus proche pour que le boost de moral soit considéré comme sûr. Décisions de l'IA uniquement. [Défaut : 50]" />
+		<string id="BB_095" text="Distance de sécurité du capitaine (infanterie)" />
+		<string id="BB_096" text="Pour les capitaines : une formation d'infanterie doit être au moins à cette distance de la formation ennemie la plus proche pour que le boost de moral soit considéré comme sûr. Décisions de l'IA uniquement. [Défaut : 100]" />
+		<string id="BB_097" text="Distance de sécurité du capitaine (cavalerie)" />
+		<string id="BB_098" text="Comme ci-dessus, pour une formation de cavalerie. Décisions de l'IA uniquement. [Défaut : 100]" />
+		<string id="BB_099" text="Distance de sécurité du capitaine (archers)" />
+		<string id="BB_100" text="Comme ci-dessus, pour une formation d'archers. Décisions de l'IA uniquement. [Défaut : 100]" />
+		<string id="BB_101" text="Distance de sécurité du capitaine (archers montés)" />
+		<string id="BB_102" text="Comme ci-dessus, pour une formation d'archers montés. Décisions de l'IA uniquement. [Défaut : 50]" />
+		<string id="BB_103" text="Ratio de troupes blessées" />
+		<string id="BB_104" text="Fraction des troupes d'une formation devant être en dessous de leur pleine santé pour que le boost de régénération de santé devienne disponible. Décisions de l'IA uniquement. [Défaut : 0.20]" />
+		<string id="BB_105" text="Distance de sécurité minimale (infanterie)" />
+		<string id="BB_106" text="La formation ennemie la plus proche de la plus grande formation d'infanterie (hors archers montés) doit être au moins à cette distance pour que le boost de régénération de santé devienne disponible. Décisions de l'IA uniquement. [Défaut : 150]" />
+		<string id="BB_107" text="Distance de sécurité minimale (cavalerie)" />
+		<string id="BB_108" text="Comme ci-dessus, pour une formation de cavalerie. Décisions de l'IA uniquement. [Défaut : 100]" />
+		<string id="BB_109" text="Distance de sécurité minimale (archers)" />
+		<string id="BB_110" text="Comme ci-dessus, pour une formation d'archers. Décisions de l'IA uniquement. [Défaut : 150]" />
+		<string id="BB_111" text="Distance de sécurité minimale (archers montés)" />
+		<string id="BB_112" text="Comme ci-dessus, pour une formation d'archers montés. Décisions de l'IA uniquement. [Défaut : 100]" />
+		<string id="BB_113" text="Activer les recharges de boost par élimination" />
+		<string id="BB_114" text="Tuer des ennemis en bataille recharge des utilisations bonus de boost pour les chefs. S'applique à l'IA et au joueur. [Défaut : activé]" />
+		<string id="BB_115" text="Éliminations requises pour la recharge de l'IA" />
+		<string id="BB_116" text="Éliminations ordinaires dont un chef IA a besoin pour recharger 1 utilisation de boost aléatoire. IA uniquement. [Défaut : 1]" />
+		<string id="BB_117" text="Éliminations requises pour la recharge du joueur" />
+		<string id="BB_118" text="Éliminations ordinaires dont le joueur a besoin pour recharger 1 utilisation de boost aléatoire. Joueur uniquement. [Défaut : 5]" />
+		<string id="BB_119" text="Utilisations max par boost" />
+		<string id="BB_120" text="Le nombre maximal d'utilisations qu'un chef peut détenir pour un même type de boost, avant d'être modulé par la compétence Commandement et le trait Générosité du chef. S'applique à l'IA et au joueur. [Défaut : 5]" />
+		<string id="BB_121" text="Annoncer la recharge de l'IA après élimination d'un héros" />
+		<string id="BB_122" text="Affiche un message d'avertissement lorsqu'un chef IA tue un héros ennemi et recharge tous ses boosts. IA uniquement. [Défaut : activé]" />
+		<string id="BB_123" text="Adopter les capitaines d'Immersive Battlefields" />
+		<string id="BB_124" text="Si Immersive Battlefields est détecté, adopte le capitaine qu'il suit en interne pour chaque formation comme véritable capitaine de formation, afin que notre système de boosts puisse le reconnaître. [Défaut : activé]" />
+		<string id="BB_125" text="Assigner des capitaines de formation de secours" />
+		<string id="BB_126" text="Si Immersive Battlefields n'est pas présent, assigne nos propres capitaines aux formations qui en manquent (préfère les héros, sinon la troupe du plus haut niveau). [Défaut : activé]" />
+		<string id="BB_127" text="Journalisation pour le débogage" />
+		<string id="BB_128" text="Journalisation pour le débogage. [Défaut : désactivé]" />
+		<string id="BB_129" text="Journal pour le joueur uniquement" />
+		<string id="BB_130" text="Si la journalisation est activée, seuls les journaux des boosts initiés par le joueur seront affichés. [Défaut : désactivé]" />
+		<string id="BB_131" text="Boosts infinis (débogage)" />
+		<string id="BB_132" text="Les capitaines, les généraux et le joueur ne manquent jamais d'utilisations de boost ni de temps de recharge. Uniquement pour les tests, non destiné au jeu normal. [Défaut : désactivé]" />
+		<string id="BB_133" text="Icônes de boost" />
+		<string id="BB_134" text="Opacité maximale des icônes" />
+		<string id="BB_135" text="L'opacité maximale que les icônes de boost au-dessus de la tête des troupes peuvent atteindre à distance moyenne. Les icônes continuent de s'estomper de très près ou de très loin, quel que soit ce réglage ; le réduire les rend globalement plus transparentes. [Défaut : 1.00]" />
+		<string id="BB_136" text="Activer les icônes de boost" />
+		<string id="BB_137" text="Affiche des icônes au-dessus de la tête des troupes en bataille lorsqu'elles ont un boost actif. Désactivez pour masquer complètement toutes les icônes de boost. [Défaut : activé]" />
+	</strings>
+</base>

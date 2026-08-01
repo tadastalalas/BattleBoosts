@@ -1,0 +1,145 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Türkçe" />
+	</tags>
+	<strings>
+		<string id="BB_001" text="Savaş Güçlendirmeleri" />
+		<string id="BB_002" text="Seçilen Tezahürat Güçlendirmesi: {BOOST}" />
+		<string id="BB_003" text="Güçlendirmeleri yalnızca bir ordu generali veya birlik kaptanı kullanabilir." />
+		<string id="BB_004" text="Bir güçlendirme zaten etkin — süresinin dolmasını bekleyin. ({BOOST}, {SECONDS}sn kaldı)" />
+		<string id="BB_005" text="Koşullar sağlanmadı veya bu güçlendirme için kullanım hakkı kalmadı." />
+		<string id="BB_006" text="Bir düşman kahramanını öldürdünüz ve bonus bir {BOOST} güçlendirmesi kazandınız!" />
+		<string id="BB_007" text="{LEADER} bir kahramanı öldürdü ve tüm güçlendirmeleri yeniledi — bela geliyor!" />
+		<string id="BB_008" text="{LEADER}, {PRONOUN} {GROUP} {BOOST} güçlendirmesiyle güçlendirdi." />
+		<string id="BB_009" text="kendi" />
+		<string id="BB_010" text="kendi" />
+		<string id="BB_011" text="ordusunu" />
+		<string id="BB_012" text="müfrezesini" />
+		<string id="BB_013" text="Saldırı Hasarı" />
+		<string id="BB_014" text="Saldırı Hızı" />
+		<string id="BB_015" text="Savunma" />
+		<string id="BB_016" text="Hareket Hızı" />
+		<string id="BB_017" text="Moral" />
+		<string id="BB_018" text="Sağlık Yenilenmesi" />
+		<string id="BB_019" text="Ana ayarlar" />
+		<string id="BB_020" text="YZ Güçlendirmeleri" />
+		<string id="BB_021" text="Kişilik (özellikler)" />
+		<string id="BB_022" text="Güçlendirme Faydaları" />
+		<string id="BB_023" text="Güçlendirme Koşulları: Genel" />
+		<string id="BB_024" text="Güçlendirme Koşulları: Saldırı Hasarı, Saldırı Hızı ve Savunma" />
+		<string id="BB_025" text="Güçlendirme Koşulları: Hareket Hızı" />
+		<string id="BB_026" text="Güçlendirme Koşulları: Moral" />
+		<string id="BB_027" text="Güçlendirme Koşulları: Sağlık Yenilenmesi" />
+		<string id="BB_028" text="Güçlendirme Yenilemeleri" />
+		<string id="BB_029" text="Birlik Kaptanı Atama" />
+		<string id="BB_030" text="Teknik ayarlar" />
+		<string id="BB_031" text="Bu Modifikasyonu Etkinleştir" />
+		<string id="BB_032" text="Bu modifikasyonu açar veya kapatır. [Varsayılan: etkin]" />
+		<string id="BB_033" text="Güçlendirme Tuşu" />
+		<string id="BB_034" text="Savaşta birlikleri güçlendirmek için basılacak tuş. Değer doğru ayarlanmazsa varsayılan olarak V kullanılır. [Varsayılan: V]" />
+		<string id="BB_035" text="Güçlendirme Değiştirme Tuşu" />
+		<string id="BB_036" text="Mevcut güçlendirmeler arasında geçiş yapmak için basılacak tuş. Değer doğru ayarlanmazsa varsayılan olarak B kullanılır. [Varsayılan: B]" />
+		<string id="BB_037" text="Güçlendirme Süresi" />
+		<string id="BB_038" text="Seçilen güçlendirmenin saniye cinsinden süresi. YZ ve oyuncu güçlendirmelerine uygulanır. Liderin Hesapçılık özelliğiyle uzar veya kısalır. [Varsayılan: 30.0]" />
+		<string id="BB_039" text="Seçilen Güçlendirme Mesajını Göster" />
+		<string id="BB_040" text="Güçlendirme Değiştirme Tuşu ile geçiş yaptığınızda seçilen güçlendirmeyi ekranda duyuran bir mesaj gösterir. [Varsayılan: etkin]" />
+		<string id="BB_041" text="Güçlendirme Bekleme Süresi" />
+		<string id="BB_042" text="Bir liderin bir güçlendirmeyi yeniden kullanmadan önce beklemesi gereken süre, saniye cinsinden. YZ ve oyuncuya uygulanır, liderin Onur özelliğiyle kısalır. [Varsayılan: 60.0]" />
+		<string id="BB_043" text="YZ Güçlendirmesini Etkinleştir" />
+		<string id="BB_044" text="YZ lordlarının general ve kaptan olarak savaşta birliklerini güçlendirmesine izin verir. [Varsayılan: etkin]" />
+		<string id="BB_045" text="Dost Güçlendirmelerini Duyur" />
+		<string id="BB_046" text="Dost bir ordu generali veya birlik kaptanı birliklerini güçlendirdiğinde bir savaş mesajı gösterir. [Varsayılan: etkin]" />
+		<string id="BB_047" text="Düşman Güçlendirmelerini Duyur" />
+		<string id="BB_048" text="Düşman bir ordu generali veya birlik kaptanı birliklerini güçlendirdiğinde bir savaş mesajı gösterir. [Varsayılan: devre dışı]" />
+		<string id="BB_049" text="YZ Güçlendirme Karar Şansı" />
+		<string id="BB_050" text="Bir karar kontrolü sırasında güçlendirme koşulları sağlandığında YZ liderinin gerçekten harekete geçme şansı. [Varsayılan: 0.40]" />
+		<string id="BB_051" text="Özellik Etkisi Gücü" />
+		<string id="BB_052" text="Bir liderin kişilik özelliklerinin güçlendirme faydalarını ne kadar şekillendirdiği — YZ ve oyuncuya eşit uygulanır. Olumlu özellikler: Yiğitlik savaş güçlendirmelerini güçlendirir, Hesapçılık süreyi (ve YZ karar güvenilirliğini) uzatır, Onur bekleme süresini kısaltır, Cömertlik kullanım ekler, Merhamet iyileştirme/moral tavanlarını yükseltir. Olumsuz özellikler bu bedeli öder ama avantaj da kazanır: Kurnaz/Zalim lordlar ek güçlendirilmiş hasar verir, Dürtüsel lordlar daha hızlı vurur ve hareket eder, Temkinli lordlar daha fazla Savunmayı korur ve daha çok iyileşir, Cimri lordlar kendilerini güçlendirir. 0 = Kapalı, 1 = Hafif (±15%), 2 = Orta (±30%), 3 = Güçlü (±50%). Karakter özelliklerinin bulunmadığı Özel Savaşlarda etkisi yoktur. [Varsayılan: 2]" />
+		<string id="BB_053" text="Azami Moral Kazancı" />
+		<string id="BB_054" text="Güçlendirme sırasında birliklerin azami moral kazancı. YZ ve oyuncuya uygulanır, liderin Merhamet özelliğiyle ölçeklenmeden önce. [Varsayılan: 25]" />
+		<string id="BB_055" text="Sağlık Yenilenme Miktarı" />
+		<string id="BB_056" text="Her yenilenme döngüsünde ne kadar sağlık geri kazanılır. YZ ve oyuncuya uygulanır, liderin Merhamet özelliğiyle ölçeklenmeden önce. [Varsayılan: 2.0]" />
+		<string id="BB_057" text="Sağlık Yenilenme Aralığı" />
+		<string id="BB_058" text="Her sağlık yenilenme döngüsü arasındaki saniye. En az bir döngü her zaman gerçekleşsin diye Güçlendirme Süresiyle sınırlandırılır. YZ ve oyuncuya uygulanır. [Varsayılan: 5.0]" />
+		<string id="BB_059" text="Azami Güçlendirme Bonus Çarpanı" />
+		<string id="BB_060" text="Tüm güçlendirmelerin tam beceriyle ne kadar güçlü olacağını ölçekler — temel gücün üzerine eklenen bonus. Saldırı Hasarı, Saldırı Hızı, Savunma, Hareket Hızı, Moral ve Sağlık Yenilenmesi güçlendirmelerine, YZ ve oyuncu için uygulanır. Liderin kişilik özellikleriyle daha da artar veya azalır. Örn. 1.00 = azami beceride +100%'e kadar, 0.50 = +50%'ye kadar. [Varsayılan: 1.00]" />
+		<string id="BB_061" text="Azami Güçlendirme için Beceri Seviyesi" />
+		<string id="BB_062" text="Azami güçlendirme gücüne ve takipçi kapsamına ulaşılan Liderlik/beceri seviyesi. YZ ve oyuncuya uygulanır. [Varsayılan: 300]" />
+		<string id="BB_063" text="Düşman Mesafesi (Piyade)" />
+		<string id="BB_064" text="Saldırı Hasarı, Saldırı Hızı ve Savunma güçlendirmelerinin kullanılabilir olması için en büyük piyade birliğinin en yakın düşman birliğine bu kadar yakın (veya daha yakın) olması gerekir. Yalnızca YZ kararları için. [Varsayılan: 20]" />
+		<string id="BB_065" text="Düşman Mesafesi (Süvari)" />
+		<string id="BB_066" text="Yukarıdakiyle aynı, en büyük süvari birliği için. Yalnızca YZ kararları için. [Varsayılan: 50]" />
+		<string id="BB_067" text="Düşman Mesafesi (Okçular)" />
+		<string id="BB_068" text="Yukarıdakiyle aynı, herhangi bir okçu birliği için. Ayrıca okçuların aşağıdaki oranı aşması gerekir. Yalnızca YZ kararları için. [Varsayılan: 150]" />
+		<string id="BB_069" text="Düşman Mesafesi (Atlı Okçular)" />
+		<string id="BB_070" text="Yukarıdakiyle aynı, herhangi bir atlı okçu birliği için. Ayrıca atlı okçuların aşağıdaki oranı aşması gerekir. Yalnızca YZ kararları için. [Varsayılan: 150]" />
+		<string id="BB_071" text="Menzilli Birlik Oranı" />
+		<string id="BB_072" text="Yukarıdaki okçu mesafe kontrolünün uygulanması için okçuların ordunun toplam birliklerinin bu oranını aşması gerekir. Yalnızca general, yalnızca YZ kararları. [Varsayılan: 0.40]" />
+		<string id="BB_073" text="Atlı Okçu Birlik Oranı" />
+		<string id="BB_074" text="Yukarıdaki atlı okçu mesafe kontrolünün uygulanması için atlı okçuların ordunun toplam birliklerinin bu oranını aşması gerekir. Yalnızca general, yalnızca YZ kararları. [Varsayılan: 0.30]" />
+		<string id="BB_075" text="Asgari Düşman Mesafesi (Piyade)" />
+		<string id="BB_076" text="En büyük piyade birliğine bundan daha yakın düşmanlar zaten temas halindedir, bu yüzden Hareket Hızı güçlendirmesi tetiklenmez. Yalnızca YZ kararları için. [Varsayılan: 50]" />
+		<string id="BB_077" text="Düşman Yarıçapı (Piyade)" />
+		<string id="BB_078" text="Hareket Hızı güçlendirmesinin kullanılabilir olması için en yakın düşman birliğinin en büyük piyade birliğinden olabileceği azami mesafe. Yalnızca YZ kararları için. [Varsayılan: 200]" />
+		<string id="BB_079" text="Asgari Düşman Mesafesi (Süvari)" />
+		<string id="BB_080" text="Yukarıdakiyle aynı, en büyük süvari birliği için. Yalnızca YZ kararları için. [Varsayılan: 50]" />
+		<string id="BB_081" text="Düşman Yarıçapı (Süvari)" />
+		<string id="BB_082" text="Yukarıdakiyle aynı, en büyük süvari birliği için. Yalnızca YZ kararları için. [Varsayılan: 200]" />
+		<string id="BB_083" text="Asgari Düşman Mesafesi (Okçular)" />
+		<string id="BB_084" text="Yukarıdakiyle aynı, herhangi bir okçu birliği için. Yalnızca YZ kararları için. [Varsayılan: 30]" />
+		<string id="BB_085" text="Düşman Yarıçapı (Okçular)" />
+		<string id="BB_086" text="Yukarıdakiyle aynı, herhangi bir okçu birliği için. Yalnızca YZ kararları için. [Varsayılan: 200]" />
+		<string id="BB_087" text="Asgari Düşman Mesafesi (Atlı Okçular)" />
+		<string id="BB_088" text="Yukarıdakiyle aynı, herhangi bir atlı okçu birliği için. Yalnızca YZ kararları için. [Varsayılan: 50]" />
+		<string id="BB_089" text="Düşman Yarıçapı (Atlı Okçular)" />
+		<string id="BB_090" text="Yukarıdakiyle aynı, herhangi bir atlı okçu birliği için. Yalnızca YZ kararları için. [Varsayılan: 300]" />
+		<string id="BB_091" text="Moral Eşiği" />
+		<string id="BB_092" text="Moral güçlendirmesinin kullanılabilir olduğu moral seviyesi (bu değerde veya altında) — general için ordu ortalaması, kaptanlar için kendi birliğinin ortalaması. Yalnızca YZ kararları için. [Varsayılan: 60]" />
+		<string id="BB_093" text="General Güvenli Mesafesi" />
+		<string id="BB_094" text="General için: Moral güçlendirmesinin güvenli sayılması için atlı okçular hariç her birliğin en yakın düşman birliğinden en az bu kadar uzakta olması gerekir. Yalnızca YZ kararları için. [Varsayılan: 50]" />
+		<string id="BB_095" text="Kaptan Güvenli Mesafesi (Piyade)" />
+		<string id="BB_096" text="Kaptanlar için: Moral güçlendirmesinin güvenli sayılması için bir piyade birliğinin en yakın düşman birliğinden en az bu kadar uzakta olması gerekir. Yalnızca YZ kararları için. [Varsayılan: 100]" />
+		<string id="BB_097" text="Kaptan Güvenli Mesafesi (Süvari)" />
+		<string id="BB_098" text="Yukarıdakiyle aynı, bir süvari birliği için. Yalnızca YZ kararları için. [Varsayılan: 100]" />
+		<string id="BB_099" text="Kaptan Güvenli Mesafesi (Okçular)" />
+		<string id="BB_100" text="Yukarıdakiyle aynı, bir okçu birliği için. Yalnızca YZ kararları için. [Varsayılan: 100]" />
+		<string id="BB_101" text="Kaptan Güvenli Mesafesi (Atlı Okçular)" />
+		<string id="BB_102" text="Yukarıdakiyle aynı, bir atlı okçu birliği için. Yalnızca YZ kararları için. [Varsayılan: 50]" />
+		<string id="BB_103" text="Yaralı Birlik Oranı" />
+		<string id="BB_104" text="Sağlık Yenilenmesi güçlendirmesinin kullanılabilir olması için bir birliğin tam sağlığın altında olması gereken asker oranı. Yalnızca YZ kararları için. [Varsayılan: 0.20]" />
+		<string id="BB_105" text="Asgari Güvenli Mesafe (Piyade)" />
+		<string id="BB_106" text="Sağlık Yenilenmesi güçlendirmesinin kullanılabilir olması için en büyük piyade birliğinin en yakın düşman birliğinin (atlı okçular hariç) en az bu kadar uzakta olması gerekir. Yalnızca YZ kararları için. [Varsayılan: 150]" />
+		<string id="BB_107" text="Asgari Güvenli Mesafe (Süvari)" />
+		<string id="BB_108" text="Yukarıdakiyle aynı, bir süvari birliği için. Yalnızca YZ kararları için. [Varsayılan: 100]" />
+		<string id="BB_109" text="Asgari Güvenli Mesafe (Okçular)" />
+		<string id="BB_110" text="Yukarıdakiyle aynı, bir okçu birliği için. Yalnızca YZ kararları için. [Varsayılan: 150]" />
+		<string id="BB_111" text="Asgari Güvenli Mesafe (Atlı Okçular)" />
+		<string id="BB_112" text="Yukarıdakiyle aynı, bir atlı okçu birliği için. Yalnızca YZ kararları için. [Varsayılan: 100]" />
+		<string id="BB_113" text="Öldürmeyle Güçlendirme Yenilemesini Etkinleştir" />
+		<string id="BB_114" text="Savaşta düşman öldürmek liderler için bonus güçlendirme kullanımları yeniler. YZ ve oyuncuya uygulanır. [Varsayılan: etkin]" />
+		<string id="BB_115" text="YZ Yenilemesi için Gereken Öldürme" />
+		<string id="BB_116" text="Bir YZ liderinin 1 rastgele güçlendirme kullanımı yenilemesi için gereken normal öldürme sayısı. Yalnızca YZ. [Varsayılan: 1]" />
+		<string id="BB_117" text="Oyuncu Yenilemesi için Gereken Öldürme" />
+		<string id="BB_118" text="Oyuncunun 1 rastgele güçlendirme kullanımı yenilemesi için gereken normal öldürme sayısı. Yalnızca oyuncu. [Varsayılan: 5]" />
+		<string id="BB_119" text="Güçlendirme Başına Azami Kullanım" />
+		<string id="BB_120" text="Bir liderin tek bir güçlendirme türü için tutabileceği azami kullanım sayısı, Liderlik becerisi ve liderin Cömertlik özelliğiyle ölçeklenmeden önce. YZ ve oyuncuya uygulanır. [Varsayılan: 5]" />
+		<string id="BB_121" text="YZ Kahraman Öldürme Yenilemesini Duyur" />
+		<string id="BB_122" text="Bir YZ lideri düşman bir kahramanı öldürüp tüm güçlendirmeleri yenilediğinde bir uyarı mesajı gösterir. Yalnızca YZ. [Varsayılan: etkin]" />
+		<string id="BB_123" text="Immersive Battlefields Kaptanlarını Benimse" />
+		<string id="BB_124" text="Immersive Battlefields algılanırsa, her birlik için onun dahili olarak takip ettiği kaptanı gerçek Birlik Kaptanı olarak benimser, böylece güçlendirme sistemimiz onları tanıyabilir. [Varsayılan: etkin]" />
+		<string id="BB_125" text="Yedek Birlik Kaptanları Ata" />
+		<string id="BB_126" text="Immersive Battlefields yoksa, kaptanı olmayan birliklere kendi kaptanlarımızı atar (kahramanları tercih eder, yoksa en yüksek seviyeli askeri seçer). [Varsayılan: etkin]" />
+		<string id="BB_127" text="Hata ayıklama için günlük kaydı" />
+		<string id="BB_128" text="Hata ayıklama için günlük kaydı. [Varsayılan: devre dışı]" />
+		<string id="BB_129" text="Yalnızca Oyuncu için Günlük" />
+		<string id="BB_130" text="Günlük kaydı etkinse, yalnızca oyuncunun başlattığı güçlendirmelerin günlükleri gösterilir. [Varsayılan: devre dışı]" />
+		<string id="BB_131" text="Sonsuz Güçlendirme (Hata Ayıklama)" />
+		<string id="BB_132" text="Kaptanların, generallerin ve oyuncunun güçlendirme kullanımları ve bekleme süreleri asla tükenmez. Yalnızca test içindir, normal oyun için tasarlanmamıştır. [Varsayılan: devre dışı]" />
+		<string id="BB_133" text="Güçlendirme Simgeleri" />
+		<string id="BB_134" text="Azami Simge Opaklığı" />
+		<string id="BB_135" text="Askerlerin başı üzerindeki güçlendirme simgelerinin orta mesafede erişebileceği azami opaklık. Simgeler bu ayardan bağımsız olarak çok yakında veya çok uzakta yine de solar; bu değeri düşürmek onları genel olarak daha saydam yapar. [Varsayılan: 1.00]" />
+		<string id="BB_136" text="Güçlendirme Simgelerini Etkinleştir" />
+		<string id="BB_137" text="Aktif bir güçlendirmeye sahip olduklarında askerlerin başı üzerinde savaşta simgeler gösterir. Tüm güçlendirme simgelerini tamamen gizlemek için devre dışı bırakın. [Varsayılan: etkin]" />
+	</strings>
+</base>

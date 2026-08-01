@@ -1,0 +1,364 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|d:\\modding\\bannerlord\\my mod creation\\lordsboosttheirtroops\\rbmcompatibility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|solutionrelative:rbmcompatibility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|d:\\modding\\bannerlord\\my mod creation\\lordsboosttheirtroops\\boosts\\boosthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|solutionrelative:boosts\\boosthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|d:\\modding\\bannerlord\\my mod creation\\lordsboosttheirtroops\\handlers\\animationhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|solutionrelative:handlers\\animationhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|d:\\modding\\bannerlord\\my mod creation\\lordsboosttheirtroops\\handlers\\leaderhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|solutionrelative:handlers\\leaderhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|d:\\modding\\bannerlord\\my mod creation\\lordsboosttheirtroops\\lordsboosttheirtroopsmissionbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|solutionrelative:lordsboosttheirtroopsmissionbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|d:\\modding\\bannerlord\\my mod creation\\lordsboosttheirtroops\\handlers\\boosthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|solutionrelative:handlers\\boosthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|d:\\modding\\bannerlord\\my mod creation\\lordsboosttheirtroops\\boosts\\movementspeedboost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|solutionrelative:boosts\\movementspeedboost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|d:\\modding\\bannerlord\\my mod creation\\lordsboosttheirtroops\\boosts\\attackspeedboost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|solutionrelative:boosts\\attackspeedboost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|d:\\modding\\bannerlord\\my mod creation\\lordsboosttheirtroops\\boosts\\defenceboost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|solutionrelative:boosts\\defenceboost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|d:\\modding\\bannerlord\\my mod creation\\lordsboosttheirtroops\\boosts\\moraleboost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|solutionrelative:boosts\\moraleboost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|d:\\modding\\bannerlord\\my mod creation\\lordsboosttheirtroops\\models\\activeboost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|solutionrelative:models\\activeboost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|d:\\modding\\bannerlord\\my mod creation\\lordsboosttheirtroops\\boosts\\iboost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|solutionrelative:boosts\\iboost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|d:\\modding\\bannerlord\\my mod creation\\lordsboosttheirtroops\\logging\\boostlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|solutionrelative:logging\\boostlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|d:\\modding\\bannerlord\\my mod creation\\lordsboosttheirtroops\\logging\\modlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|solutionrelative:logging\\modlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|d:\\modding\\bannerlord\\my mod creation\\lordsboosttheirtroops\\models\\leaderstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|solutionrelative:models\\leaderstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|d:\\modding\\bannerlord\\my mod creation\\lordsboosttheirtroops\\mcmsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|solutionrelative:mcmsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|d:\\modding\\bannerlord\\my mod creation\\lordsboosttheirtroops\\extensions\\agentextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|solutionrelative:extensions\\agentextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|d:\\modding\\bannerlord\\my mod creation\\lordsboosttheirtroops\\submodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD61F647-3BC9-18DF-054A-2B1056987CCF}|LordsBoostTheirTroops.csproj|solutionrelative:submodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RBMCompatibility.cs",
+              "DocumentMoniker": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\RBMCompatibility.cs",
+              "RelativeDocumentMoniker": "RBMCompatibility.cs",
+              "ToolTip": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\RBMCompatibility.cs",
+              "RelativeToolTip": "RBMCompatibility.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T23:30:19.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BoostLog.cs",
+              "DocumentMoniker": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Logging\\BoostLog.cs",
+              "RelativeDocumentMoniker": "Logging\\BoostLog.cs",
+              "ToolTip": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Logging\\BoostLog.cs",
+              "RelativeToolTip": "Logging\\BoostLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T22:50:02.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SubModule.cs",
+              "DocumentMoniker": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\SubModule.cs",
+              "RelativeDocumentMoniker": "SubModule.cs",
+              "ToolTip": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\SubModule.cs",
+              "RelativeToolTip": "SubModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:46:54.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ModLogger.cs",
+              "DocumentMoniker": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Logging\\ModLogger.cs",
+              "RelativeDocumentMoniker": "Logging\\ModLogger.cs",
+              "ToolTip": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Logging\\ModLogger.cs",
+              "RelativeToolTip": "Logging\\ModLogger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T21:13:44.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MovementSpeedBoost.cs",
+              "DocumentMoniker": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Boosts\\MovementSpeedBoost.cs",
+              "RelativeDocumentMoniker": "Boosts\\MovementSpeedBoost.cs",
+              "ToolTip": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Boosts\\MovementSpeedBoost.cs",
+              "RelativeToolTip": "Boosts\\MovementSpeedBoost.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowDkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T14:32:03.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MoraleBoost.cs",
+              "DocumentMoniker": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Boosts\\MoraleBoost.cs",
+              "RelativeDocumentMoniker": "Boosts\\MoraleBoost.cs",
+              "ToolTip": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Boosts\\MoraleBoost.cs",
+              "RelativeToolTip": "Boosts\\MoraleBoost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T14:31:54.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AttackSpeedBoost.cs",
+              "DocumentMoniker": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Boosts\\AttackSpeedBoost.cs",
+              "RelativeDocumentMoniker": "Boosts\\AttackSpeedBoost.cs",
+              "ToolTip": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Boosts\\AttackSpeedBoost.cs",
+              "RelativeToolTip": "Boosts\\AttackSpeedBoost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T14:31:41.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DefenceBoost.cs",
+              "DocumentMoniker": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Boosts\\DefenceBoost.cs",
+              "RelativeDocumentMoniker": "Boosts\\DefenceBoost.cs",
+              "ToolTip": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Boosts\\DefenceBoost.cs",
+              "RelativeToolTip": "Boosts\\DefenceBoost.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T14:26:18.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AgentExtensions.cs",
+              "DocumentMoniker": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Extensions\\AgentExtensions.cs",
+              "RelativeDocumentMoniker": "Extensions\\AgentExtensions.cs",
+              "ToolTip": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Extensions\\AgentExtensions.cs",
+              "RelativeToolTip": "Extensions\\AgentExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T14:27:51.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ActiveBoost.cs",
+              "DocumentMoniker": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Models\\ActiveBoost.cs",
+              "RelativeDocumentMoniker": "Models\\ActiveBoost.cs",
+              "ToolTip": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Models\\ActiveBoost.cs",
+              "RelativeToolTip": "Models\\ActiveBoost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T13:52:13.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IBoost.cs",
+              "DocumentMoniker": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Boosts\\IBoost.cs",
+              "RelativeDocumentMoniker": "Boosts\\IBoost.cs",
+              "ToolTip": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Boosts\\IBoost.cs",
+              "RelativeToolTip": "Boosts\\IBoost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T13:46:47.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LordsBoostTheirTroopsMissionBehavior.cs",
+              "DocumentMoniker": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\LordsBoostTheirTroopsMissionBehavior.cs",
+              "RelativeDocumentMoniker": "LordsBoostTheirTroopsMissionBehavior.cs",
+              "ToolTip": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\LordsBoostTheirTroopsMissionBehavior.cs",
+              "RelativeToolTip": "LordsBoostTheirTroopsMissionBehavior.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAIwEwAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T18:19:23.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MCMSettings.cs",
+              "DocumentMoniker": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\MCMSettings.cs",
+              "RelativeDocumentMoniker": "MCMSettings.cs",
+              "ToolTip": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\MCMSettings.cs",
+              "RelativeToolTip": "MCMSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGoAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T18:23:18.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AnimationHandler.cs",
+              "DocumentMoniker": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Handlers\\AnimationHandler.cs",
+              "RelativeDocumentMoniker": "Handlers\\AnimationHandler.cs",
+              "ToolTip": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Handlers\\AnimationHandler.cs",
+              "RelativeToolTip": "Handlers\\AnimationHandler.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAwC8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T18:30:02.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LeaderHandler.cs",
+              "DocumentMoniker": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Handlers\\LeaderHandler.cs",
+              "RelativeDocumentMoniker": "Handlers\\LeaderHandler.cs",
+              "ToolTip": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Handlers\\LeaderHandler.cs",
+              "RelativeToolTip": "Handlers\\LeaderHandler.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAIwH8AAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T18:26:56.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LeaderState.cs",
+              "DocumentMoniker": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Models\\LeaderState.cs",
+              "RelativeDocumentMoniker": "Models\\LeaderState.cs",
+              "ToolTip": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Models\\LeaderState.cs",
+              "RelativeToolTip": "Models\\LeaderState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T14:50:35.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BoostHandler.cs",
+              "DocumentMoniker": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Handlers\\BoostHandler.cs",
+              "RelativeDocumentMoniker": "Handlers\\BoostHandler.cs",
+              "ToolTip": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Handlers\\BoostHandler.cs",
+              "RelativeToolTip": "Handlers\\BoostHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T18:28:17.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BoostHelper.cs",
+              "DocumentMoniker": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Boosts\\BoostHelper.cs",
+              "RelativeDocumentMoniker": "Boosts\\BoostHelper.cs",
+              "ToolTip": "D:\\Modding\\Bannerlord\\My Mod Creation\\LordsBoostTheirTroops\\Boosts\\BoostHelper.cs",
+              "RelativeToolTip": "Boosts\\BoostHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T13:54:53.93Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 178,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

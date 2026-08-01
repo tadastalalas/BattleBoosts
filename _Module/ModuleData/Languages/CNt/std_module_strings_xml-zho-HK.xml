@@ -1,0 +1,145 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+    <tags>
+        <tag language="繁體中文" />
+    </tags>
+    <strings>
+        <string id="BB_001" text="戰鬥增益" />
+        <string id="BB_002" text="已選擇的歡呼增益：{BOOST}" />
+        <string id="BB_003" text="只有軍隊統帥或編隊隊長才能使用增益。" />
+        <string id="BB_004" text="已有一個增益處於啟用狀態——請等待其結束。（{BOOST}，剩餘 {SECONDS} 秒）" />
+        <string id="BB_005" text="條件未滿足，或此增益已無剩餘使用次數。" />
+        <string id="BB_006" text="你擊殺了一名敵方英雄，獲得一次額外的{BOOST}增益！" />
+        <string id="BB_007" text="{LEADER} 擊殺了一名英雄並補滿了所有增益——麻煩要來了！" />
+        <string id="BB_008" text="{LEADER} 用{BOOST}增益強化了{PRONOUN}{GROUP}。" />
+        <string id="BB_009" text="他的" />
+        <string id="BB_010" text="她的" />
+        <string id="BB_011" text="軍隊" />
+        <string id="BB_012" text="小隊" />
+        <string id="BB_013" text="攻擊傷害" />
+        <string id="BB_014" text="攻擊速度" />
+        <string id="BB_015" text="防禦" />
+        <string id="BB_016" text="移動速度" />
+        <string id="BB_017" text="士氣" />
+        <string id="BB_018" text="生命恢復" />
+        <string id="BB_019" text="主要設定" />
+        <string id="BB_020" text="AI增益" />
+        <string id="BB_021" text="個性（特性）" />
+        <string id="BB_022" text="增益效果" />
+        <string id="BB_023" text="增益條件：通用" />
+        <string id="BB_024" text="增益條件：攻擊傷害、攻擊速度與防禦" />
+        <string id="BB_025" text="增益條件：移動速度" />
+        <string id="BB_026" text="增益條件：士氣" />
+        <string id="BB_027" text="增益條件：生命恢復" />
+        <string id="BB_028" text="增益補充" />
+        <string id="BB_029" text="編隊隊長指派" />
+        <string id="BB_030" text="技術設定" />
+        <string id="BB_031" text="啟用此模組" />
+        <string id="BB_032" text="開啟或關閉此模組。[預設: 啟用]" />
+        <string id="BB_033" text="增益按鍵" />
+        <string id="BB_034" text="在戰鬥中強化部隊所按的按鍵。若該值設定不正確，將預設為 V。[預設: V]" />
+        <string id="BB_035" text="切換增益按鍵" />
+        <string id="BB_036" text="在可用增益之間切換所按的按鍵。若該值設定不正確，將預設為 B。[預設: B]" />
+        <string id="BB_037" text="增益持續時間" />
+        <string id="BB_038" text="所選增益的持續時間（秒）。對AI和玩家的增益均生效。會因領袖的「精明」特性而延長或縮短。[預設: 30.0]" />
+        <string id="BB_039" text="顯示所選增益訊息" />
+        <string id="BB_040" text="使用切換增益按鍵切換時，在畫面上顯示所選增益的訊息。[預設: 啟用]" />
+        <string id="BB_041" text="增益冷卻時間" />
+        <string id="BB_042" text="領袖再次使用增益前必須等待的時間（秒）。對AI和玩家均生效，會因領袖的「榮譽」特性而縮短。[預設: 60.0]" />
+        <string id="BB_043" text="啟用AI增益" />
+        <string id="BB_044" text="允許AI領主作為統帥和隊長在戰鬥中強化他們的部隊。[預設: 啟用]" />
+        <string id="BB_045" text="通報友方增益" />
+        <string id="BB_046" text="當友方軍隊統帥或編隊隊長強化其部隊時顯示戰鬥訊息。[預設: 啟用]" />
+        <string id="BB_047" text="通報敵方增益" />
+        <string id="BB_048" text="當敵方軍隊統帥或編隊隊長強化其部隊時顯示戰鬥訊息。[預設: 停用]" />
+        <string id="BB_049" text="AI增益決策機率" />
+        <string id="BB_050" text="在決策檢查中增益條件滿足時，AI領袖實際採取行動的機率。[預設: 0.40]" />
+        <string id="BB_051" text="特性影響強度" />
+        <string id="BB_052" text="領袖的個性特性對其增益效果的影響程度——對AI和玩家同等生效。正向特性：勇氣強化戰鬥增益，精明延長持續時間（並提高AI決策可靠性），榮譽縮短冷卻，慷慨增加使用次數，仁慈提高治療/士氣上限。負向特性要付出這些代價，但也會獲得優勢：狡詐/殘忍領主的增益傷害更高，衝動領主攻擊和移動更快，謹慎領主能維持更高防禦並獲得更多治療，吝嗇領主會強化自身。0 = 關閉，1 = 輕微（±15%），2 = 中等（±30%），3 = 強烈（±50%）。在不存在角色特性的自訂戰鬥中無效。[預設: 2]" />
+        <string id="BB_053" text="最大士氣增益" />
+        <string id="BB_054" text="強化時部隊的最大士氣增益。對AI和玩家均生效，此為經領袖「仁慈」特性調整前的值。[預設: 25]" />
+        <string id="BB_055" text="生命恢復量" />
+        <string id="BB_056" text="每次恢復週期回復的生命值。對AI和玩家均生效，此為經領袖「仁慈」特性調整前的值。[預設: 2.0]" />
+        <string id="BB_057" text="生命恢復間隔" />
+        <string id="BB_058" text="每次生命恢復之間的秒數。上限為增益持續時間，確保至少發生一次恢復。對AI和玩家均生效。[預設: 5.0]" />
+        <string id="BB_059" text="最大增益加成倍率" />
+        <string id="BB_060" text="調整所有增益在技能滿級時的強度——即在基礎強度之上附加的加成。適用於攻擊傷害、攻擊速度、防禦、移動速度、士氣和生命恢復增益，對AI和玩家均生效。還會因領袖的個性特性進一步提高或降低。例如 1.00 = 滿技能時最高 +100%，0.50 = 最高 +50%。[預設: 1.00]" />
+        <string id="BB_061" text="達到最大增益的技能等級" />
+        <string id="BB_062" text="達到最大增益強度和隨從覆蓋率所需的統御/技能等級。對AI和玩家均生效。[預設: 300]" />
+        <string id="BB_063" text="敵人距離（步兵）" />
+        <string id="BB_064" text="最大的步兵編隊必須與最近的敵方編隊保持在此距離內（或更近），攻擊傷害、攻擊速度和防禦增益才可用。僅用於AI決策。[預設: 20]" />
+        <string id="BB_065" text="敵人距離（騎兵）" />
+        <string id="BB_066" text="同上，適用於最大的騎兵編隊。僅用於AI決策。[預設: 50]" />
+        <string id="BB_067" text="敵人距離（弓箭手）" />
+        <string id="BB_068" text="同上，適用於任意弓箭手編隊。還要求弓箭手比例超過下方數值。僅用於AI決策。[預設: 150]" />
+        <string id="BB_069" text="敵人距離（弓騎兵）" />
+        <string id="BB_070" text="同上，適用於任意弓騎兵編隊。還要求弓騎兵比例超過下方數值。僅用於AI決策。[預設: 150]" />
+        <string id="BB_071" text="遠程部隊比例" />
+        <string id="BB_072" text="弓箭手必須超過軍隊總兵力的此比例，上方的弓箭手距離檢查才會生效。僅限統帥，僅用於AI決策。[預設: 0.40]" />
+        <string id="BB_073" text="弓騎兵部隊比例" />
+        <string id="BB_074" text="弓騎兵必須超過軍隊總兵力的此比例，上方的弓騎兵距離檢查才會生效。僅限統帥，僅用於AI決策。[預設: 0.30]" />
+        <string id="BB_075" text="最小敵人距離（步兵）" />
+        <string id="BB_076" text="距離最大步兵編隊比此更近的敵人已處於接戰狀態，因此移動速度增益不會觸發。僅用於AI決策。[預設: 50]" />
+        <string id="BB_077" text="敵人半徑（步兵）" />
+        <string id="BB_078" text="最近的敵方編隊與最大步兵編隊之間的最大距離，在此範圍內移動速度增益才可用。僅用於AI決策。[預設: 200]" />
+        <string id="BB_079" text="最小敵人距離（騎兵）" />
+        <string id="BB_080" text="同上，適用於最大的騎兵編隊。僅用於AI決策。[預設: 50]" />
+        <string id="BB_081" text="敵人半徑（騎兵）" />
+        <string id="BB_082" text="同上，適用於最大的騎兵編隊。僅用於AI決策。[預設: 200]" />
+        <string id="BB_083" text="最小敵人距離（弓箭手）" />
+        <string id="BB_084" text="同上，適用於任意弓箭手編隊。僅用於AI決策。[預設: 30]" />
+        <string id="BB_085" text="敵人半徑（弓箭手）" />
+        <string id="BB_086" text="同上，適用於任意弓箭手編隊。僅用於AI決策。[預設: 200]" />
+        <string id="BB_087" text="最小敵人距離（弓騎兵）" />
+        <string id="BB_088" text="同上，適用於任意弓騎兵編隊。僅用於AI決策。[預設: 50]" />
+        <string id="BB_089" text="敵人半徑（弓騎兵）" />
+        <string id="BB_090" text="同上，適用於任意弓騎兵編隊。僅用於AI決策。[預設: 300]" />
+        <string id="BB_091" text="士氣門檻" />
+        <string id="BB_092" text="士氣等於或低於此值時，士氣增益才可用——統帥按全軍平均，隊長按自己編隊的平均。僅用於AI決策。[預設: 60]" />
+        <string id="BB_093" text="統帥安全距離" />
+        <string id="BB_094" text="對統帥而言：除弓騎兵外的每個編隊都必須與最近的敵方編隊至少保持此距離，士氣增益才被視為安全。僅用於AI決策。[預設: 50]" />
+        <string id="BB_095" text="隊長安全距離（步兵）" />
+        <string id="BB_096" text="對隊長而言：步兵編隊必須與最近的敵方編隊至少保持此距離，士氣增益才被視為安全。僅用於AI決策。[預設: 100]" />
+        <string id="BB_097" text="隊長安全距離（騎兵）" />
+        <string id="BB_098" text="同上，適用於騎兵編隊。僅用於AI決策。[預設: 100]" />
+        <string id="BB_099" text="隊長安全距離（弓箭手）" />
+        <string id="BB_100" text="同上，適用於弓箭手編隊。僅用於AI決策。[預設: 100]" />
+        <string id="BB_101" text="隊長安全距離（弓騎兵）" />
+        <string id="BB_102" text="同上，適用於弓騎兵編隊。僅用於AI決策。[預設: 50]" />
+        <string id="BB_103" text="受傷部隊比例" />
+        <string id="BB_104" text="編隊中生命值未滿的士兵比例達到此值時，生命恢復增益才可用。僅用於AI決策。[預設: 0.20]" />
+        <string id="BB_105" text="最小安全距離（步兵）" />
+        <string id="BB_106" text="最大步兵編隊與最近的敵方編隊（不含弓騎兵）必須至少相距此距離，生命恢復增益才可用。僅用於AI決策。[預設: 150]" />
+        <string id="BB_107" text="最小安全距離（騎兵）" />
+        <string id="BB_108" text="同上，適用於騎兵編隊。僅用於AI決策。[預設: 100]" />
+        <string id="BB_109" text="最小安全距離（弓箭手）" />
+        <string id="BB_110" text="同上，適用於弓箭手編隊。僅用於AI決策。[預設: 150]" />
+        <string id="BB_111" text="最小安全距離（弓騎兵）" />
+        <string id="BB_112" text="同上，適用於弓騎兵編隊。僅用於AI決策。[預設: 100]" />
+        <string id="BB_113" text="啟用擊殺補充增益" />
+        <string id="BB_114" text="在戰鬥中擊殺敵人可為領袖補充額外的增益使用次數。對AI和玩家均生效。[預設: 啟用]" />
+        <string id="BB_115" text="AI補充所需擊殺數" />
+        <string id="BB_116" text="AI領袖補充1次隨機增益所需的普通擊殺數。僅限AI。[預設: 1]" />
+        <string id="BB_117" text="玩家補充所需擊殺數" />
+        <string id="BB_118" text="玩家補充1次隨機增益所需的普通擊殺數。僅限玩家。[預設: 5]" />
+        <string id="BB_119" text="每種增益最大使用次數" />
+        <string id="BB_120" text="領袖可為單一增益類型持有的最大使用次數，此為經統御技能和領袖「慷慨」特性調整前的值。對AI和玩家均生效。[預設: 5]" />
+        <string id="BB_121" text="通報AI擊殺英雄補充" />
+        <string id="BB_122" text="當AI領袖擊殺敵方英雄並補滿所有增益時顯示警告訊息。僅限AI。[預設: 啟用]" />
+        <string id="BB_123" text="採用 Immersive Battlefields 的隊長" />
+        <string id="BB_124" text="若偵測到 Immersive Battlefields，將其為每個編隊內部追蹤的隊長採納為真正的編隊隊長，以便我們的增益系統能夠識別他們。[預設: 啟用]" />
+        <string id="BB_125" text="指派後備編隊隊長" />
+        <string id="BB_126" text="若未安裝 Immersive Battlefields，為缺少隊長的編隊指派我們自己的隊長（優先英雄，否則選擇等級最高的士兵）。[預設: 啟用]" />
+        <string id="BB_127" text="除錯日誌" />
+        <string id="BB_128" text="除錯日誌。[預設: 停用]" />
+        <string id="BB_129" text="僅記錄玩家日誌" />
+        <string id="BB_130" text="若啟用日誌，將只顯示由玩家發起的增益日誌。[預設: 停用]" />
+        <string id="BB_131" text="無限增益（除錯）" />
+        <string id="BB_132" text="隊長、統帥和玩家的增益使用次數與冷卻時間永不耗盡。僅用於測試，不適用於正常遊戲。[預設: 停用]" />
+        <string id="BB_133" text="增益圖示" />
+        <string id="BB_134" text="圖示最大不透明度" />
+        <string id="BB_135" text="隊伍頭頂顯示的增益圖示在中等距離下可達到的最大不透明度。無論此設定如何，圖示在極近或極遠處仍會變淡；調低此值會讓圖示整體更透明。[預設: 1.00]" />
+        <string id="BB_136" text="啟用增益圖示" />
+        <string id="BB_137" text="當部隊擁有生效中的增益時，在戰鬥中於其頭頂顯示圖示。停用可完全隱藏所有增益圖示。[預設: 啟用]" />
+    </strings>
+</base>

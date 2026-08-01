@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SpriteData>
+  <SpriteCategories>
+    <SpriteCategory>
+      <Name>ui_battleboosts_attack_damage</Name>
+      <AlwaysLoad />
+      <SpriteSheetCount>1</SpriteSheetCount>
+      <SpriteSheetSize ID="1" Width="128" Height="128" />
+    </SpriteCategory>
+    <SpriteCategory>
+      <Name>ui_battleboosts_attack_speed</Name>
+      <AlwaysLoad />
+      <SpriteSheetCount>1</SpriteSheetCount>
+      <SpriteSheetSize ID="1" Width="128" Height="128" />
+    </SpriteCategory>
+    <SpriteCategory>
+      <Name>ui_battleboosts_defence</Name>
+      <AlwaysLoad />
+      <SpriteSheetCount>1</SpriteSheetCount>
+      <SpriteSheetSize ID="1" Width="128" Height="128" />
+    </SpriteCategory>
+    <SpriteCategory>
+      <Name>ui_battleboosts_health_regeneration</Name>
+      <AlwaysLoad />
+      <SpriteSheetCount>1</SpriteSheetCount>
+      <SpriteSheetSize ID="1" Width="128" Height="128" />
+    </SpriteCategory>
+    <SpriteCategory>
+      <Name>ui_battleboosts_morale</Name>
+      <AlwaysLoad />
+      <SpriteSheetCount>1</SpriteSheetCount>
+      <SpriteSheetSize ID="1" Width="128" Height="128" />
+    </SpriteCategory>
+    <SpriteCategory>
+      <Name>ui_battleboosts_movement_speed</Name>
+      <AlwaysLoad />
+      <SpriteSheetCount>1</SpriteSheetCount>
+      <SpriteSheetSize ID="1" Width="128" Height="128" />
+    </SpriteCategory>
+  </SpriteCategories>
+  <SpriteParts>
+    <SpritePart>
+      <SheetID>1</SheetID>
+      <Name>custom_battleboosts_attack_damage_sprite</Name>
+      <Width>75</Width>
+      <Height>75</Height>
+      <SheetX>4</SheetX>
+      <SheetY>4</SheetY>
+      <CategoryName>ui_battleboosts_attack_damage</CategoryName>
+    </SpritePart>
+    <SpritePart>
+      <SheetID>1</SheetID>
+      <Name>custom_battleboosts_attack_speed_sprite</Name>
+      <Width>75</Width>
+      <Height>75</Height>
+      <SheetX>4</SheetX>
+      <SheetY>4</SheetY>
+      <CategoryName>ui_battleboosts_attack_speed</CategoryName>
+    </SpritePart>
+    <SpritePart>
+      <SheetID>1</SheetID>
+      <Name>custom_battleboosts_defence_sprite</Name>
+      <Width>75</Width>
+      <Height>75</Height>
+      <SheetX>4</SheetX>
+      <SheetY>4</SheetY>
+      <CategoryName>ui_battleboosts_defence</CategoryName>
+    </SpritePart>
+    <SpritePart>
+      <SheetID>1</SheetID>
+      <Name>custom_battleboosts_health_regeneration_sprite</Name>
+      <Width>75</Width>
+      <Height>75</Height>
+      <SheetX>4</SheetX>
+      <SheetY>4</SheetY>
+      <CategoryName>ui_battleboosts_health_regeneration</CategoryName>
+    </SpritePart>
+    <SpritePart>
+      <SheetID>1</SheetID>
+      <Name>custom_battleboosts_morale_sprite</Name>
+      <Width>75</Width>
+      <Height>75</Height>
+      <SheetX>4</SheetX>
+      <SheetY>4</SheetY>
+      <CategoryName>ui_battleboosts_morale</CategoryName>
+    </SpritePart>
+    <SpritePart>
+      <SheetID>1</SheetID>
+      <Name>custom_battleboosts_movement_speed_sprite</Name>
+      <Width>75</Width>
+      <Height>75</Height>
+      <SheetX>4</SheetX>
+      <SheetY>4</SheetY>
+      <CategoryName>ui_battleboosts_movement_speed</CategoryName>
+    </SpritePart>
+  </SpriteParts>
+  <Sprites>
+    <GenericSprite>
+      <Name>custom_battleboosts_attack_damage_sprite</Name>
+      <SpritePartName>custom_battleboosts_attack_damage_sprite</SpritePartName>
+    </GenericSprite>
+    <GenericSprite>
+      <Name>custom_battleboosts_attack_speed_sprite</Name>
+      <SpritePartName>custom_battleboosts_attack_speed_sprite</SpritePartName>
+    </GenericSprite>
+    <GenericSprite>
+      <Name>custom_battleboosts_defence_sprite</Name>
+      <SpritePartName>custom_battleboosts_defence_sprite</SpritePartName>
+    </GenericSprite>
+    <GenericSprite>
+      <Name>custom_battleboosts_health_regeneration_sprite</Name>
+      <SpritePartName>custom_battleboosts_health_regeneration_sprite</SpritePartName>
+    </GenericSprite>
+    <GenericSprite>
+      <Name>custom_battleboosts_morale_sprite</Name>
+      <SpritePartName>custom_battleboosts_morale_sprite</SpritePartName>
+    </GenericSprite>
+    <GenericSprite>
+      <Name>custom_battleboosts_movement_speed_sprite</Name>
+      <SpritePartName>custom_battleboosts_movement_speed_sprite</SpritePartName>
+    </GenericSprite>
+  </Sprites>
+</SpriteData>
