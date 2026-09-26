@@ -116,24 +116,22 @@ namespace BattleBoosts
 
         internal static List<Agent> GetLeaderTroops(Agent agent)
         {
-            List<Agent> troops = new();
+            List<Agent> troops = [];
             if (agent.Team != null && agent.Team.GeneralAgent == agent)
             {
                 MBReadOnlyList<Agent> teamAgents = agent.Team.ActiveAgents;
-                for (int i = 0; i < teamAgents.Count; i++)
-                {
-                    Agent a = teamAgents[i];
+                foreach (var a in teamAgents)
                     if (a != agent && a.IsEligibleToCheer()) troops.Add(a);
-                }
             }
-            else if (agent.Formation != null && agent == agent.Formation.Captain)
+            else
             {
-                MBReadOnlyList<Agent> teamAgents = agent.Formation.Team.ActiveAgents;
-                for (int i = 0; i < teamAgents.Count; i++)
-                {
-                    Agent a = teamAgents[i];
-                    if (a != agent && a.Formation?.Captain == agent.Formation.Captain && a.IsEligibleToCheer()) troops.Add(a);
-                }
+                Formation? captained = agent.GetCaptainedFormation();
+                if (captained == null) 
+                    return troops;
+                
+                MBReadOnlyList<Agent> teamAgents = captained.Team.ActiveAgents;
+                foreach (var a in teamAgents)
+                    if (a != agent && a.Formation == captained && a.IsEligibleToCheer()) troops.Add(a);
             }
             return troops;
         }

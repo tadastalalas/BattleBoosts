@@ -3,6 +3,7 @@ using BattleBoosts.Interfaces;
 using BattleBoosts.Logging;
 using BattleBoosts.Patches;
 using TaleWorlds.Core;
+using TaleWorlds.Library;
 using TaleWorlds.MountAndBlade;
 
 namespace BattleBoosts.Handlers
@@ -20,6 +21,7 @@ namespace BattleBoosts.Handlers
 
         public void Update(float dt)
         {
+            EnsurePlayerCaptaincy();
             _checkTimer -= dt;
             if (_checkTimer > 0) return;
             _checkTimer = CheckInterval;
@@ -37,11 +39,43 @@ namespace BattleBoosts.Handlers
                 }
             }
         }
-
-                private void EnsureCaptain(Formation formation)
+        
+        private static void EnsurePlayerCaptaincy()
         {
-            if (formation.CountOfUnits < MinimumFormationSize) return;
-            if (formation.Captain != null && formation.Captain.IsActive() && !formation.Captain.IsRetreating()) return;
+            Agent? main = Agent.Main;
+            if (main == null || !main.IsActive() || main.Team == null || main.Team.GeneralAgent == main) return;
+
+            MBList<Formation> formations = main.Team.FormationsIncludingEmpty;
+            for (int i = 0; i < formations.Count; i++)
+            {
+                Formation formation = formations[i];
+                if (formation.PlayerOwner == main && formation.Captain != main && formation.CountOfUnits > 0)
+                    formation.Captain = main;
+            }
+        }
+
+        private void EnsureCaptain(Formation formation)
+        {
+            Agent? main = Agent.Main;
+            if (main != null && main.IsPlayerControlled && main.IsActive() && formation.PlayerOwner == main)
+            {
+                if (formation.Captain != main)
+                {
+                    formation.Captain = main;
+                    if (_settings.LoggingEnabled)
+                        ModLogger.Write($"[CaptainAssign] Player owns formation {formation.Index}; set as captain.");
+                }
+                return;
+            }
+            
+            if (formation.CountOfUnits < MinimumFormationSize)
+                return;
+            
+            if (_settings.LoggingEnabled && formation.Team == Agent.Main?.Team)
+                ModLogger.Write($"[CaptainState] F{formation.Index} units:{formation.CountOfUnits} captain:{formation.Captain?.Name ?? "none"} playerOwner:{formation.PlayerOwner?.Name ?? "none"} playerFormation:{Agent.Main?.Formation?.Index} remote:{Agent.Main?.CanLeadFormationsRemotely}");
+            
+            if (formation.Captain != null && formation.Captain.IsActive() && !formation.Captain.IsRetreating())
+                return;
 
             bool ibActive = ImmersiveBattlefieldsCompatibility.IsIBActive;
 

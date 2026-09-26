@@ -11,28 +11,29 @@ namespace BattleBoosts.Boosts
     {
         public bool IsConditionMet(Agent leader, MCMSettings settings)
         {
-            if (BoostHelper.GetAverageMorale(leader) > settings.MoraleBoostMoraleThreshold) return false;
+            if (BoostHelper.GetAverageMorale(leader) > settings.MoraleBoostMoraleThreshold)
+                return false;
 
             Team? team = leader.Team;
             if (team != null && team.GeneralAgent == leader)
                 return team.AreAllFormationsSafeExcept(TroopCategory.MountedArchers, settings.MoraleBoostGeneralSafeDistance);
 
-            Formation? formation = leader.Formation;
-            if (formation != null && formation.Captain == leader)
-            {
-                CategoryDistances captainMinSafeDistances = new(
-                    settings.MoraleBoostCaptainMinSafeDistance,
-                    settings.MoraleBoostCaptainMinSafeDistanceCavalry,
-                    settings.MoraleBoostCaptainMinSafeDistanceArchers,
-                    settings.MoraleBoostCaptainMinSafeDistanceMountedArchers);
-                return formation.IsSafeFromClosestEnemyFormation(captainMinSafeDistances.Get(formation.GetTroopCategory()));
-            }
-            return false;
+            Formation? formation = leader.GetCaptainedFormation();
+            if (formation == null)
+                return false;
+            
+            CategoryDistances captainMinSafeDistances = new(
+                settings.MoraleBoostCaptainMinSafeDistance,
+                settings.MoraleBoostCaptainMinSafeDistanceCavalry,
+                settings.MoraleBoostCaptainMinSafeDistanceArchers,
+                settings.MoraleBoostCaptainMinSafeDistanceMountedArchers);
+            return formation.IsSafeFromClosestEnemyFormation(captainMinSafeDistances.Get(formation.GetTroopCategory()));
         }
 
         public ActiveBoost? Init(Agent agent, Agent leader, MCMSettings settings, TraitProfile traits)
         {
-            if (agent.GetMorale() < 0) return null;
+            if (agent.GetMorale() < 0)
+                return null;
 
             float duration = TraitInfluence.ScaleDirect(settings.BoostDuration, traits.Calculating, settings.TraitInfluenceStrength, 5f, 120f);
             float effectiveMaxGain = TraitInfluence.ScaleDirect(settings.MaxMoraleGain, traits.Mercy, settings.TraitInfluenceStrength, 1f, 100f);

@@ -1,4 +1,5 @@
 ﻿using TaleWorlds.Core;
+using TaleWorlds.Library;
 using TaleWorlds.MountAndBlade;
 using MathF = TaleWorlds.Library.MathF;
 
@@ -29,6 +30,25 @@ namespace BattleBoosts.Extensions
             => agent.Team != null && agent.Team.GeneralAgent == agent;
 
         public static bool IsFormationCaptain(this Agent agent)
-            => agent.Formation != null && agent.Formation.Captain == agent;
+            => agent.GetCaptainedFormation() != null;
+
+        public static Formation? GetCaptainedFormation(this Agent agent)
+        {
+            Formation? own = agent.Formation;
+            if (own != null && own.Captain == agent) return own;
+
+            Team? team = agent.Team;
+            if (team == null) return null;
+
+            bool isPlayerNonGeneral = agent == Agent.Main && team.GeneralAgent != agent;
+            MBList<Formation> formations = team.FormationsIncludingEmpty;
+            for (int i = 0; i < formations.Count; i++)
+            {
+                Formation formation = formations[i];
+                if (formation.Captain == agent) return formation;
+                if (isPlayerNonGeneral && formation.PlayerOwner == agent && formation.CountOfUnits > 0) return formation;
+            }
+            return null;
+        }
     }
 }

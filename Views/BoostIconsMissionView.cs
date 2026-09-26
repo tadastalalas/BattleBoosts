@@ -21,6 +21,8 @@ namespace BattleBoosts.Views
         private readonly List<(Agent Agent, BoostType Type)> _staleScratch = new();
         private readonly Dictionary<Agent, int> _agentIconCounts = new();
         private readonly Dictionary<Agent, int> _agentAssignedSlots = new();
+        private const int MaxIcons = 60;
+        private const int MaxIconCreationsPerTick = 8;
 
         public override void OnRemoveBehavior()
         {
@@ -89,10 +91,13 @@ namespace BattleBoosts.Views
 
             foreach (var agentEntry in activeBoosts)
             {
+                int createdThisTick = 0;
                 foreach (var boostEntry in agentEntry.Value)
                 {
                     var key = (agentEntry.Key, boostEntry.Key);
                     if (_iconsByKey.ContainsKey(key)) continue;
+                    if (_iconsByKey.Count >= MaxIcons || createdThisTick >= MaxIconCreationsPerTick) return;
+                    createdThisTick++;
 
                     string sprite = boostEntry.Key.GetIconSprite();
                     BoostIconTargetVM icon = new(agentEntry.Key, sprite);

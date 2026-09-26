@@ -11,12 +11,8 @@ namespace BattleBoosts.Boosts
             Team? team = leader.Team;
             if (team != null && team.GeneralAgent == leader)
                 return IsGeneralMaxDistanceConditionMet(team, thresholds, ratioGate);
-
-            Formation? formation = leader.Formation;
-            if (formation != null && formation.Captain == leader)
-                return formation.IsClosestEnemyFormationWithin(thresholds.Get(formation.GetTroopCategory()));
-
-            return false;
+            Formation? formation = leader.GetCaptainedFormation();
+            return formation != null && formation.IsClosestEnemyFormationWithin(thresholds.Get(formation.GetTroopCategory()));
         }
 
         private static bool IsGeneralMaxDistanceConditionMet(Team team, CategoryDistances thresholds, RatioGate? ratioGate)
@@ -45,12 +41,8 @@ namespace BattleBoosts.Boosts
             Team? team = leader.Team;
             if (team != null && team.GeneralAgent == leader)
                 return IsGeneralRangeBandConditionMet(team, thresholds);
-
-            Formation? formation = leader.Formation;
-            if (formation != null && formation.Captain == leader)
-                return IsInMovementRangeBand(formation, thresholds.Get(formation.GetTroopCategory()));
-
-            return false;
+            Formation? formation = leader.GetCaptainedFormation();
+            return formation != null && IsInMovementRangeBand(formation, thresholds.Get(formation.GetTroopCategory()));
         }
 
         private static bool IsGeneralRangeBandConditionMet(Team team, CategoryRanges thresholds)
@@ -80,12 +72,8 @@ namespace BattleBoosts.Boosts
             Team? team = leader.Team;
             if (team != null && team.GeneralAgent == leader)
                 return IsGeneralHealthRegenConditionMet(team, minSafeDistances, woundedRatioThreshold);
-
-            Formation? formation = leader.Formation;
-            if (formation != null && formation.Captain == leader)
-                return IsHealthRegenBranchMet(formation, minSafeDistances.Get(formation.GetTroopCategory()), woundedRatioThreshold);
-
-            return false;
+            Formation? formation = leader.GetCaptainedFormation();
+            return formation != null && IsHealthRegenBranchMet(formation, minSafeDistances.Get(formation.GetTroopCategory()), woundedRatioThreshold);
         }
 
         private static bool IsGeneralHealthRegenConditionMet(Team team, CategoryDistances minSafeDistances, float woundedRatioThreshold)
