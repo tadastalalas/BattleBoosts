@@ -38,10 +38,12 @@ namespace BattleBoosts.Patches
             
             MethodInfo? rbmMethod = RbmArmorReworkType.GetMethod("GetBaseArmorEffectivenessForBodyPartRBM", BindingFlags.Public | BindingFlags.Static);
             MethodInfo? armorPostfix = typeof(RBMArmorPatch).GetMethod("Postfix", BindingFlags.Public | BindingFlags.Static);
+            if (rbmMethod == null || armorPostfix == null) return;
             harmony.Patch(rbmMethod, postfix: new HarmonyMethod(armorPostfix));
 
             MethodInfo? computeBlowDamageMethod = typeof(MissionCombatMechanicsHelper).GetMethod("ComputeBlowDamage", BindingFlags.NonPublic | BindingFlags.Static);
             MethodInfo? damagePostfix = typeof(RBMDamagePatch).GetMethod("Postfix", BindingFlags.Public | BindingFlags.Static);
+            if (computeBlowDamageMethod == null || damagePostfix == null) return;
             harmony.Patch(computeBlowDamageMethod, postfix: new HarmonyMethod(damagePostfix));
         }
     }

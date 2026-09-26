@@ -117,6 +117,13 @@ namespace BattleBoosts.Handlers
                     ModLogger.Write($"[CheerBlocked] Player tried to boost. Active: {active.Type} | {active.Timer:0.0}s remaining.");
                 return;
             }
+            
+            if (_boostHandler.HasActiveBoostOfType(player, selectedBoost))
+            {
+                InformationManager.DisplayMessage(new InformationMessage(
+                    new TextObject("{=BB_013}Your troops already carry this boost from another leader.").ToString(), Colors.Red));
+                return;
+            }
 
             bool hasUses = _settings.InfiniteBoosts || (state.UsesRemaining.TryGetValue(selectedBoost, out var uses) && uses > 0);
             bool ready = state.IsBoostReady(selectedBoost);
