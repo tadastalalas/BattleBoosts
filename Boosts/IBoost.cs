@@ -1,12 +1,11 @@
-﻿using BattleBoosts.Models;
+using BattleBoosts.Data;
 using TaleWorlds.MountAndBlade;
 
-namespace BattleBoosts.Boosts
+namespace BattleBoosts.Boosts;
+
+internal interface IBoost
 {
-    internal interface IBoost
-    {
-        bool IsConditionMet(Agent leader, MCMSettings settings);
-        ActiveBoost? Init(Agent agent, Agent leader, MCMSettings settings, TraitProfile traits);
-        void Remove(Agent agent, ActiveBoost boost, MCMSettings settings);
-    }
+    bool IsConditionMet(Agent leader);
+    ActiveBoost? Init(Agent agent, Agent leader, TraitProfile traits);
+    void Remove(Agent agent, ActiveBoost boost);
 }

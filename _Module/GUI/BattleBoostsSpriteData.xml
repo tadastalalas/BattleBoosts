@@ -14,6 +14,12 @@
       <SpriteSheetSize ID="1" Width="128" Height="128" />
     </SpriteCategory>
     <SpriteCategory>
+      <Name>ui_battleboosts_circle</Name>
+      <AlwaysLoad />
+      <SpriteSheetCount>1</SpriteSheetCount>
+      <SpriteSheetSize ID="1" Width="1024" Height="1024" />
+    </SpriteCategory>
+    <SpriteCategory>
       <Name>ui_battleboosts_defence</Name>
       <AlwaysLoad />
       <SpriteSheetCount>1</SpriteSheetCount>
@@ -56,6 +62,15 @@
       <SheetX>4</SheetX>
       <SheetY>4</SheetY>
       <CategoryName>ui_battleboosts_attack_speed</CategoryName>
+    </SpritePart>
+    <SpritePart>
+      <SheetID>1</SheetID>
+      <Name>custom_battleboosts_circle_sprite</Name>
+      <Width>512</Width>
+      <Height>512</Height>
+      <SheetX>4</SheetX>
+      <SheetY>4</SheetY>
+      <CategoryName>ui_battleboosts_circle</CategoryName>
     </SpritePart>
     <SpritePart>
       <SheetID>1</SheetID>
@@ -102,6 +117,10 @@
     <GenericSprite>
       <Name>custom_battleboosts_attack_speed_sprite</Name>
       <SpritePartName>custom_battleboosts_attack_speed_sprite</SpritePartName>
+    </GenericSprite>
+    <GenericSprite>
+      <Name>custom_battleboosts_circle_sprite</Name>
+      <SpritePartName>custom_battleboosts_circle_sprite</SpritePartName>
     </GenericSprite>
     <GenericSprite>
       <Name>custom_battleboosts_defence_sprite</Name>

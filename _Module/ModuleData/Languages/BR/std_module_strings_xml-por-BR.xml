@@ -5,7 +5,6 @@
 	</tags>
 	<strings>
 		<string id="BB_001" text="Reforços de Batalha" />
-		<string id="BB_002" text="Reforço de incentivo selecionado: {BOOST}" />
 		<string id="BB_003" text="Apenas um general do exército ou um capitão de formação pode usar reforços." />
 		<string id="BB_004" text="Um reforço já está ativo — aguarde até expirar. ({BOOST}, restam {SECONDS}s)" />
 		<string id="BB_005" text="Condições não atendidas ou sem usos restantes para este reforço." />
@@ -36,14 +35,8 @@
 		<string id="BB_030" text="Configurações técnicas" />
 		<string id="BB_031" text="Ativar esta modificação" />
 		<string id="BB_032" text="Ativa ou desativa esta modificação. [Padrão: ativado]" />
-		<string id="BB_033" text="Tecla de reforço" />
-		<string id="BB_034" text="Tecla para reforçar as tropas em batalha. Se o valor não estiver correto, V será usada por padrão. [Padrão: V]" />
-		<string id="BB_035" text="Tecla de troca de reforço" />
-		<string id="BB_036" text="Tecla para alternar entre os reforços disponíveis. Se o valor não estiver correto, B será usada por padrão. [Padrão: B]" />
 		<string id="BB_037" text="Duração do reforço" />
 		<string id="BB_038" text="Quanto tempo o reforço selecionado dura, em segundos. Aplica-se aos reforços da IA e do jogador. Alongada ou encurtada pelo traço Calculista do líder. [Padrão: 30.0]" />
-		<string id="BB_039" text="Mostrar mensagem do reforço selecionado" />
-		<string id="BB_040" text="Mostra uma mensagem na tela anunciando o reforço selecionado ao alternar com a tecla de troca de reforço. [Padrão: ativado]" />
 		<string id="BB_041" text="Tempo de recarga do reforço" />
 		<string id="BB_042" text="Quanto tempo um líder deve esperar antes de usar um reforço novamente, em segundos. Aplica-se à IA e ao jogador, encurtado pelo traço Honra do líder. [Padrão: 60.0]" />
 		<string id="BB_043" text="Ativar reforços da IA" />
@@ -129,7 +122,7 @@
 		<string id="BB_123" text="Adotar capitães do Immersive Battlefields" />
 		<string id="BB_124" text="Se o Immersive Battlefields for detectado, adota o capitão que ele rastreia internamente para cada formação como o verdadeiro capitão de formação, para que nosso sistema de reforços possa reconhecê-lo. [Padrão: ativado]" />
 		<string id="BB_125" text="Atribuir capitães de formação reserva" />
-		<string id="BB_126" text="Se o Immersive Battlefields não estiver presente, atribui nossos próprios capitães às formações sem um (prefere heróis; senão, a tropa de nível mais alto). [Padrão: ativado]" />
+		<string id="BB_126" text="Atribui nossos próprios capitães às formações sem um sempre que o Immersive Battlefields não fornecer nenhum (não instalado, ausente nessa batalha ou sem escolha para essa formação). Prefere heróis; senão, a tropa de nível mais alto. [Padrão: ativado]" />
 		<string id="BB_127" text="Registro para depuração" />
 		<string id="BB_128" text="Registro para depuração. [Padrão: desativado]" />
 		<string id="BB_129" text="Registro apenas para o jogador" />
@@ -163,5 +156,21 @@
 		<string id="BB_157" text="Sem influência de traços." />
 		<string id="BB_158" text="Valor exato — baseado na Liderança e no Charme ({CHARM}) deste herói." />
 		<string id="BB_159" text="Valor exato — baseado na Liderança e na Medicina ({MEDICINE}) deste herói. Cura a cada {INTERVAL}s enquanto o impulso estiver ativo." />
+		<string id="BB_160" text="Suas tropas já carregam este impulso de outro líder." />
+		<string id="BB_WnbWKIQ" text="Tecla da roda de reforços" />
+		<string id="BB_rj0IGkm" text="Segure para abrir a roda de reforços em batalha, aponte para um reforço com o mouse e solte a tecla para usá-lo. Se o valor não estiver correto, V será usada por padrão. [Padrão: V]" />
+		<string id="BB_YShJFnn" text="Botão do controle da roda de reforços" />
+		<string id="BB_NyC15p1" text="Botão do controle a segurar para abrir a roda de reforços em batalha; aponte para um reforço com o analógico direito e solte o botão para usá-lo. Se o valor não estiver correto, ControllerLRight (direcional para a direita) será usado por padrão. [Padrão: ControllerLRight]" />
+		<string id="BB_SVZEpou" text="General – exército inteiro ({COUNT})" />
+		<string id="BB_QLjO2sw" text="Capitão – {FORMATION} ({COUNT})" />
+		<string id="BB_XwsKBrB" text="Você não lidera tropas" />
+		<string id="BB_7duRa7V" text="{PCT}% das tropas ({COUNT})" />
+		<string id="BB_D1tHs32" text="Dura {DURATION}s · Recarga {COOLDOWN}s" />
+		<string id="BB_wTNX6Hu" text="{BOOST}: {SECONDS}s restantes" />
+		<string id="BB_xcis18d" text="Sem usos restantes" />
+		<string id="BB_4g15Bfq" text="Pronto em {SECONDS}s" />
+		<string id="BB_5BecP7I" text="Aguarde o fim do seu reforço ativo" />
+		<string id="BB_k52OQdz" text="Aponte para um reforço e solte para usá-lo" />
+		<string id="BB_G0WnloB" text="Reforço bônus por abates" />
 	</strings>
 </base>

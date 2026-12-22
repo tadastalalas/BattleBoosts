@@ -5,7 +5,6 @@
 	</tags>
 	<strings>
 		<string id="BB_001" text="Potenziamenti di battaglia" />
-		<string id="BB_002" text="Potenziamento d'incitamento selezionato: {BOOST}" />
 		<string id="BB_003" text="Solo un generale dell'esercito o un capitano di formazione può usare i potenziamenti." />
 		<string id="BB_004" text="Un potenziamento è già attivo — attendi che scada. ({BOOST}, {SECONDS}s rimanenti)" />
 		<string id="BB_005" text="Condizioni non soddisfatte o nessun uso rimanente per questo potenziamento." />
@@ -36,14 +35,8 @@
 		<string id="BB_030" text="Impostazioni tecniche" />
 		<string id="BB_031" text="Attiva questa modifica" />
 		<string id="BB_032" text="Attiva o disattiva questa modifica. [Predefinito: attivato]" />
-		<string id="BB_033" text="Tasto potenziamento" />
-		<string id="BB_034" text="Tasto da premere per potenziare le truppe in battaglia. Se il valore non è corretto, verrà usato V. [Predefinito: V]" />
-		<string id="BB_035" text="Tasto cambio potenziamento" />
-		<string id="BB_036" text="Tasto da premere per scorrere i potenziamenti disponibili. Se il valore non è corretto, verrà usato B. [Predefinito: B]" />
 		<string id="BB_037" text="Durata del potenziamento" />
 		<string id="BB_038" text="Quanto dura il potenziamento selezionato, in secondi. Si applica ai potenziamenti dell'IA e del giocatore. Allungata o accorciata dal tratto Calcolatore del condottiero. [Predefinito: 30.0]" />
-		<string id="BB_039" text="Mostra messaggio del potenziamento selezionato" />
-		<string id="BB_040" text="Mostra un messaggio a schermo che annuncia il potenziamento selezionato quando li scorri con il tasto cambio potenziamento. [Predefinito: attivato]" />
 		<string id="BB_041" text="Tempo di ricarica del potenziamento" />
 		<string id="BB_042" text="Quanto un condottiero deve attendere prima di usare di nuovo un potenziamento, in secondi. Si applica all'IA e al giocatore, accorciato dal tratto Onore del condottiero. [Predefinito: 60.0]" />
 		<string id="BB_043" text="Attiva potenziamenti dell'IA" />
@@ -129,7 +122,7 @@
 		<string id="BB_123" text="Adotta i capitani di Immersive Battlefields" />
 		<string id="BB_124" text="Se Immersive Battlefields viene rilevato, adotta il capitano che esso traccia internamente per ogni formazione come vero capitano di formazione, così che il nostro sistema di potenziamenti possa riconoscerlo. [Predefinito: attivato]" />
 		<string id="BB_125" text="Assegna capitani di formazione di riserva" />
-		<string id="BB_126" text="Se Immersive Battlefields non è presente, assegna i nostri capitani alle formazioni che ne sono prive (preferisce gli eroi, altrimenti la truppa di livello più alto). [Predefinito: attivato]" />
+		<string id="BB_126" text="Assegna i nostri capitani alle formazioni che ne sono prive ogni volta che Immersive Battlefields non ne fornisce uno (non installato, non attivo in quella battaglia o senza scelta per quella formazione). Preferisce gli eroi, altrimenti la truppa di livello più alto. [Predefinito: attivato]" />
 		<string id="BB_127" text="Registrazione per il debug" />
 		<string id="BB_128" text="Registrazione per il debug. [Predefinito: disattivato]" />
 		<string id="BB_129" text="Registro solo per il giocatore" />
@@ -163,5 +156,21 @@
 		<string id="BB_157" text="Nessuna influenza dei tratti." />
 		<string id="BB_158" text="Valore esatto — basato su Leadership e Fascino ({CHARM}) di questo eroe." />
 		<string id="BB_159" text="Valore esatto — basato su Leadership e Medicina ({MEDICINE}) di questo eroe. Cura ogni {INTERVAL}s finché il potenziamento è attivo." />
+		<string id="BB_160" text="Le tue truppe hanno già questo potenziamento da un altro comandante." />
+		<string id="BB_WnbWKIQ" text="Tasto ruota potenziamenti" />
+		<string id="BB_rj0IGkm" text="Tieni premuto per aprire la ruota dei potenziamenti in battaglia, punta un potenziamento con il mouse e rilascia il tasto per usarlo. Se il valore non è corretto, verrà usato V. [Predefinito: V]" />
+		<string id="BB_YShJFnn" text="Pulsante controller ruota potenziamenti" />
+		<string id="BB_NyC15p1" text="Pulsante del controller da tenere premuto per aprire la ruota dei potenziamenti in battaglia; punta un potenziamento con la levetta destra e rilascia il pulsante per usarlo. Se il valore non è corretto, verrà usato ControllerLRight (croce direzionale destra). [Predefinito: ControllerLRight]" />
+		<string id="BB_SVZEpou" text="Generale – intero esercito ({COUNT})" />
+		<string id="BB_QLjO2sw" text="Capitano – {FORMATION} ({COUNT})" />
+		<string id="BB_XwsKBrB" text="Non guidi nessuna truppa" />
+		<string id="BB_7duRa7V" text="{PCT}% delle truppe ({COUNT})" />
+		<string id="BB_D1tHs32" text="Dura {DURATION}s · Ricarica {COOLDOWN}s" />
+		<string id="BB_wTNX6Hu" text="{BOOST}: {SECONDS}s rimanenti" />
+		<string id="BB_xcis18d" text="Nessun utilizzo rimasto" />
+		<string id="BB_4g15Bfq" text="Pronto tra {SECONDS}s" />
+		<string id="BB_5BecP7I" text="Attendi la fine del tuo potenziamento attivo" />
+		<string id="BB_k52OQdz" text="Punta un potenziamento e rilascia per usarlo" />
+		<string id="BB_G0WnloB" text="Potenziamento bonus dalle uccisioni" />
 	</strings>
 </base>

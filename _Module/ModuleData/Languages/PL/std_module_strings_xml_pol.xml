@@ -5,7 +5,6 @@
 	</tags>
 	<strings>
 		<string id="BB_001" text="Wzmocnienia bojowe" />
-		<string id="BB_002" text="Wybrane wzmocnienie okrzyku: {BOOST}" />
 		<string id="BB_003" text="Tylko generał armii lub kapitan formacji może używać wzmocnień." />
 		<string id="BB_004" text="Wzmocnienie jest już aktywne — poczekaj, aż wygaśnie. ({BOOST}, pozostało {SECONDS}s)" />
 		<string id="BB_005" text="Warunki niespełnione lub brak pozostałych użyć tego wzmocnienia." />
@@ -36,14 +35,8 @@
 		<string id="BB_030" text="Ustawienia techniczne" />
 		<string id="BB_031" text="Włącz tę modyfikację" />
 		<string id="BB_032" text="Włącza lub wyłącza tę modyfikację. [Domyślnie: włączone]" />
-		<string id="BB_033" text="Klawisz wzmocnienia" />
-		<string id="BB_034" text="Klawisz do wzmacniania oddziałów w bitwie. Jeśli wartość jest nieprawidłowa, domyślnie będzie to V. [Domyślnie: V]" />
-		<string id="BB_035" text="Klawisz zmiany wzmocnienia" />
-		<string id="BB_036" text="Klawisz do przełączania dostępnych wzmocnień. Jeśli wartość jest nieprawidłowa, domyślnie będzie to B. [Domyślnie: B]" />
 		<string id="BB_037" text="Czas trwania wzmocnienia" />
 		<string id="BB_038" text="Jak długo działa wybrane wzmocnienie, w sekundach. Dotyczy wzmocnień SI i gracza. Wydłużany lub skracany przez cechę Wyrachowanie dowódcy. [Domyślnie: 30.0]" />
-		<string id="BB_039" text="Pokazuj komunikat o wybranym wzmocnieniu" />
-		<string id="BB_040" text="Pokazuje komunikat na ekranie z wybranym wzmocnieniem podczas przełączania klawiszem zmiany wzmocnienia. [Domyślnie: włączone]" />
 		<string id="BB_041" text="Czas odnowienia wzmocnienia" />
 		<string id="BB_042" text="Jak długo dowódca musi czekać przed ponownym użyciem wzmocnienia, w sekundach. Dotyczy SI i gracza, skracany przez cechę Honor dowódcy. [Domyślnie: 60.0]" />
 		<string id="BB_043" text="Włącz wzmocnienia SI" />
@@ -129,7 +122,7 @@
 		<string id="BB_123" text="Przejmuj kapitanów z Immersive Battlefields" />
 		<string id="BB_124" text="Jeśli wykryto Immersive Battlefields, przejmuje kapitana, którego ten mod wewnętrznie śledzi dla każdej formacji, jako prawdziwego kapitana formacji, aby nasz system wzmocnień mógł go rozpoznać. [Domyślnie: włączone]" />
 		<string id="BB_125" text="Przydzielaj zastępczych kapitanów formacji" />
-		<string id="BB_126" text="Jeśli Immersive Battlefields nie jest obecny, przydziela własnych kapitanów formacjom, którym go brakuje (preferuje bohaterów, w przeciwnym razie oddział o najwyższym poziomie). [Domyślnie: włączone]" />
+		<string id="BB_126" text="Przydziela własnych kapitanów formacjom, którym go brakuje, ilekroć Immersive Battlefields żadnego nie wskazuje (brak moda, nie działa w tej bitwie lub brak wyboru dla tej formacji). Preferuje bohaterów, w przeciwnym razie oddział o najwyższym poziomie. [Domyślnie: włączone]" />
 		<string id="BB_127" text="Logowanie do debugowania" />
 		<string id="BB_128" text="Logowanie do debugowania. [Domyślnie: wyłączone]" />
 		<string id="BB_129" text="Logi tylko dla gracza" />
@@ -163,5 +156,21 @@
 		<string id="BB_157" text="Brak wpływu cech." />
 		<string id="BB_158" text="Dokładna wartość — na podstawie Dowodzenia i Uroku ({CHARM}) tego bohatera." />
 		<string id="BB_159" text="Dokładna wartość — na podstawie Dowodzenia i Medycyny ({MEDICINE}) tego bohatera. Leczy co {INTERVAL}s, gdy wzmocnienie jest aktywne." />
+		<string id="BB_160" text="Twoje oddziały mają już to wzmocnienie od innego dowódcy." />
+		<string id="BB_WnbWKIQ" text="Klawisz koła wzmocnień" />
+		<string id="BB_rj0IGkm" text="Przytrzymaj, aby otworzyć koło wzmocnień w bitwie, wskaż wzmocnienie myszą i puść klawisz, aby go użyć. Jeśli wartość jest nieprawidłowa, domyślnie będzie to V. [Domyślnie: V]" />
+		<string id="BB_YShJFnn" text="Przycisk kontrolera koła wzmocnień" />
+		<string id="BB_NyC15p1" text="Przycisk kontrolera, który należy przytrzymać, aby otworzyć koło wzmocnień w bitwie; wskaż wzmocnienie prawym drążkiem i puść przycisk, aby go użyć. Jeśli wartość jest nieprawidłowa, domyślnie będzie to ControllerLRight (krzyżak w prawo). [Domyślnie: ControllerLRight]" />
+		<string id="BB_SVZEpou" text="Generał – cała armia ({COUNT})" />
+		<string id="BB_QLjO2sw" text="Kapitan – {FORMATION} ({COUNT})" />
+		<string id="BB_XwsKBrB" text="Nie dowodzisz żadnymi oddziałami" />
+		<string id="BB_7duRa7V" text="{PCT}% oddziałów ({COUNT})" />
+		<string id="BB_D1tHs32" text="Trwa {DURATION}s · Odnowienie {COOLDOWN}s" />
+		<string id="BB_wTNX6Hu" text="{BOOST}: pozostało {SECONDS}s" />
+		<string id="BB_xcis18d" text="Brak pozostałych użyć" />
+		<string id="BB_4g15Bfq" text="Gotowe za {SECONDS}s" />
+		<string id="BB_5BecP7I" text="Poczekaj, aż skończy się twoje aktywne wzmocnienie" />
+		<string id="BB_k52OQdz" text="Wskaż wzmocnienie i puść, aby go użyć" />
+		<string id="BB_G0WnloB" text="Dodatkowe wzmocnienie za zabójstwa" />
 	</strings>
 </base>

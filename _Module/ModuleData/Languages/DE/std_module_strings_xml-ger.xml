@@ -5,7 +5,6 @@
 	</tags>
 	<strings>
 		<string id="BB_001" text="Kampf-Boosts" />
-		<string id="BB_002" text="Ausgewählter Anfeuerungs-Boost: {BOOST}" />
 		<string id="BB_003" text="Nur ein Armeegeneral oder Formationshauptmann kann Boosts einsetzen." />
 		<string id="BB_004" text="Ein Boost ist bereits aktiv — warte, bis er abläuft. ({BOOST}, noch {SECONDS}s)" />
 		<string id="BB_005" text="Bedingungen nicht erfüllt oder keine Einsätze für diesen Boost übrig." />
@@ -36,14 +35,8 @@
 		<string id="BB_030" text="Technische Einstellungen" />
 		<string id="BB_031" text="Diese Modifikation aktivieren" />
 		<string id="BB_032" text="Diese Modifikation ein- oder ausschalten. [Standard: aktiviert]" />
-		<string id="BB_033" text="Boost-Taste" />
-		<string id="BB_034" text="Taste zum Verstärken der Truppen in der Schlacht. Bei ungültigem Wert wird standardmäßig V verwendet. [Standard: V]" />
-		<string id="BB_035" text="Boost-Wechseltaste" />
-		<string id="BB_036" text="Taste zum Durchschalten der verfügbaren Boosts. Bei ungültigem Wert wird standardmäßig B verwendet. [Standard: B]" />
 		<string id="BB_037" text="Boost-Dauer" />
 		<string id="BB_038" text="Wie lange der gewählte Boost anhält, in Sekunden. Gilt für KI- und Spieler-Boosts. Wird durch die Eigenschaft Berechnend des Anführers verlängert oder verkürzt. [Standard: 30.0]" />
-		<string id="BB_039" text="Nachricht zum gewählten Boost anzeigen" />
-		<string id="BB_040" text="Zeigt eine Bildschirmnachricht mit dem gewählten Boost an, wenn du mit der Boost-Wechseltaste durchschaltest. [Standard: aktiviert]" />
 		<string id="BB_041" text="Boost-Abklingzeit" />
 		<string id="BB_042" text="Wie lange ein Anführer warten muss, bevor er erneut einen Boost einsetzen kann, in Sekunden. Gilt für KI und Spieler, verkürzt durch die Eigenschaft Ehre des Anführers. [Standard: 60.0]" />
 		<string id="BB_043" text="KI-Boosts aktivieren" />
@@ -129,7 +122,7 @@
 		<string id="BB_123" text="Immersive-Battlefields-Hauptleute übernehmen" />
 		<string id="BB_124" text="Wenn Immersive Battlefields erkannt wird, wird der dort intern verfolgte Hauptmann jeder Formation als echter Formationshauptmann übernommen, damit unser Boost-System ihn erkennen kann. [Standard: aktiviert]" />
 		<string id="BB_125" text="Ersatz-Formationshauptleute zuweisen" />
-		<string id="BB_126" text="Wenn Immersive Battlefields nicht vorhanden ist, werden eigenen Formationen ohne Hauptmann eigene Hauptleute zugewiesen (bevorzugt Helden, sonst der Trupp mit der höchsten Stufe). [Standard: aktiviert]" />
+		<string id="BB_126" text="Weist Formationen ohne Hauptmann eigene Hauptleute zu, wann immer Immersive Battlefields keinen liefert (nicht installiert, in dieser Schlacht nicht aktiv oder keine Wahl für diese Formation). Bevorzugt Helden, sonst der Trupp mit der höchsten Stufe. [Standard: aktiviert]" />
 		<string id="BB_127" text="Protokollierung zur Fehlersuche" />
 		<string id="BB_128" text="Protokollierung zur Fehlersuche. [Standard: deaktiviert]" />
 		<string id="BB_129" text="Nur für Spieler protokollieren" />
@@ -163,5 +156,21 @@
 		<string id="BB_157" text="Kein Eigenschaftseinfluss." />
 		<string id="BB_158" text="Exakter Wert — basiert auf Führung und Charme ({CHARM}) dieses Helden." />
 		<string id="BB_159" text="Exakter Wert — basiert auf Führung und Medizin ({MEDICINE}) dieses Helden. Heilt alle {INTERVAL}s, solange der Boost aktiv ist." />
+		<string id="BB_160" text="Deine Truppen haben diesen Boost bereits von einem anderen Anführer." />
+		<string id="BB_WnbWKIQ" text="Boost-Rad-Taste" />
+		<string id="BB_rj0IGkm" text="Gedrückt halten, um in der Schlacht das Boost-Rad zu öffnen, mit der Maus auf einen Boost zeigen und die Taste loslassen, um ihn einzusetzen. Bei ungültigem Wert wird standardmäßig V verwendet. [Standard: V]" />
+		<string id="BB_YShJFnn" text="Boost-Rad-Controllertaste" />
+		<string id="BB_NyC15p1" text="Controllertaste, die gedrückt gehalten wird, um in der Schlacht das Boost-Rad zu öffnen; mit dem rechten Stick auf einen Boost zeigen und die Taste loslassen, um ihn einzusetzen. Bei ungültigem Wert wird standardmäßig ControllerLRight (Steuerkreuz rechts) verwendet. [Standard: ControllerLRight]" />
+		<string id="BB_SVZEpou" text="General – ganze Armee ({COUNT})" />
+		<string id="BB_QLjO2sw" text="Hauptmann – {FORMATION} ({COUNT})" />
+		<string id="BB_XwsKBrB" text="Du führst keine Truppen" />
+		<string id="BB_7duRa7V" text="{PCT}% der Truppen ({COUNT})" />
+		<string id="BB_D1tHs32" text="Dauer {DURATION}s · Abklingzeit {COOLDOWN}s" />
+		<string id="BB_wTNX6Hu" text="{BOOST}: noch {SECONDS}s" />
+		<string id="BB_xcis18d" text="Keine Einsätze mehr" />
+		<string id="BB_4g15Bfq" text="Bereit in {SECONDS}s" />
+		<string id="BB_5BecP7I" text="Warte, bis dein aktiver Boost endet" />
+		<string id="BB_k52OQdz" text="Auf einen Boost zeigen und loslassen, um ihn einzusetzen" />
+		<string id="BB_G0WnloB" text="Bonus-Boost durch Tötungen" />
 	</strings>
 </base>

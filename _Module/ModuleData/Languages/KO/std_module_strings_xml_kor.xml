@@ -5,7 +5,6 @@
     </tags>
     <strings>
         <string id="BB_001" text="전투 강화" />
-        <string id="BB_002" text="선택된 함성 강화: {BOOST}" />
         <string id="BB_003" text="군 사령관 또는 대형 대장만 강화를 사용할 수 있습니다." />
         <string id="BB_004" text="강화가 이미 활성화되어 있습니다 — 만료될 때까지 기다리세요. ({BOOST}, {SECONDS}초 남음)" />
         <string id="BB_005" text="조건이 충족되지 않았거나 이 강화의 남은 사용 횟수가 없습니다." />
@@ -36,14 +35,8 @@
         <string id="BB_030" text="기술 설정" />
         <string id="BB_031" text="이 모드 활성화" />
         <string id="BB_032" text="이 모드를 켜거나 끕니다. [기본값: 활성화]" />
-        <string id="BB_033" text="강화 키" />
-        <string id="BB_034" text="전투에서 부대를 강화하기 위해 누르는 키. 값이 올바르지 않으면 기본값 V가 사용됩니다. [기본값: V]" />
-        <string id="BB_035" text="강화 전환 키" />
-        <string id="BB_036" text="사용 가능한 강화를 전환하기 위해 누르는 키. 값이 올바르지 않으면 기본값 B가 사용됩니다. [기본값: B]" />
         <string id="BB_037" text="강화 지속 시간" />
         <string id="BB_038" text="선택된 강화의 지속 시간(초). AI와 플레이어 강화 모두에 적용됩니다. 지휘관의 계산적 특성에 따라 길어지거나 짧아집니다. [기본값: 30.0]" />
-        <string id="BB_039" text="선택된 강화 메시지 표시" />
-        <string id="BB_040" text="강화 전환 키로 전환할 때 선택된 강화를 알리는 화면 메시지를 표시합니다. [기본값: 활성화]" />
         <string id="BB_041" text="강화 재사용 대기시간" />
         <string id="BB_042" text="지휘관이 강화를 다시 사용하기 전에 기다려야 하는 시간(초). AI와 플레이어에 적용되며, 지휘관의 명예 특성에 따라 짧아집니다. [기본값: 60.0]" />
         <string id="BB_043" text="AI 강화 활성화" />
@@ -129,7 +122,7 @@
         <string id="BB_123" text="Immersive Battlefields 대장 채용" />
         <string id="BB_124" text="Immersive Battlefields가 감지되면, 해당 모드가 각 대형에 대해 내부적으로 추적하는 대장을 실제 대형 대장으로 채용하여 강화 시스템이 이를 인식할 수 있게 합니다. [기본값: 활성화]" />
         <string id="BB_125" text="예비 대형 대장 지정" />
-        <string id="BB_126" text="Immersive Battlefields가 없으면, 대장이 없는 대형에 자체 대장을 지정합니다(영웅 우선, 없으면 최고 레벨 병사). [기본값: 활성화]" />
+        <string id="BB_126" text="Immersive Battlefields가 대장을 제공하지 않을 때마다(미설치, 해당 전투에서 미작동, 또는 해당 대형에 선택 없음) 대장이 없는 대형에 자체 대장을 지정합니다. 영웅 우선, 없으면 최고 레벨 병사. [기본값: 활성화]" />
         <string id="BB_127" text="디버깅용 로그" />
         <string id="BB_128" text="디버깅용 로그. [기본값: 비활성화]" />
         <string id="BB_129" text="플레이어 전용 로그" />
@@ -163,5 +156,21 @@
         <string id="BB_157" text="특성 영향 없음." />
         <string id="BB_158" text="정확한 값 — 이 영웅의 리더십과 매력({CHARM}) 기준." />
         <string id="BB_159" text="정확한 값 — 이 영웅의 리더십과 의술({MEDICINE}) 기준. 부스트 활성 중 {INTERVAL}초마다 치유." />
+        <string id="BB_160" text="당신의 부대는 이미 다른 지휘관에게서 이 부스트를 받았습니다." />
+        <string id="BB_WnbWKIQ" text="강화 휠 키" />
+        <string id="BB_rj0IGkm" text="전투 중 누르고 있으면 강화 휠이 열립니다. 마우스로 강화를 가리킨 뒤 키를 놓으면 사용합니다. 값이 올바르지 않으면 기본값 V가 사용됩니다. [기본값: V]" />
+        <string id="BB_YShJFnn" text="강화 휠 컨트롤러 버튼" />
+        <string id="BB_NyC15p1" text="전투 중 누르고 있으면 강화 휠이 열리는 컨트롤러 버튼입니다. 오른쪽 스틱으로 강화를 가리킨 뒤 버튼을 놓으면 사용합니다. 값이 올바르지 않으면 기본값 ControllerLRight(방향 패드 오른쪽)가 사용됩니다. [기본값: ControllerLRight]" />
+        <string id="BB_SVZEpou" text="사령관 – 전군 ({COUNT})" />
+        <string id="BB_QLjO2sw" text="대장 – {FORMATION} ({COUNT})" />
+        <string id="BB_XwsKBrB" text="지휘하는 부대가 없습니다" />
+        <string id="BB_7duRa7V" text="부대의 {PCT}% ({COUNT})" />
+        <string id="BB_D1tHs32" text="지속 {DURATION}초 · 재사용 대기 {COOLDOWN}초" />
+        <string id="BB_wTNX6Hu" text="{BOOST}: {SECONDS}초 남음" />
+        <string id="BB_xcis18d" text="남은 사용 횟수가 없습니다" />
+        <string id="BB_4g15Bfq" text="{SECONDS}초 후 사용 가능" />
+        <string id="BB_5BecP7I" text="활성화된 강화가 끝날 때까지 기다리세요" />
+        <string id="BB_k52OQdz" text="강화를 가리키고 놓으면 사용합니다" />
+        <string id="BB_G0WnloB" text="처치 보너스 강화" />
     </strings>
 </base>

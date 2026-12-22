@@ -5,7 +5,6 @@
 	</tags>
 	<strings>
 		<string id="BB_001" text="Boosts de bataille" />
-		<string id="BB_002" text="Boost d'encouragement sélectionné : {BOOST}" />
 		<string id="BB_003" text="Seul un général d'armée ou un capitaine de formation peut utiliser les boosts." />
 		<string id="BB_004" text="Un boost est déjà actif — attendez qu'il expire. ({BOOST}, {SECONDS}s restantes)" />
 		<string id="BB_005" text="Conditions non remplies ou aucune utilisation restante pour ce boost." />
@@ -36,14 +35,8 @@
 		<string id="BB_030" text="Paramètres techniques" />
 		<string id="BB_031" text="Activer cette modification" />
 		<string id="BB_032" text="Active ou désactive cette modification. [Défaut : activé]" />
-		<string id="BB_033" text="Touche de boost" />
-		<string id="BB_034" text="Touche à presser pour renforcer les troupes en bataille. Si la valeur est incorrecte, V sera utilisée par défaut. [Défaut : V]" />
-		<string id="BB_035" text="Touche de changement de boost" />
-		<string id="BB_036" text="Touche à presser pour faire défiler les boosts disponibles. Si la valeur est incorrecte, B sera utilisée par défaut. [Défaut : B]" />
 		<string id="BB_037" text="Durée du boost" />
 		<string id="BB_038" text="Durée du boost sélectionné, en secondes. S'applique aux boosts de l'IA et du joueur. Allongée ou raccourcie par le trait Calculateur du chef. [Défaut : 30.0]" />
-		<string id="BB_039" text="Afficher le message du boost sélectionné" />
-		<string id="BB_040" text="Affiche un message à l'écran annonçant le boost sélectionné lorsque vous les faites défiler avec la touche de changement de boost. [Défaut : activé]" />
 		<string id="BB_041" text="Temps de recharge du boost" />
 		<string id="BB_042" text="Temps qu'un chef doit attendre avant de réutiliser un boost, en secondes. S'applique à l'IA et au joueur, raccourci par le trait Honneur du chef. [Défaut : 60.0]" />
 		<string id="BB_043" text="Activer les boosts de l'IA" />
@@ -129,7 +122,7 @@
 		<string id="BB_123" text="Adopter les capitaines d'Immersive Battlefields" />
 		<string id="BB_124" text="Si Immersive Battlefields est détecté, adopte le capitaine qu'il suit en interne pour chaque formation comme véritable capitaine de formation, afin que notre système de boosts puisse le reconnaître. [Défaut : activé]" />
 		<string id="BB_125" text="Assigner des capitaines de formation de secours" />
-		<string id="BB_126" text="Si Immersive Battlefields n'est pas présent, assigne nos propres capitaines aux formations qui en manquent (préfère les héros, sinon la troupe du plus haut niveau). [Défaut : activé]" />
+		<string id="BB_126" text="Assigne nos propres capitaines aux formations qui en manquent chaque fois qu'Immersive Battlefields n'en fournit aucun (non installé, absent de cette bataille ou sans choix pour cette formation). Préfère les héros, sinon la troupe du plus haut niveau. [Défaut : activé]" />
 		<string id="BB_127" text="Journalisation pour le débogage" />
 		<string id="BB_128" text="Journalisation pour le débogage. [Défaut : désactivé]" />
 		<string id="BB_129" text="Journal pour le joueur uniquement" />
@@ -163,5 +156,21 @@
 		<string id="BB_157" text="Aucune influence de trait." />
 		<string id="BB_158" text="Valeur exacte — basée sur le Commandement et le Charme ({CHARM}) de ce héros." />
 		<string id="BB_159" text="Valeur exacte — basée sur le Commandement et la Médecine ({MEDICINE}) de ce héros. Soigne toutes les {INTERVAL}s tant que le boost est actif." />
+		<string id="BB_160" text="Vos troupes bénéficient déjà de ce boost d'un autre chef." />
+		<string id="BB_WnbWKIQ" text="Touche de la roue des boosts" />
+		<string id="BB_rj0IGkm" text="Maintenez pour ouvrir la roue des boosts en bataille, pointez un boost avec la souris et relâchez la touche pour l'utiliser. Si la valeur est incorrecte, V sera utilisée par défaut. [Défaut : V]" />
+		<string id="BB_YShJFnn" text="Bouton manette de la roue des boosts" />
+		<string id="BB_NyC15p1" text="Bouton de la manette à maintenir pour ouvrir la roue des boosts en bataille ; pointez un boost avec le stick droit et relâchez le bouton pour l'utiliser. Si la valeur est incorrecte, ControllerLRight (croix directionnelle droite) sera utilisé par défaut. [Défaut : ControllerLRight]" />
+		<string id="BB_SVZEpou" text="Général – toute l'armée ({COUNT})" />
+		<string id="BB_QLjO2sw" text="Capitaine – {FORMATION} ({COUNT})" />
+		<string id="BB_XwsKBrB" text="Vous ne dirigez aucune troupe" />
+		<string id="BB_7duRa7V" text="{PCT} % des troupes ({COUNT})" />
+		<string id="BB_D1tHs32" text="Durée {DURATION} s · Recharge {COOLDOWN} s" />
+		<string id="BB_wTNX6Hu" text="{BOOST} : {SECONDS} s restantes" />
+		<string id="BB_xcis18d" text="Plus d'utilisations" />
+		<string id="BB_4g15Bfq" text="Prêt dans {SECONDS} s" />
+		<string id="BB_5BecP7I" text="Attendez la fin de votre boost actif" />
+		<string id="BB_k52OQdz" text="Pointez un boost et relâchez pour l'utiliser" />
+		<string id="BB_G0WnloB" text="Boost bonus grâce aux éliminations" />
 	</strings>
 </base>

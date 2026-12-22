@@ -5,7 +5,6 @@
     </tags>
     <strings>
         <string id="BB_001" text="戦闘ブースト" />
-        <string id="BB_002" text="選択中の鼓舞ブースト: {BOOST}" />
         <string id="BB_003" text="ブーストを使用できるのは軍司令官または陣形隊長のみです。" />
         <string id="BB_004" text="ブーストは既に有効です — 終了までお待ちください。（{BOOST}、残り{SECONDS}秒）" />
         <string id="BB_005" text="条件が満たされていないか、このブーストの残り使用回数がありません。" />
@@ -36,14 +35,8 @@
         <string id="BB_030" text="技術設定" />
         <string id="BB_031" text="このMODを有効化" />
         <string id="BB_032" text="このMODのオン/オフを切り替えます。[デフォルト: 有効]" />
-        <string id="BB_033" text="ブーストキー" />
-        <string id="BB_034" text="戦闘で部隊をブーストするために押すキー。値が正しく設定されていない場合、デフォルトのVになります。[デフォルト: V]" />
-        <string id="BB_035" text="ブースト切替キー" />
-        <string id="BB_036" text="利用可能なブーストを切り替えるために押すキー。値が正しく設定されていない場合、デフォルトのBになります。[デフォルト: B]" />
         <string id="BB_037" text="ブースト持続時間" />
         <string id="BB_038" text="選択したブーストの持続時間（秒）。AIとプレイヤーの両方のブーストに適用されます。リーダーの「計算高い」特性で延長または短縮されます。[デフォルト: 30.0]" />
-        <string id="BB_039" text="選択中ブーストのメッセージを表示" />
-        <string id="BB_040" text="ブースト切替キーで切り替えた際、選択したブーストを画面に表示します。[デフォルト: 有効]" />
         <string id="BB_041" text="ブーストクールダウン" />
         <string id="BB_042" text="リーダーがブーストを再使用するまでに待つ時間（秒）。AIとプレイヤーの両方に適用され、リーダーの「名誉」特性で短縮されます。[デフォルト: 60.0]" />
         <string id="BB_043" text="AIブーストを有効化" />
@@ -129,7 +122,7 @@
         <string id="BB_123" text="Immersive Battlefieldsの隊長を採用" />
         <string id="BB_124" text="Immersive Battlefieldsが検出された場合、各陣形に対して同MODが内部的に追跡している隊長を実際の陣形隊長として採用し、本MODのブーストシステムが認識できるようにします。[デフォルト: 有効]" />
         <string id="BB_125" text="予備の陣形隊長を割り当て" />
-        <string id="BB_126" text="Immersive Battlefieldsが存在しない場合、隊長のいない陣形に独自の隊長を割り当てます（英雄を優先、いなければ最高レベルの兵士）。[デフォルト: 有効]" />
+        <string id="BB_126" text="Immersive Battlefieldsが隊長を提供しない場合（未導入、その戦闘で動作していない、またはその陣形に候補がない）、隊長のいない陣形に独自の隊長を割り当てます。英雄を優先し、いなければ最高レベルの兵士。[デフォルト: 有効]" />
         <string id="BB_127" text="デバッグ用ログ" />
         <string id="BB_128" text="デバッグ用ログ。[デフォルト: 無効]" />
         <string id="BB_129" text="プレイヤーのみログ" />
@@ -163,5 +156,21 @@
         <string id="BB_157" text="特性の影響なし。" />
         <string id="BB_158" text="正確な値 — この英雄の統率と魅力（{CHARM}）に基づく。" />
         <string id="BB_159" text="正確な値 — この英雄の統率と医術（{MEDICINE}）に基づく。ブースト中は{INTERVAL}秒ごとに回復。" />
+        <string id="BB_160" text="あなたの部隊は既に別の指揮官からこのブーストを受けています。" />
+        <string id="BB_WnbWKIQ" text="ブーストホイールキー" />
+        <string id="BB_rj0IGkm" text="戦闘中に押し続けるとブーストホイールが開きます。マウスでブーストを指し、キーを離すと使用します。値が正しく設定されていない場合、デフォルトのVになります。[デフォルト: V]" />
+        <string id="BB_YShJFnn" text="ブーストホイールのコントローラーボタン" />
+        <string id="BB_NyC15p1" text="戦闘中に押し続けるとブーストホイールが開くコントローラーボタン。右スティックでブーストを指し、ボタンを離すと使用します。値が正しく設定されていない場合、デフォルトのControllerLRight（十字キー右）になります。[デフォルト: ControllerLRight]" />
+        <string id="BB_SVZEpou" text="軍司令官 – 全軍 ({COUNT})" />
+        <string id="BB_QLjO2sw" text="隊長 – {FORMATION} ({COUNT})" />
+        <string id="BB_XwsKBrB" text="指揮している部隊はありません" />
+        <string id="BB_7duRa7V" text="部隊の{PCT}% ({COUNT})" />
+        <string id="BB_D1tHs32" text="持続 {DURATION}秒 · クールダウン {COOLDOWN}秒" />
+        <string id="BB_wTNX6Hu" text="{BOOST}: 残り{SECONDS}秒" />
+        <string id="BB_xcis18d" text="使用回数が残っていません" />
+        <string id="BB_4g15Bfq" text="{SECONDS}秒後に使用可能" />
+        <string id="BB_5BecP7I" text="有効なブーストが終わるまでお待ちください" />
+        <string id="BB_k52OQdz" text="ブーストを指して離すと使用します" />
+        <string id="BB_G0WnloB" text="撃破によるボーナスブースト" />
     </strings>
 </base>

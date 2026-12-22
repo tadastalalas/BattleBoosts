@@ -5,7 +5,6 @@
 	</tags>
 	<strings>
 		<string id="BB_001" text="Savaş Güçlendirmeleri" />
-		<string id="BB_002" text="Seçilen Tezahürat Güçlendirmesi: {BOOST}" />
 		<string id="BB_003" text="Güçlendirmeleri yalnızca bir ordu generali veya birlik kaptanı kullanabilir." />
 		<string id="BB_004" text="Bir güçlendirme zaten etkin — süresinin dolmasını bekleyin. ({BOOST}, {SECONDS}sn kaldı)" />
 		<string id="BB_005" text="Koşullar sağlanmadı veya bu güçlendirme için kullanım hakkı kalmadı." />
@@ -36,14 +35,8 @@
 		<string id="BB_030" text="Teknik ayarlar" />
 		<string id="BB_031" text="Bu Modifikasyonu Etkinleştir" />
 		<string id="BB_032" text="Bu modifikasyonu açar veya kapatır. [Varsayılan: etkin]" />
-		<string id="BB_033" text="Güçlendirme Tuşu" />
-		<string id="BB_034" text="Savaşta birlikleri güçlendirmek için basılacak tuş. Değer doğru ayarlanmazsa varsayılan olarak V kullanılır. [Varsayılan: V]" />
-		<string id="BB_035" text="Güçlendirme Değiştirme Tuşu" />
-		<string id="BB_036" text="Mevcut güçlendirmeler arasında geçiş yapmak için basılacak tuş. Değer doğru ayarlanmazsa varsayılan olarak B kullanılır. [Varsayılan: B]" />
 		<string id="BB_037" text="Güçlendirme Süresi" />
 		<string id="BB_038" text="Seçilen güçlendirmenin saniye cinsinden süresi. YZ ve oyuncu güçlendirmelerine uygulanır. Liderin Hesapçılık özelliğiyle uzar veya kısalır. [Varsayılan: 30.0]" />
-		<string id="BB_039" text="Seçilen Güçlendirme Mesajını Göster" />
-		<string id="BB_040" text="Güçlendirme Değiştirme Tuşu ile geçiş yaptığınızda seçilen güçlendirmeyi ekranda duyuran bir mesaj gösterir. [Varsayılan: etkin]" />
 		<string id="BB_041" text="Güçlendirme Bekleme Süresi" />
 		<string id="BB_042" text="Bir liderin bir güçlendirmeyi yeniden kullanmadan önce beklemesi gereken süre, saniye cinsinden. YZ ve oyuncuya uygulanır, liderin Onur özelliğiyle kısalır. [Varsayılan: 60.0]" />
 		<string id="BB_043" text="YZ Güçlendirmesini Etkinleştir" />
@@ -129,7 +122,7 @@
 		<string id="BB_123" text="Immersive Battlefields Kaptanlarını Benimse" />
 		<string id="BB_124" text="Immersive Battlefields algılanırsa, her birlik için onun dahili olarak takip ettiği kaptanı gerçek Birlik Kaptanı olarak benimser, böylece güçlendirme sistemimiz onları tanıyabilir. [Varsayılan: etkin]" />
 		<string id="BB_125" text="Yedek Birlik Kaptanları Ata" />
-		<string id="BB_126" text="Immersive Battlefields yoksa, kaptanı olmayan birliklere kendi kaptanlarımızı atar (kahramanları tercih eder, yoksa en yüksek seviyeli askeri seçer). [Varsayılan: etkin]" />
+		<string id="BB_126" text="Immersive Battlefields kaptan vermediğinde (yüklü değil, o savaşta çalışmıyor veya o birlik için seçimi yok), kaptanı olmayan birliklere kendi kaptanlarımızı atar. Kahramanları tercih eder, yoksa en yüksek seviyeli askeri seçer. [Varsayılan: etkin]" />
 		<string id="BB_127" text="Hata ayıklama için günlük kaydı" />
 		<string id="BB_128" text="Hata ayıklama için günlük kaydı. [Varsayılan: devre dışı]" />
 		<string id="BB_129" text="Yalnızca Oyuncu için Günlük" />
@@ -163,5 +156,21 @@
 		<string id="BB_157" text="Özellik etkisi yok." />
 		<string id="BB_158" text="Kesin değer — bu kahramanın Liderlik ve Cazibe ({CHARM}) değerlerine göre." />
 		<string id="BB_159" text="Kesin değer — bu kahramanın Liderlik ve Tıp ({MEDICINE}) değerlerine göre. Takviye aktifken her {INTERVAL}sn iyileştirir." />
+		<string id="BB_160" text="Birliklerin bu takviyeyi zaten başka bir liderden aldı." />
+		<string id="BB_WnbWKIQ" text="Güçlendirme Çarkı Tuşu" />
+		<string id="BB_rj0IGkm" text="Savaşta güçlendirme çarkını açmak için basılı tutun, fareyle bir güçlendirmeyi işaret edin ve kullanmak için tuşu bırakın. Değer doğru ayarlanmazsa varsayılan olarak V kullanılır. [Varsayılan: V]" />
+		<string id="BB_YShJFnn" text="Güçlendirme Çarkı Kumanda Düğmesi" />
+		<string id="BB_NyC15p1" text="Savaşta güçlendirme çarkını açmak için basılı tutulacak kumanda düğmesi; sağ çubukla bir güçlendirmeyi işaret edin ve kullanmak için düğmeyi bırakın. Değer doğru ayarlanmazsa varsayılan olarak ControllerLRight (yön tuşu sağ) kullanılır. [Varsayılan: ControllerLRight]" />
+		<string id="BB_SVZEpou" text="General – tüm ordu ({COUNT})" />
+		<string id="BB_QLjO2sw" text="Kaptan – {FORMATION} ({COUNT})" />
+		<string id="BB_XwsKBrB" text="Hiç birlik yönetmiyorsunuz" />
+		<string id="BB_7duRa7V" text="Birliklerin %{PCT} kadarı ({COUNT})" />
+		<string id="BB_D1tHs32" text="Süre {DURATION} sn · Bekleme {COOLDOWN} sn" />
+		<string id="BB_wTNX6Hu" text="{BOOST}: {SECONDS} sn kaldı" />
+		<string id="BB_xcis18d" text="Kullanım hakkı kalmadı" />
+		<string id="BB_4g15Bfq" text="{SECONDS} sn içinde hazır" />
+		<string id="BB_5BecP7I" text="Etkin güçlendirmenizin bitmesini bekleyin" />
+		<string id="BB_k52OQdz" text="Bir güçlendirmeyi işaret edin ve kullanmak için bırakın" />
+		<string id="BB_G0WnloB" text="Öldürmelerden ek güçlendirme" />
 	</strings>
 </base>

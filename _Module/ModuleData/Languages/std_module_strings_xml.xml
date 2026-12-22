@@ -5,7 +5,6 @@
     </tags>
     <strings>
         <string id="BB_001" text="Battle Boosts" />
-        <string id="BB_002" text="Selected Cheer Boost: {BOOST}" />
         <string id="BB_003" text="Only an Army General or Formation Captain can use boosts." />
         <string id="BB_004" text="A boost is already active — wait for it to expire. ({BOOST}, {SECONDS}s left)" />
         <string id="BB_005" text="Conditions not met or no uses remaining for this boost." />
@@ -36,14 +35,8 @@
         <string id="BB_030" text="Technical settings" />
         <string id="BB_031" text="Enable This Modification" />
         <string id="BB_032" text="Toggle this modification. [Default: enabled]" />
-        <string id="BB_033" text="Boost Key" />
-        <string id="BB_034" text="Key to press to boost troops in battle. If this value is not set correctly, it will default to V. [Default: V]" />
-        <string id="BB_035" text="Cycle Boost Key" />
-        <string id="BB_036" text="Key to press to cycle through available boosts. If this value is not set correctly, it will default to B. [Default: B]" />
         <string id="BB_037" text="Boost Duration" />
         <string id="BB_038" text="How long the selected boost should last, in seconds. Applies to both AI and player boosts. Lengthened or shortened by the leader's Calculating trait. [Default: 30.0]" />
-        <string id="BB_039" text="Show Selected Boost Message" />
-        <string id="BB_040" text="Shows an on-screen message announcing the selected boost when you cycle through them with the Cycle Boost Key. [Default: enabled]" />
         <string id="BB_041" text="Boost Cooldown" />
         <string id="BB_042" text="How long a leader must wait before using a boost again, in seconds. Applies to both AI and player, shortened by the leader's Honor trait. [Default: 60.0]" />
         <string id="BB_043" text="Enable AI Boosting" />
@@ -129,7 +122,7 @@
         <string id="BB_123" text="Adopt Immersive Battlefields Captains" />
         <string id="BB_124" text="If Immersive Battlefields is detected, adopt the captain it privately tracks for each formation as the real Formation Captain, so our boost system can recognize them. [Default: enabled]" />
         <string id="BB_125" text="Assign Fallback Formation Captains" />
-        <string id="BB_126" text="If Immersive Battlefields is not present, assign our own formation captains to formations that lack one (prefers heroes, falls back to the highest-level troop). [Default: enabled]" />
+        <string id="BB_126" text="Assign our own captains to formations that lack one whenever Immersive Battlefields gives none (not installed, not in that battle, or no pick for that formation). Prefers heroes, falls back to the highest-level troop. [Default: enabled]" />
         <string id="BB_127" text="Logging for debugging" />
         <string id="BB_128" text="Logging for debugging. [Default: disabled]" />
         <string id="BB_129" text="Log for Player Only" />
@@ -163,5 +156,21 @@
         <string id="BB_157" text="No trait influence." />
         <string id="BB_158" text="Exact value — based on this hero's Leadership and Charm ({CHARM})." />
         <string id="BB_159" text="Exact value — based on this hero's Leadership and Medicine ({MEDICINE}). Heals every {INTERVAL}s while the boost is active." />
+        <string id="BB_160" text="Your troops already carry this boost from another leader." />
+        <string id="BB_WnbWKIQ" text="Boost Wheel Key" />
+        <string id="BB_rj0IGkm" text="Hold to open the boost wheel in battle, point at a boost with the mouse and release the key to use it. If this value is not set correctly, it will default to V. [Default: V]" />
+        <string id="BB_YShJFnn" text="Boost Wheel Controller Button" />
+        <string id="BB_NyC15p1" text="Controller button to hold to open the boost wheel in battle, point at a boost with the right stick and release the button to use it. If this value is not set correctly, it will default to ControllerLRight (D-pad right). [Default: ControllerLRight]" />
+        <string id="BB_SVZEpou" text="General – whole army ({COUNT})" />
+        <string id="BB_QLjO2sw" text="Captain – {FORMATION} ({COUNT})" />
+        <string id="BB_XwsKBrB" text="You lead no troops" />
+        <string id="BB_7duRa7V" text="{PCT}% of troops ({COUNT})" />
+        <string id="BB_D1tHs32" text="Lasts {DURATION}s · Cooldown {COOLDOWN}s" />
+        <string id="BB_wTNX6Hu" text="{BOOST}: {SECONDS}s left" />
+        <string id="BB_xcis18d" text="No uses left" />
+        <string id="BB_4g15Bfq" text="Ready in {SECONDS}s" />
+        <string id="BB_5BecP7I" text="Wait for your active boost to end" />
+        <string id="BB_k52OQdz" text="Point at a boost and release to use it" />
+        <string id="BB_G0WnloB" text="Bonus boost from kills" />
     </strings>
 </base>

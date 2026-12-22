@@ -5,7 +5,6 @@
 	</tags>
 	<strings>
 		<string id="BB_001" text="Mejoras de batalla" />
-		<string id="BB_002" text="Mejora de arenga seleccionada: {BOOST}" />
 		<string id="BB_003" text="Solo un general del ejército o un capitán de formación puede usar las mejoras." />
 		<string id="BB_004" text="Ya hay una mejora activa — espera a que expire. ({BOOST}, quedan {SECONDS}s)" />
 		<string id="BB_005" text="Condiciones no cumplidas o sin usos restantes para esta mejora." />
@@ -36,14 +35,8 @@
 		<string id="BB_030" text="Configuración técnica" />
 		<string id="BB_031" text="Activar esta modificación" />
 		<string id="BB_032" text="Activa o desactiva esta modificación. [Por defecto: activado]" />
-		<string id="BB_033" text="Tecla de mejora" />
-		<string id="BB_034" text="Tecla para reforzar a las tropas en batalla. Si el valor no es correcto, se usará V por defecto. [Por defecto: V]" />
-		<string id="BB_035" text="Tecla de cambio de mejora" />
-		<string id="BB_036" text="Tecla para alternar entre las mejoras disponibles. Si el valor no es correcto, se usará B por defecto. [Por defecto: B]" />
 		<string id="BB_037" text="Duración de la mejora" />
 		<string id="BB_038" text="Cuánto dura la mejora seleccionada, en segundos. Se aplica a las mejoras de la IA y del jugador. Alargada o acortada por el rasgo Calculador del líder. [Por defecto: 30.0]" />
-		<string id="BB_039" text="Mostrar mensaje de mejora seleccionada" />
-		<string id="BB_040" text="Muestra un mensaje en pantalla anunciando la mejora seleccionada al alternar con la tecla de cambio de mejora. [Por defecto: activado]" />
 		<string id="BB_041" text="Tiempo de recarga de la mejora" />
 		<string id="BB_042" text="Cuánto debe esperar un líder antes de volver a usar una mejora, en segundos. Se aplica a la IA y al jugador, acortado por el rasgo Honor del líder. [Por defecto: 60.0]" />
 		<string id="BB_043" text="Activar mejoras de la IA" />
@@ -129,7 +122,7 @@
 		<string id="BB_123" text="Adoptar capitanes de Immersive Battlefields" />
 		<string id="BB_124" text="Si se detecta Immersive Battlefields, adopta al capitán que este rastrea internamente para cada formación como el verdadero capitán de formación, para que nuestro sistema de mejoras pueda reconocerlo. [Por defecto: activado]" />
 		<string id="BB_125" text="Asignar capitanes de formación de reserva" />
-		<string id="BB_126" text="Si Immersive Battlefields no está presente, asigna nuestros propios capitanes a las formaciones que carecen de uno (prefiere héroes; si no, la tropa de mayor nivel). [Por defecto: activado]" />
+		<string id="BB_126" text="Asigna nuestros propios capitanes a las formaciones que carecen de uno siempre que Immersive Battlefields no aporte ninguno (no instalado, no activo en esa batalla o sin elección para esa formación). Prefiere héroes; si no, la tropa de mayor nivel. [Por defecto: activado]" />
 		<string id="BB_127" text="Registro para depuración" />
 		<string id="BB_128" text="Registro para depuración. [Por defecto: desactivado]" />
 		<string id="BB_129" text="Registro solo para el jugador" />
@@ -163,5 +156,21 @@
 		<string id="BB_157" text="Sin influencia de rasgos." />
 		<string id="BB_158" text="Valor exacto — basado en Liderazgo y Encanto ({CHARM}) de este héroe." />
 		<string id="BB_159" text="Valor exacto — basado en Liderazgo y Medicina ({MEDICINE}) de este héroe. Cura cada {INTERVAL}s mientras el impulso está activo." />
+		<string id="BB_160" text="Tus tropas ya tienen este impulso de otro líder." />
+		<string id="BB_WnbWKIQ" text="Tecla de la rueda de mejoras" />
+		<string id="BB_rj0IGkm" text="Mantén pulsada para abrir la rueda de mejoras en batalla, apunta a una mejora con el ratón y suelta la tecla para usarla. Si el valor no es correcto, se usará V por defecto. [Por defecto: V]" />
+		<string id="BB_YShJFnn" text="Botón del mando de la rueda de mejoras" />
+		<string id="BB_NyC15p1" text="Botón del mando que se mantiene pulsado para abrir la rueda de mejoras en batalla; apunta a una mejora con el stick derecho y suelta el botón para usarla. Si el valor no es correcto, se usará ControllerLRight (cruceta derecha) por defecto. [Por defecto: ControllerLRight]" />
+		<string id="BB_SVZEpou" text="General – todo el ejército ({COUNT})" />
+		<string id="BB_QLjO2sw" text="Capitán – {FORMATION} ({COUNT})" />
+		<string id="BB_XwsKBrB" text="No lideras tropas" />
+		<string id="BB_7duRa7V" text="{PCT}% de las tropas ({COUNT})" />
+		<string id="BB_D1tHs32" text="Dura {DURATION}s · Recarga {COOLDOWN}s" />
+		<string id="BB_wTNX6Hu" text="{BOOST}: quedan {SECONDS}s" />
+		<string id="BB_xcis18d" text="Sin usos restantes" />
+		<string id="BB_4g15Bfq" text="Lista en {SECONDS}s" />
+		<string id="BB_5BecP7I" text="Espera a que termine tu mejora activa" />
+		<string id="BB_k52OQdz" text="Apunta a una mejora y suelta para usarla" />
+		<string id="BB_G0WnloB" text="Mejora extra por bajas" />
 	</strings>
 </base>

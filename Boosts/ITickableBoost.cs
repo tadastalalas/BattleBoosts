@@ -1,10 +1,9 @@
-﻿using BattleBoosts.Models;
+using BattleBoosts.Data;
 using TaleWorlds.MountAndBlade;
 
-namespace BattleBoosts.Boosts
+namespace BattleBoosts.Boosts;
+
+internal interface ITickableBoost
 {
-    internal interface ITickableBoost
-    {
-        void Tick(Agent agent, ActiveBoost boost, MCMSettings settings, float dt);
-    }
+    void Tick(Agent agent, ActiveBoost boost, float dt);
 }

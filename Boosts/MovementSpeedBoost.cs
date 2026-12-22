@@ -1,105 +1,110 @@
-﻿using BattleBoosts.Enums;
-using BattleBoosts.Logging;
-using BattleBoosts.Models;
+using BattleBoosts.Core;
+using BattleBoosts.Data;
+using BattleBoosts.Diagnostics;
 using TaleWorlds.MountAndBlade;
 
-namespace BattleBoosts.Boosts
+namespace BattleBoosts.Boosts;
+
+internal sealed class MovementSpeedBoost : IBoost, IDrivenPropertyBoost
 {
-    internal sealed class MovementSpeedBoost : IBoost, IDrivenPropertyBoost
+    public bool IsConditionMet(Agent leader)
     {
-        public bool IsConditionMet(Agent leader, MCMSettings settings)
+        CategoryRanges thresholds = new(
+            new CategoryRange(ModSettings.MovementSpeedBoostMinimumEnemyDistance, ModSettings.MovementSpeedBoostEnemyRadius),
+            new CategoryRange(ModSettings.MovementSpeedBoostMinimumEnemyDistanceCavalry, ModSettings.MovementSpeedBoostEnemyRadiusCavalry),
+            new CategoryRange(ModSettings.MovementSpeedBoostMinimumEnemyDistanceRanged, ModSettings.MovementSpeedBoostEnemyRadiusRanged),
+            new CategoryRange(ModSettings.MovementSpeedBoostMinimumEnemyDistanceMountedArchers, ModSettings.MovementSpeedBoostEnemyRadiusMountedArchers));
+
+        return BoostConditionHelper.IsRangeBandConditionMet(leader, thresholds);
+    }
+
+    public ActiveBoost? Init(Agent agent, Agent leader, TraitProfile traits)
+    {
+        float duration = BoostHelper.GetDuration(traits);
+
+        float m = BoostHelper.CalculateBoostMultiplier(leader, agent, BoostType.MovementSpeedBoost, traits);
+
+        if (agent.HasMount)
         {
-            CategoryRanges thresholds = new(
-                new CategoryRange(settings.MovementSpeedBoostMinimumEnemyDistance, settings.MovementSpeedBoostEnemyRadius),
-                new CategoryRange(settings.MovementSpeedBoostMinimumEnemyDistanceCavalry, settings.MovementSpeedBoostEnemyRadiusCavalry),
-                new CategoryRange(settings.MovementSpeedBoostMinimumEnemyDistanceRanged, settings.MovementSpeedBoostEnemyRadiusRanged),
-                new CategoryRange(settings.MovementSpeedBoostMinimumEnemyDistanceMountedArchers, settings.MovementSpeedBoostEnemyRadiusMountedArchers));
+            Agent target = agent.MountAgent;
+            if (target == null) return null;
 
-            return BoostConditionHelper.IsRangeBandConditionMet(leader, thresholds);
-        }
-
-        public ActiveBoost? Init(Agent agent, Agent leader, MCMSettings settings, TraitProfile traits)
-        {
-            float duration = TraitInfluence.ScaleDirect(settings.BoostDuration, traits.Calculating, settings.TraitInfluenceStrength, 5f, 120f);
-            
-            float m = BoostHelper.CalculateBoostMultiplier(leader, agent, BoostType.MovementSpeedBoost, settings, traits);
-
-            if (agent.HasMount)
+            float originalMountSpeed = target.AgentDrivenProperties.MountSpeed;
+            if (originalMountSpeed <= 0f)
             {
-                Agent target = agent.MountAgent;
-                if (target == null) return null;
-
-                float originalMountSpeed = target.AgentDrivenProperties.MountSpeed;
-                if (originalMountSpeed <= 0f)
-                {
-                    BoostLog.Write(agent, "[MovementSpeedBoost] Skipped mount boost — MountAgent.MountSpeed was 0 (not yet computed by game).");
-                    return null;
-                }
-
-                var active = new ActiveBoost(leader, BoostType.MovementSpeedBoost, duration)
-                {
-                    OriginalMountSpeed = originalMountSpeed,
-                    BoostedMount = target,
-                    Multiplier = m,
-                    Traits = traits
-                };
-
-                target.AgentDrivenProperties.MountSpeed = originalMountSpeed * m;
-                target.UpdateCustomDrivenProperties();
-
-                BoostLog.Write(agent, $"[MovementSpeedBoost] MountSpeed: {originalMountSpeed:0.000} → {target.AgentDrivenProperties.MountSpeed:0.000}");
-                return active;
+                if (BbLog.IsDebugEnabledFor(agent))
+                    BbLog.DebugFor(agent, "[MovementSpeedBoost] Skipped mount boost — MountAgent.MountSpeed was 0 (not yet computed by game).");
+                return null;
             }
 
-            float originalFootMaxSpeed = agent.AgentDrivenProperties.MaxSpeedMultiplier;
-
-            var footActive = new ActiveBoost(leader, BoostType.MovementSpeedBoost, duration)
+            ActiveBoost active = new(leader, BoostType.MovementSpeedBoost, duration)
             {
-                OriginalFootMaxSpeed = originalFootMaxSpeed,
+                OriginalMountSpeed = originalMountSpeed,
+                BoostedMount = target,
                 Multiplier = m,
                 Traits = traits
             };
 
-            agent.AgentDrivenProperties.MaxSpeedMultiplier = originalFootMaxSpeed * m;
-            agent.UpdateCustomDrivenProperties();
+            target.AgentDrivenProperties.MountSpeed = originalMountSpeed * m;
+            target.UpdateCustomDrivenProperties();
 
-            BoostLog.Write(agent, $"[MovementSpeedBoost] MaxSpeedMultiplier: {originalFootMaxSpeed:0.000} → {agent.AgentDrivenProperties.MaxSpeedMultiplier:0.000}");
-            return footActive;
+            if (BbLog.IsDebugEnabledFor(agent))
+                BbLog.DebugFor(agent, $"[MovementSpeedBoost] MountSpeed: {originalMountSpeed:0.000} → {target.AgentDrivenProperties.MountSpeed:0.000}");
+            return active;
         }
-        
-        public bool Reapply(Agent recalculatedAgent, ActiveBoost boost, MCMSettings settings)
+
+        float originalFootMaxSpeed = agent.AgentDrivenProperties.MaxSpeedMultiplier;
+
+        ActiveBoost footActive = new(leader, BoostType.MovementSpeedBoost, duration)
         {
-            var p = recalculatedAgent.AgentDrivenProperties;
-            if (boost.BoostedMount != null)
-            {
-                if (recalculatedAgent != boost.BoostedMount || p.MountSpeed <= 0f) return false;
-                boost.OriginalMountSpeed = p.MountSpeed;
-                p.MountSpeed *= boost.Multiplier;
-                return true;
-            }
-            if (recalculatedAgent.IsMount) return false;
-            boost.OriginalFootMaxSpeed = p.MaxSpeedMultiplier;
-            p.MaxSpeedMultiplier *= boost.Multiplier;
+            OriginalFootMaxSpeed = originalFootMaxSpeed,
+            Multiplier = m,
+            Traits = traits
+        };
+
+        agent.AgentDrivenProperties.MaxSpeedMultiplier = originalFootMaxSpeed * m;
+        agent.UpdateCustomDrivenProperties();
+
+        if (BbLog.IsDebugEnabledFor(agent))
+            BbLog.DebugFor(agent, $"[MovementSpeedBoost] MaxSpeedMultiplier: {originalFootMaxSpeed:0.000} → {agent.AgentDrivenProperties.MaxSpeedMultiplier:0.000}");
+        return footActive;
+    }
+
+    public bool Reapply(Agent recalculatedAgent, ActiveBoost boost)
+    {
+        AgentDrivenProperties p = recalculatedAgent.AgentDrivenProperties;
+        if (boost.BoostedMount != null)
+        {
+            if (recalculatedAgent != boost.BoostedMount || p.MountSpeed <= 0f) return false;
+            boost.OriginalMountSpeed = p.MountSpeed;
+            p.MountSpeed *= boost.Multiplier;
             return true;
         }
 
-        public void Remove(Agent agent, ActiveBoost boost, MCMSettings settings)
+        if (recalculatedAgent.IsMount) return false;
+        boost.OriginalFootMaxSpeed = p.MaxSpeedMultiplier;
+        p.MaxSpeedMultiplier *= boost.Multiplier;
+        return true;
+    }
+
+    public void Remove(Agent agent, ActiveBoost boost)
+    {
+        if (boost.BoostedMount != null)
         {
-            if (boost.BoostedMount != null)
+            if (boost.BoostedMount.IsActive())
             {
-                if (boost.BoostedMount.IsActive())
-                {
-                    boost.BoostedMount.AgentDrivenProperties.MountSpeed = boost.OriginalMountSpeed;
-                    boost.BoostedMount.UpdateCustomDrivenProperties();
-                    BoostLog.Write(agent, $"[MovementSpeedBoost] Expired (mounted). MountSpeed restored → {boost.OriginalMountSpeed:0.000}");
-                }
+                boost.BoostedMount.AgentDrivenProperties.MountSpeed = boost.OriginalMountSpeed;
+                boost.BoostedMount.UpdateCustomDrivenProperties();
+                if (BbLog.IsDebugEnabledFor(agent))
+                    BbLog.DebugFor(agent, $"[MovementSpeedBoost] Expired (mounted). MountSpeed restored → {boost.OriginalMountSpeed:0.000}");
             }
-            else if (agent.IsActive())
-            {
-                agent.AgentDrivenProperties.MaxSpeedMultiplier = boost.OriginalFootMaxSpeed;
-                agent.UpdateCustomDrivenProperties();
-                BoostLog.Write(agent, $"[MovementSpeedBoost] Expired (on foot). MaxSpeedMultiplier restored → {boost.OriginalFootMaxSpeed:0.000}");
-            }
+        }
+        else if (agent.IsActive())
+        {
+            agent.AgentDrivenProperties.MaxSpeedMultiplier = boost.OriginalFootMaxSpeed;
+            agent.UpdateCustomDrivenProperties();
+            if (BbLog.IsDebugEnabledFor(agent))
+                BbLog.DebugFor(agent, $"[MovementSpeedBoost] Expired (on foot). MaxSpeedMultiplier restored → {boost.OriginalFootMaxSpeed:0.000}");
         }
     }
 }
