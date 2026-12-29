@@ -1,6 +1,8 @@
 ﻿BB v1.5.7.2 :
 
 - This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files" on Nexus.
+- Changed: the boost wheel uses the font of the game's own cheer wheel, a little bigger and easier to read.
+- Fixed: the text in the middle of the boost wheel sat a little too high.
 
 BB v1.5.7.1 :
 

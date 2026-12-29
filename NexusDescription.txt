@@ -31,6 +31,8 @@
 
 [color=#ffff00][size=4]What's new in v1.5.7.2 (since v1.5.7.1)[/size][/color]
 [color=#ffd966]   This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files".[/color]
+[color=#93c47d]   Changed: the boost wheel uses the font of the game's own cheer wheel, a little bigger and easier to read.[/color]
+[color=#ffd966]   Fixed: the text in the middle of the boost wheel sat a little too high.[/color]
 
 [color=#ffff00][size=4]Features[/size][/color]
    Everything works for you and for the AI alike, in field battles, sally-outs and sieges.
@@ -126,15 +128,11 @@
 [color=#ffd966]   Health Regeneration[/color] - the leader's Medicine instead of the troop's skill - heals [color=#93c47d]2[/color] HP (changed by Mercy and Cautious) × Boost every [color=#93c47d]5[/color] seconds.
    Captains who are not heroes use their tier instead of Leadership, Charm and Medicine: tier 3 counts as 100, tier 6 as 200.
 
-[color=#6fa8dc][size=3]Example - Derthert[/size][/color]
-[color=#ffd966]   Derthert[/color] - Leadership [color=#93c47d]227[/color], Valor [color=#e06666]-1[/color], Calculating [color=#93c47d]+1[/color], Mercy [color=#93c47d]+1[/color] - uses the Attack Damage boost.
-[center][img]https://i.ibb.co/j92pX6qv/Nexus-Boost-Example.png[/img][/center]
-   It reaches a [color=#ffd966]Vlandian Miles[/color] with a One Handed Spiked Battle Axe (One Handed [color=#93c47d]100[/color]).
-[color=#93c47d]   1.[/color] Calculating +1: the AI chance to boost rises from 40% to 46%, and the boost lasts 30 × 1.15 = 34.5 seconds.
-[color=#93c47d]   2.[/color] Max bonus: Valor -1 makes Attack Damage 15% weaker, Mercy +1 does nothing for it, so 1.00 × 0.85 = 0.85.
-[color=#93c47d]   3.[/color] Skill share: 0.3 × 227/300 + 0.7 × 100/300 = 0.227 + 0.233 = 0.46.
-[color=#93c47d]   4.[/color] Boost: 1 + 0.85 × 0.46 = [color=#93c47d]×1.39[/color] Attack Damage for this soldier.
-[color=#93c47d]   5.[/color] Leadership 227 reaches 227/300 = [color=#93c47d]76%[/color] of Derthert's followers; the others get nothing.
+[color=#6fa8dc][size=3]Example[/size][/color]
+   A lord with Leadership [color=#93c47d]227[/color] and Valor [color=#e06666]-1[/color] (Cautious) uses [color=#ffd966]Attack Damage[/color]. One of his soldiers has One Handed [color=#93c47d]100[/color].
+[color=#ffd966]   Skill share[/color] = 0.3 × 227/300 + 0.7 × 100/300 = 0.46.
+[color=#ffd966]   Max bonus[/color] = 1.00 × 0.85 = 0.85, because Valor -1 makes this boost 15% weaker.
+[color=#ffd966]   Boost[/color] = 1 + 0.85 × 0.46 = [color=#93c47d]×1.39[/color] damage for this soldier. It reaches 227/300 = [color=#93c47d]76%[/color] of the lord's troops.
 [i][color=#93c47d]   And this is only Attack Damage... *sigh* ...but it's fun. ^^[/color][/i]
 
 [color=#ffff00][size=4]How does the AI decide to boost?[/size][/color]

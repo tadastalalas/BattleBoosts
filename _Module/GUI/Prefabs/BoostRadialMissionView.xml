@@ -30,39 +30,39 @@
                                         <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
                                                 Sprite="@Sprite" Color="#FFFFFFFF" AlphaFactor="@IconOpacity" />
                                         <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
-                                                    Text="@CooldownText" IsVisible="@HasCooldown" Brush="LoadoutPresets.Status.Text"
-                                                    Brush.FontSize="24" Brush.FontColor="#FFFFFFFF"
+                                                    Text="@CooldownText" IsVisible="@HasCooldown" Brush="Mission.CheerBark.Item.Text"
+                                                    Brush.FontSize="28" Brush.FontColor="#FFFFFFFF"
                                                     Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" />
-                                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="18"
-                                                    VerticalAlignment="Bottom" PositionYOffset="22"
-                                                    Text="@UsesText" IsVisible="@IsAvailable" Brush="LoadoutPresets.Status.Text"
-                                                    Brush.FontSize="16" Brush.FontColor="#C9B996FF" Brush.TextHorizontalAlignment="Center" />
-                                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="18"
-                                                    VerticalAlignment="Bottom" PositionYOffset="22"
-                                                    Text="@UsesText" IsHidden="@IsAvailable" Brush="LoadoutPresets.Status.Text"
-                                                    Brush.FontSize="16" Brush.FontColor="#8C8C8CFF" Brush.TextHorizontalAlignment="Center" />
+                                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="22"
+                                                    VerticalAlignment="Bottom" PositionYOffset="26"
+                                                    Text="@UsesText" IsVisible="@IsAvailable" Brush="Mission.CheerBark.Item.Text"
+                                                    Brush.FontSize="18" Brush.FontColor="#C9B996FF" Brush.TextHorizontalAlignment="Center" />
+                                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="22"
+                                                    VerticalAlignment="Bottom" PositionYOffset="26"
+                                                    Text="@UsesText" IsHidden="@IsAvailable" Brush="Mission.CheerBark.Item.Text"
+                                                    Brush.FontSize="18" Brush.FontColor="#8C8C8CFF" Brush.TextHorizontalAlignment="Center" />
                                     </Children>
                                 </ButtonWidget>
                             </ItemTemplate>
                         </CircleActionSelectorWidget>
 
-                        <!-- Centre panel. Fixed box so the text does not jump when the hovered slot changes. -->
+                        <!-- Centre panel. The lines are centred in the box, however many are shown. Font: the one of the game's own cheer wheel. -->
                         <ListPanel WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="240" SuggestedHeight="270"
                                    HorizontalAlignment="Center" VerticalAlignment="Center" DoNotAcceptEvents="true"
-                                   StackLayout.LayoutMethod="VerticalTopToBottom">
+                                   StackLayout.LayoutMethod="VerticalCentered">
                             <Children>
                                 <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren"
-                                            Text="@RoleText" Brush="LoadoutPresets.Status.Text"
-                                            Brush.FontSize="18" Brush.FontColor="#C9B996FF" Brush.TextHorizontalAlignment="Center" />
+                                            Text="@RoleText" Brush="Mission.CheerBark.Item.Text"
+                                            Brush.FontSize="20" Brush.FontColor="#C9B996FF" Brush.TextHorizontalAlignment="Center" />
                                 <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="4"
-                                            Text="@ActiveText" IsVisible="@HasActive" Brush="LoadoutPresets.Status.Text"
-                                            Brush.FontSize="15" Brush.FontColor="#9FD89FFF" Brush.TextHorizontalAlignment="Center" />
+                                            Text="@ActiveText" IsVisible="@HasActive" Brush="Mission.CheerBark.Item.Text"
+                                            Brush.FontSize="18" Brush.FontColor="#9FD89FFF" Brush.TextHorizontalAlignment="Center" />
                                 <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="4"
                                            IsVisible="@ShowRefill" StackLayout.LayoutMethod="VerticalTopToBottom">
                                     <Children>
                                         <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren"
-                                                    Text="@RefillText" Brush="LoadoutPresets.Status.Text"
-                                                    Brush.FontSize="13" Brush.FontColor="#A6A6A6FF" Brush.TextHorizontalAlignment="Center" />
+                                                    Text="@RefillText" Brush="Mission.CheerBark.Item.Text"
+                                                    Brush.FontSize="16" Brush.FontColor="#A6A6A6FF" Brush.TextHorizontalAlignment="Center" />
                                         <!-- Width must match BoostRadialVM.RefillBarWidth. -->
                                         <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="160" SuggestedHeight="3"
                                                 HorizontalAlignment="Center" MarginTop="3" Sprite="BlankWhiteSquare_9" Color="#00000080">
@@ -75,23 +75,23 @@
                                 </ListPanel>
 
                                 <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="18"
-                                            Text="@HintText" IsHidden="@HasHovered" Brush="LoadoutPresets.Status.Text"
-                                            Brush.FontSize="15" Brush.FontColor="#BFBFBFFF" Brush.TextHorizontalAlignment="Center" />
+                                            Text="@HintText" IsHidden="@HasHovered" Brush="Mission.CheerBark.Item.Text"
+                                            Brush.FontSize="18" Brush.FontColor="#BFBFBFFF" Brush.TextHorizontalAlignment="Center" />
                                 <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="14"
-                                            Text="@HoveredName" IsVisible="@HasHovered" Brush="LoadoutPresets.Status.Text"
-                                            Brush.FontSize="22" Brush.FontColor="#FFFFFFFF" Brush.TextHorizontalAlignment="Center" />
+                                            Text="@HoveredName" IsVisible="@HasHovered" Brush="Mission.CheerBark.Item.Text"
+                                            Brush.FontSize="26" Brush.FontColor="#FFFFFFFF" Brush.TextHorizontalAlignment="Center" />
                                 <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="2"
-                                            Text="@TroopsText" AutoHideIfEmpty="true" Brush="LoadoutPresets.Status.Text"
-                                            Brush.FontSize="15" Brush.FontColor="#E6E6E6FF" Brush.TextHorizontalAlignment="Center" />
+                                            Text="@TroopsText" AutoHideIfEmpty="true" Brush="Mission.CheerBark.Item.Text"
+                                            Brush.FontSize="18" Brush.FontColor="#E6E6E6FF" Brush.TextHorizontalAlignment="Center" />
                                 <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="2"
-                                            Text="@StrengthText" AutoHideIfEmpty="true" Brush="LoadoutPresets.Status.Text"
-                                            Brush.FontSize="15" Brush.FontColor="#9FD89FFF" Brush.TextHorizontalAlignment="Center" />
+                                            Text="@StrengthText" AutoHideIfEmpty="true" Brush="Mission.CheerBark.Item.Text"
+                                            Brush.FontSize="18" Brush.FontColor="#9FD89FFF" Brush.TextHorizontalAlignment="Center" />
                                 <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="2"
-                                            Text="@TimingText" AutoHideIfEmpty="true" Brush="LoadoutPresets.Status.Text"
-                                            Brush.FontSize="13" Brush.FontColor="#A6A6A6FF" Brush.TextHorizontalAlignment="Center" />
+                                            Text="@TimingText" AutoHideIfEmpty="true" Brush="Mission.CheerBark.Item.Text"
+                                            Brush.FontSize="16" Brush.FontColor="#A6A6A6FF" Brush.TextHorizontalAlignment="Center" />
                                 <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="6"
-                                            Text="@StatusText" IsVisible="@HasStatus" Brush="LoadoutPresets.Status.Text"
-                                            Brush.FontSize="15" Brush.FontColor="#E06666FF" Brush.TextHorizontalAlignment="Center" />
+                                            Text="@StatusText" IsVisible="@HasStatus" Brush="Mission.CheerBark.Item.Text"
+                                            Brush.FontSize="18" Brush.FontColor="#E06666FF" Brush.TextHorizontalAlignment="Center" />
                             </Children>
                         </ListPanel>
 
