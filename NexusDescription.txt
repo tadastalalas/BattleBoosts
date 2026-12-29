@@ -39,7 +39,7 @@
    Lines in [color=#f6b26b]orange[/color] are about you.
 
 [color=#6fa8dc][size=3]Six boosts[/size][/color]
-[center][img]https://i.ibb.co/GfHz3MPP/Attack-Damage.png[/img][img]https://i.ibb.co/WppR7w7K/Attack-Speed.png[/img][img]https://i.ibb.co/SwwzcY8L/Defence.png[/img][img]https://i.ibb.co/j9H6GPLg/Movement-Speed.png[/img][img]https://i.ibb.co/GDC1ds7/Morale.png[/img][img]https://i.ibb.co/mCgZjG0g/Health-Regeneration.png[/img][/center]
+[center][img]https://i.ibb.co/7d2PRZ05/Boosts-Wheel.gif[/img][/center]
 [color=#ffd966]   Attack Damage[/color] - more damage with the weapon in hand (melee or ranged).
 [color=#ffd966]   Attack Speed[/color] - faster swings, thrusts, aiming and reloading with the weapon in hand.
 [color=#ffd966]   Defence[/color] - more head, body, arm and leg armor, and more horse armor.
