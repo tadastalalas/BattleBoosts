@@ -7,7 +7,9 @@
 [size=3]Six boosts, shaped by Leadership, troop skills and personality traits, shift the battle flow in unpredictable ways.[/size]
 [i][color=#93c47d]Hello fellow warriors (cool Artem's reference), I'm glad to introduce to you my most beloved mod. The idea was born in summer 2025 and I finally finished it. It tries to solve boring and predictable battle outcomes. I hope you will like it as much as I do.[/color][/i]
 
-[color=#93c47d][size=3]Supported game versions: 1.5.7. And legacy 1.4.8.[/size][/color][/center]
+[color=#93c47d][size=3]Supported game versions: 1.5.7. And legacy 1.4.8.[/size][/color]
+
+[img]https://i.ibb.co/7d2PRZ05/Boosts-Wheel.gif[/img][/center]
 
 [color=#ffff00][size=4]Why this mod exists[/size][/color]
    In the unmodded game a leader stands in the battle, but his men hardly notice him.
@@ -39,7 +41,6 @@
    Lines in [color=#f6b26b]orange[/color] are about you.
 
 [color=#6fa8dc][size=3]Six boosts[/size][/color]
-[center][img]https://i.ibb.co/7d2PRZ05/Boosts-Wheel.gif[/img][/center]
 [color=#ffd966]   Attack Damage[/color] - more damage with the weapon in hand (melee or ranged).
 [color=#ffd966]   Attack Speed[/color] - faster swings, thrusts, aiming and reloading with the weapon in hand.
 [color=#ffd966]   Defence[/color] - more head, body, arm and leg armor, and more horse armor.
@@ -79,7 +80,9 @@
 [color=#ffff00][size=4]How strong are the boosts?[/size][/color]
    Positive traits make a leader's boosts [color=#93c47d]better[/color]. Negative traits make them [color=#e06666]worse[/color] - [color=#93c47d]but each one also gives an edge somewhere else[/color], so every personality gets its own playstyle.
    Numbers below are for the default [color=#ffd966]Trait Influence Strength [/color][color=#93c47d]2[/color] (Moderate). Subtle (1) makes them smaller, Strong (3) bigger, Off (0) turns them off. Custom battles have no traits.
+
 [center][img]https://i.ibb.co/3mX1qZxV/valor-1.png[/img][img]https://i.ibb.co/jPvgxt1J/valor-1.png[/img][img]https://i.ibb.co/V01t8w8Q/calculating-1.png[/img][img]https://i.ibb.co/cSGssK5T/calculating-1.png[/img][img]https://i.ibb.co/Fq8rVxPj/honor-1.png[/img][img]https://i.ibb.co/67bKvW4Y/honor-1.png[/img][img]https://i.ibb.co/DHFQDZWB/generosity-1.png[/img][img]https://i.ibb.co/wmYWLdp/generosity-1.png[/img][img]https://i.ibb.co/VYjvJNJ4/mercy-1.png[/img][img]https://i.ibb.co/fYhN3QZB/mercy-1.png[/img][/center]
+
 [color=#ffd966]   Valor[/color] - strength of Attack Damage, Attack Speed, Movement Speed and Defence.
 [color=#93c47d]   Daring (+1) +15%, Fearless (+2) +30%.[/color]
 [color=#e06666]   Cautious (-1) -15%, Very Cautious (-2) -30%[/color] - [color=#93c47d]but Defence is never weakened and Health Regeneration heals +7.5% / +15% more.[/color]
