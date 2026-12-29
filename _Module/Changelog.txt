@@ -1,4 +1,8 @@
-﻿BB v1.5.7.2 :
+﻿BB v1.5.7.3 :
+
+- Fixed: the game stopped at launch when Mod Configuration Menu was not installed. The mod works without it again, with the settings in ModConfiguration.xml.
+
+BB v1.5.7.2 :
 
 - This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files" on Nexus.
 - Changed: the boost wheel uses the font of the game's own cheer wheel, a little bigger and easier to read.

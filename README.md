@@ -23,4 +23,4 @@ dotnet build BattleBoosts.csproj -c Release
 
 ## License
 
-All rights reserved, see [LICENSE.md](_Module/LICENSE.md).
+MIT, see [LICENSE.txt](_Module/LICENSE.txt).

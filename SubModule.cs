@@ -17,6 +17,7 @@ public class SubModule : MBSubModuleBase
     protected override void OnSubModuleLoad()
     {
         base.OnSubModuleLoad();
+        McmBridge.Load();
         _extender = UIExtender.Create(ModInfo.UIExtenderId);
         _extender.Register(typeof(SubModule).Assembly);
         _extender.Enable();

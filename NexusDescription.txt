@@ -31,7 +31,8 @@
 [color=#6fa8dc]   Will it work with that other mod? [/color][color=#93c47d]Most likely yes.[/color] Only mods that [color=#e06666]replace how damage and armor are calculated[/color] may hide a part of the boosts. Realistic Battle Mod and Realistic Combat Mod are supported. If you see something strange with another mod, tell me.
 [color=#6fa8dc]   Does it work in custom battles? [/color][color=#93c47d]Yes.[/color] Only the personality traits do nothing there, because custom battles have none.
 
-[color=#ffff00][size=4]What's new in v1.5.7.2 (since v1.5.7.1)[/size][/color]
+[color=#ffff00][size=4]What's new in v1.5.7.3 (since v1.5.7.1)[/size][/color]
+[color=#93c47d]   Fixed: the game stopped at launch when Mod Configuration Menu was not installed. It is optional again.[/color]
 [color=#ffd966]   This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files".[/color]
 [color=#93c47d]   Changed: the boost wheel uses the font of the game's own cheer wheel, a little bigger and easier to read.[/color]
 [color=#ffd966]   Fixed: the text in the middle of the boost wheel sat a little too high.[/color]
