@@ -9,7 +9,7 @@ internal static class ModInfo
     internal const string ConfigurationFileName = "ModConfiguration.xml";
     internal const string LogFolderName = "logs";
 
-    // Never equal to ModuleId: Bannerlord.ModuleLoader patches under the ModuleId, and UnpatchAll(HarmonyId) must not remove those patches.
+    // Released id, never change it: other mods may name it in HarmonyBefore / HarmonyAfter.
     internal const string HarmonyId = ModuleId + ".Harmony";
 
     // Released id: the encyclopedia prefab and mixin are registered under it.

@@ -31,8 +31,7 @@ public class SubModule : MBSubModuleBase
         _harmony = new Harmony(ModInfo.HarmonyId);
         // Settings are otherwise read on game start; read here so the compat lines below reach the log.
         ModSettings.Reload();
-        // Assembly passed explicitly: the no-argument PatchAll() takes it from the call stack, which under the
-        // module loader can be the loader's assembly, so no patch would be applied.
+        // Assembly passed explicitly: the no-argument PatchAll() takes it from the call stack.
         _harmony.PatchAll(typeof(SubModule).Assembly);
         RBMCompat.TryApply(_harmony);
         RCMCompat.TryApply(_harmony);

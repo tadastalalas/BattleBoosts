@@ -1,9 +1,13 @@
-﻿BB v1.5.7.1 :
+﻿BB v1.5.7.2 :
+
+- This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files" on Nexus.
+
+BB v1.5.7.1 :
 
 - New boost wheel replaces the boost bar. Hold V (or D-pad right on a controller), point at a boost with the mouse (or right stick) and release to use it. Release without pointing at a boost to cancel.
-	Every boost shows its uses left and its cooldown; boosts you can't use right now are greyed out.
-	The middle of the wheel shows whether you lead as general or captain and how many troops, your active boost and the bonus boost you earn from kills. Pointing at a boost shows how many of your troops it reaches, how strong it is, how long it lasts and its cooldown, or why you can't use it.
-	Works like the game's own cheer wheel: it opens at once, the camera stops while it is open, and it does not open while another wheel or the order menu is open.
+   Every boost shows its uses left and its cooldown; boosts you can't use right now are greyed out.
+   The middle of the wheel shows whether you lead as general or captain and how many troops, your active boost and the bonus boost you earn from kills. Pointing at a boost shows how many of your troops it reaches, how strong it is, how long it lasts and its cooldown, or why you can't use it.
+   Works like the game's own cheer wheel: it opens at once, the camera stops while it is open, and it does not open while another wheel or the order menu is open.
 - The "Boost Key" setting is now "Boost Wheel Key" (still V by default). New setting "Boost Wheel Controller Button" (default ControllerLRight, the D-pad right).
 - Removed the "Cycle Boost Key" and "Show Selected Boost Message" settings.
 - Changed: in campaign battles the general of every team the AI leads is now its leading lord by the game's own rule: the kingdom's ruler first, then an army leader, then the highest-ranking lord. Before, the lord whose party started the battle was general (on an allied team, simply the strongest hero), so another lord could be general and boost the whole team while the king who made the army fought there.
@@ -20,9 +24,9 @@ BB v1.5.7.0 :
 - Fixed enemy boost icons and announcements being treated as friendly after your character fell in battle.
 - Supports game versions 1.5.7, 1.4.8 and 1.4.7 in the same download.
 - Mod Configuration Menu is no longer required. Without it, change the settings in ModConfiguration.xml in the mod folder.
-	The file is read every time a campaign or custom battle starts. If it is missing or broken, the mod creates it again with the default values.
+   The file is read every time a campaign or custom battle starts. If it is missing or broken, the mod creates it again with the default values.
 - "Logging for debugging" no longer shows messages on screen, so the "Could not open log file" message is gone too. The log is written to Modules\BattleBoosts\logs.
-	"Logging for debugging" is now the last entry under Technical settings.
+   "Logging for debugging" is now the last entry under Technical settings.
 - No longer requires the Story Mode and Custom Battle modules.
 
 BB v1.1.3 :
@@ -32,12 +36,12 @@ BB v1.1.3 :
 BB v1.1.2 :
 
 - Fixed the "already carry this boost" warning showing as "Attack Damage" in translated languages.
-	It now has its own text (BB_160) in English and all 12 translations.
+   It now has its own text (BB_160) in English and all 12 translations.
 - Fixed AI leaders wasting a use and starting a cooldown on a boost their troops already had from another leader.
 - Fixed the boost bar showing a boost as available when your troops already had it from another leader.
 - Fixed Health Regeneration sometimes never healing when the heal interval was as long as the boost or longer.
-	The interval is now capped to the boost's real length (including the Calculating trait), and the last heal happens before the boost ends.
-	The encyclopedia hero page shows the same capped interval.
+   The interval is now capped to the boost's real length (including the Calculating trait), and the last heal happens before the boost ends.
+   The encyclopedia hero page shows the same capped interval.
 - Fixed boost icons overlapping when a soldier had three or more boosts.
 - Fixed the limit on new boost icons per frame, which was counted per soldier instead of per frame.
 - Fixed W/A/S/D not cancelling your cheer animation.

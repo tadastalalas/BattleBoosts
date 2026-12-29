@@ -11,7 +11,7 @@ using TaleWorlds.MountAndBlade;
 namespace BattleBoosts.Patches;
 
 // BB-FEATURE: In campaign battles the general of every team the AI leads is that team's leading hero by the game's own leader rule (kingdom leader, then army leader, then clan rank and troops), not the lord whose party started the battle or, on an allied team, the strongest hero | gate: setting:EnableThisModification | Postfix: vanilla names the side's initiating party leader (allied teams get no name, so the strongest hero); runs right after that pick and before the general's formation, bodyguard and captains are built from it
-// Private, named by string: same SetGeneralAgentOfTeam(Team team) in 1.4.8 (called from OnTeamDeployed) and 1.5.7 (from OnBattleSideSpawned).
+// Private, named by string: SetGeneralAgentOfTeam(Team team), called from OnBattleSideSpawned (1.5.7).
 // Not used in naval battles (War Sails has its own logic). Custom battles: no campaign, nothing changes.
 [HarmonyPatch(typeof(GeneralsAndCaptainsAssignmentLogic), "SetGeneralAgentOfTeam")]
 internal class GeneralsAndCaptainsAssignmentLogicPatch
@@ -47,7 +47,7 @@ internal class GeneralsAndCaptainsAssignmentLogicPatch
     }
 
     // Leaders of this team's parties who fight in it, ranked as DefaultEncounterModel.GetLeaderOfEventInternal ranks a battle side
-    // (private there, same in 1.4.8 and 1.5.7). Never the player. None: null, vanilla's pick stays.
+    // (private there, copied from 1.5.7). Never the player. None: null, vanilla's pick stays.
     private static Agent? FindLeadingHeroAgent(Team team, MapEvent mapEvent)
     {
         PartyScratch.Clear();

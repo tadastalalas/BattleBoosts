@@ -7,232 +7,238 @@
 [size=3]Six boosts, shaped by Leadership, troop skills and personality traits, shift the battle flow in unpredictable ways.[/size]
 [i][color=#93c47d]Hello fellow warriors (cool Artem's reference), I'm glad to introduce to you my most beloved mod. The idea was born in summer 2025 and I finally finished it. It tries to solve boring and predictable battle outcomes. I hope you will like it as much as I do.[/color][/i]
 
-[color=#93c47d]Supported game versions: 1.5.7, 1.4.8.[/color]
+[color=#93c47d][size=3]Supported game versions: 1.5.7. And legacy 1.4.8.[/size][/color][/center]
 
-[color=#ffff00][size=4]What boosts are available?[/size][/color]
+[color=#ffff00][size=4]Why this mod exists[/size][/color]
+   In the unmodded game a leader stands in the battle, but his men hardly notice him.
 
-[img]https://i.ibb.co/GfHz3MPP/Attack-Damage.png[/img][img]https://i.ibb.co/WppR7w7K/Attack-Speed.png[/img][img]https://i.ibb.co/SwwzcY8L/Defence.png[/img][img]https://i.ibb.co/j9H6GPLg/Movement-Speed.png[/img][img]https://i.ibb.co/GDC1ds7/Morale.png[/img][img]https://i.ibb.co/mCgZjG0g/Health-Regeneration.png[/img]
-[color=#ffd966]Attack Damage[/color] - more damage with the weapon in hand (melee or ranged).
-[color=#ffd966]Attack Speed[/color] - faster swings, thrusts, aiming and reloading with the weapon in hand.
-[color=#ffd966]Defence[/color] - more head, body, arm and leg armor, and more horse armor.
-[color=#ffd966]Movement Speed[/color] - faster on foot or on horseback.
-[color=#ffd966]Morale[/color] - instant morale.
-[color=#ffd966]Health Regeneration[/color] - heals a little every few seconds.
-All boosts except Morale last [color=#93c47d]30[/color] seconds by default.
+[color=#e06666]   The perks of generals and captains are quiet bonuses in the background. You never see a leader do something for his men at the right moment.[/color]
+[color=#ea9999]   So you can often tell who wins before the first arrow flies.[/color]
 
-[color=#ffff00][size=4]How to activate a boost?[/size][/color]
+[color=#93c47d][size=4]   This mod changes that.[/size][/color]
 
-Hold [color=#f1c232]V[/color] (controller: [color=#f1c232]D-pad right[/color]) - the boost wheel opens, just like the game's cheer wheel.
-Point at a boost with the mouse (or right stick) and [color=#93c47d]release[/color] to use it. Release without pointing at a boost to cancel.
-Each boost shows its uses left and its cooldown; boosts you can't use right now are [color=#999999]greyed out[/color] and tell you why.
-The middle of the wheel shows whether you lead as general or captain and how many troops, your active boost and the bonus boost you earn from kills. Pointing at a boost shows how many of your troops it reaches, how strong it is, how long it lasts and its cooldown.
-Both buttons can be changed: [color=#ffd966]Boost Wheel Key[/color] and [color=#ffd966]Boost Wheel Controller Button[/color].
-You can boost while you are the army general or a formation captain.
+   Generals and captains now [color=#93c47d]shout a boost to their troops[/color] when it counts: more damage as the lines meet, more speed for a charge, healing in a quiet moment. Boosts are limited, so [color=#93c47d]the right moment matters[/color], for you and for the enemy.
 
-[color=#ffff00][size=4]How to get a new boost during battle?[/size][/color]
+[color=#ffff00][size=4]Quick answers[/size][/color]
+   This mod is [color=#93c47d]plug and play[/color]: install it together with Harmony and UIExtenderEx and play.
 
-[color=#e06666]Kill[/color] enemies to refill a random boost: every [color=#93c47d]5[/color] kills for you, every kill for the AI. (Yes, we have a little bit of gambling here :])
-Wounding enemies [color=#e06666]does not[/color] count for you. The AI gets a refill [color=#93c47d]either way[/color] - [i]because they are mostly clumsy[/i].
-Killing an enemy hero gives you a random bonus boost at once. An AI leader who kills a hero gets one more use of every boost.
-At the [color=#93c47d]start of every battle[/color] each general and captain gets random boosts by [color=#ffd966]Age[/color]: [color=#93c47d]1[/color] at 18 or younger, up to all [color=#93c47d]6[/color] at 37 or older, plus or minus their [color=#ffd966]Generosity[/color]. (Yep, another gambling element. :])
-Uses per boost grow with Leadership: [color=#93c47d]1[/color] below 100, [color=#93c47d]2[/color] from 100, [color=#93c47d]3[/color] from 200, plus or minus Generosity.
+[color=#6fa8dc]   Do I have to configure something? [/color][color=#93c47d]No.[/color] Everything important is already on. The settings are only there if you want to change something.
+[color=#6fa8dc]   Can I add it to an ongoing save? [/color][color=#93c47d]Yes, anytime.[/color] You don't need a new campaign.
+[color=#6fa8dc]   Will it break my save? [/color][color=#93c47d]No.[/color] It writes nothing into your save, so you can also remove it anytime.
+[color=#6fa8dc]   Does it work without other mods or War Sails? [/color][color=#93c47d]Yes.[/color] It only needs Harmony and UIExtenderEx.
+[color=#6fa8dc]   Will it work with that other mod? [/color][color=#93c47d]Most likely yes.[/color] Only mods that [color=#e06666]replace how damage and armor are calculated[/color] may hide a part of the boosts. Realistic Battle Mod and Realistic Combat Mod are supported. If you see something strange with another mod, tell me.
+[color=#6fa8dc]   Does it work in custom battles? [/color][color=#93c47d]Yes.[/color] Only the personality traits do nothing there, because custom battles have none.
+
+[color=#ffff00][size=4]What's new in v1.5.7.2 (since v1.5.7.1)[/size][/color]
+[color=#ffd966]   This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files".[/color]
+
+[color=#ffff00][size=4]Features[/size][/color]
+   Everything works for you and for the AI alike, in field battles, sally-outs and sieges.
+   Lines in [color=#f6b26b]orange[/color] are about you.
+
+[color=#6fa8dc][size=3]Six boosts[/size][/color]
+[center][img]https://i.ibb.co/GfHz3MPP/Attack-Damage.png[/img][img]https://i.ibb.co/WppR7w7K/Attack-Speed.png[/img][img]https://i.ibb.co/SwwzcY8L/Defence.png[/img][img]https://i.ibb.co/j9H6GPLg/Movement-Speed.png[/img][img]https://i.ibb.co/GDC1ds7/Morale.png[/img][img]https://i.ibb.co/mCgZjG0g/Health-Regeneration.png[/img][/center]
+[color=#ffd966]   Attack Damage[/color] - more damage with the weapon in hand (melee or ranged).
+[color=#ffd966]   Attack Speed[/color] - faster swings, thrusts, aiming and reloading with the weapon in hand.
+[color=#ffd966]   Defence[/color] - more head, body, arm and leg armor, and more horse armor.
+[color=#ffd966]   Movement Speed[/color] - faster on foot or on horseback.
+[color=#ffd966]   Morale[/color] - instant morale.
+[color=#ffd966]   Health Regeneration[/color] - heals a little every few seconds.
+   All boosts except Morale last [color=#93c47d]30[/color] seconds by default.
+   A troop can carry two boosts at once, one from the general and one from its captain, each with its own timer. The same boost never stacks twice.
+
+[color=#6fa8dc][size=3]The boost wheel[/size][/color]
+[color=#f6b26b]   You can boost while you are the army general or a formation captain.[/color]
+   Hold [color=#f1c232]V[/color] (controller: [color=#f1c232]D-pad right[/color]) and the boost wheel opens, just like the game's cheer wheel.
+   Point at a boost with the mouse (or right stick) and [color=#93c47d]release[/color] to use it. Release without pointing at a boost to cancel.
+   Each boost shows its uses left and its cooldown. Boosts you can't use right now are [color=#999999]greyed out[/color] and tell you why.
+   The middle of the wheel shows whether you lead as general or captain and how many troops, your active boost and the bonus boost you earn from kills. Pointing at a boost shows how many of your troops it reaches, how strong it is, how long it lasts and its cooldown.
+   Both buttons can be changed: [color=#ffd966]Boost Wheel Key[/color] and [color=#ffd966]Boost Wheel Controller Button[/color].
+[color=#f6b26b]   Take control of another general or captain and you use that character's boosts. Your own character, now led by the AI, keeps boosting by itself.[/color]
+
+[color=#6fa8dc][size=3]Limited uses, and new ones for kills[/size][/color]
+   At the [color=#93c47d]start of every battle[/color] each general and captain gets random boosts by [color=#ffd966]Age[/color]: [color=#93c47d]1[/color] at 18 or younger, up to all [color=#93c47d]6[/color] at 37 or older, plus or minus their [color=#ffd966]Generosity[/color]. (Yep, a gambling element. :])
+   Uses per boost grow with Leadership: [color=#93c47d]1[/color] below 100, [color=#93c47d]2[/color] from 100, [color=#93c47d]3[/color] from 200, plus or minus Generosity.
+[color=#e06666]   Kill[/color] enemies to refill a random boost: every [color=#93c47d]5[/color] kills for you, every kill for the AI. (Another little bit of gambling here. :])
+   Wounding enemies [color=#e06666]does not[/color] count for you. The AI gets a refill [color=#93c47d]either way[/color] - [i]because they are mostly clumsy[/i].
+   Killing an enemy hero gives you a random bonus boost at once. An AI leader who kills a hero gets one more use of every boost.
+
+[color=#6fa8dc][size=3]You see and hear it[/size][/color]
+[color=#ffd966]   Boost icons above every boosted troop's head, [/color][color=#ff3b3b]red[/color][color=#ffd966] for enemies. They shrink and fade with distance.[/color]
+[color=#93c47d]   Leaders shout when they boost and when they earn a new boost, with English voices for men and women.[/color]
+[color=#ffd966]   Troops answer with cheers and victory shouts, but skip the cheer when an enemy is within 5 m.[/color]
+[color=#93c47d]   Battle messages announce friendly AI boosts, and enemy ones if you turn that on.[/color]
+[color=#ffd966]   Every hero's encyclopedia page shows exactly how their boosts will perform.[/color]
+
+[color=#6fa8dc][size=3]Every team has its leaders[/size][/color]
+[color=#ffd966]   The general of every team the AI leads is its leading lord: the kingdom's ruler, then an army leader, then the highest rank.[/color]
+[color=#93c47d]   Formations without a captain get one: a hero, or the highest-level troop. With Immersive Battlefields its captain is used when it has one.[/color]
 
 [color=#ffff00][size=4]How strong are the boosts?[/size][/color]
-
-Positive traits make a leader's boosts [color=#93c47d]better[/color]. Negative traits make them [color=#e06666]worse[/color] - [color=#93c47d]but each one also gives an edge somewhere else[/color], so every personality gets its own playstyle.
-Numbers below are for the default [color=#ffd966]Trait Influence Strength [/color][color=#93c47d]2[/color] (Moderate). Subtle (1) makes them smaller, Strong (3) bigger, Off (0) turns them off. Custom battles have no traits.[/center]
+   Positive traits make a leader's boosts [color=#93c47d]better[/color]. Negative traits make them [color=#e06666]worse[/color] - [color=#93c47d]but each one also gives an edge somewhere else[/color], so every personality gets its own playstyle.
+   Numbers below are for the default [color=#ffd966]Trait Influence Strength [/color][color=#93c47d]2[/color] (Moderate). Subtle (1) makes them smaller, Strong (3) bigger, Off (0) turns them off. Custom battles have no traits.
 [center][img]https://i.ibb.co/3mX1qZxV/valor-1.png[/img][img]https://i.ibb.co/jPvgxt1J/valor-1.png[/img][img]https://i.ibb.co/V01t8w8Q/calculating-1.png[/img][img]https://i.ibb.co/cSGssK5T/calculating-1.png[/img][img]https://i.ibb.co/Fq8rVxPj/honor-1.png[/img][img]https://i.ibb.co/67bKvW4Y/honor-1.png[/img][img]https://i.ibb.co/DHFQDZWB/generosity-1.png[/img][img]https://i.ibb.co/wmYWLdp/generosity-1.png[/img][img]https://i.ibb.co/VYjvJNJ4/mercy-1.png[/img][img]https://i.ibb.co/fYhN3QZB/mercy-1.png[/img][/center]
-[color=#ffd966]Valor[/color] - strength of Attack Damage, Attack Speed, Movement Speed and Defence.
-[color=#93c47d]Daring (+1) +15%, Fearless (+2) +30%.[/color]
-[color=#e06666]Cautious (-1) -15%, Very Cautious (-2) -30%[/color] - [color=#93c47d]but Defence is never weakened and Health Regeneration heals +7.5% / +15% more.[/color]
+[color=#ffd966]   Valor[/color] - strength of Attack Damage, Attack Speed, Movement Speed and Defence.
+[color=#93c47d]   Daring (+1) +15%, Fearless (+2) +30%.[/color]
+[color=#e06666]   Cautious (-1) -15%, Very Cautious (-2) -30%[/color] - [color=#93c47d]but Defence is never weakened and Health Regeneration heals +7.5% / +15% more.[/color]
 
-[color=#ffd966]Calculating[/color] - how long boosts last, and how often the AI boosts (base chance 40%).
-[color=#93c47d]Calculating (+1) +15% longer (AI 46%), Cerebral (+2) +30% longer (AI 52%).[/color]
-[color=#e06666]Impulsive (-1) -15% shorter (AI 34%), Hotheaded (-2) -30% shorter (AI 28%)[/color] - [color=#93c47d]but Attack Speed and Movement Speed +7.5% / +15%, and the AI looks for a chance to boost 7.5% / 15% sooner.[/color]
+[color=#ffd966]   Calculating[/color] - how long boosts last, and how often the AI boosts (base chance 40%).
+[color=#93c47d]   Calculating (+1) +15% longer (AI 46%), Cerebral (+2) +30% longer (AI 52%).[/color]
+[color=#e06666]   Impulsive (-1) -15% shorter (AI 34%), Hotheaded (-2) -30% shorter (AI 28%)[/color] - [color=#93c47d]but Attack Speed and Movement Speed +7.5% / +15%, and the AI looks for a chance to boost 7.5% / 15% sooner.[/color]
 
-[color=#ffd966]Honor[/color] - boost cooldown.
-[color=#93c47d]Honest (+1) -15%, Honorable (+2) -30% cooldown.[/color]
-[color=#e06666]Devious (-1) +15%, Deceitful (-2) +30% cooldown[/color] - [color=#93c47d]but Attack Damage +7.5% / +15%.[/color]
+[color=#ffd966]   Honor[/color] - boost cooldown.
+[color=#93c47d]   Honest (+1) -15%, Honorable (+2) -30% cooldown.[/color]
+[color=#e06666]   Devious (-1) +15%, Deceitful (-2) +30% cooldown[/color] - [color=#93c47d]but Attack Damage +7.5% / +15%.[/color]
 
-[color=#ffd966]Generosity[/color] - uses per boost and starting boosts.
-[color=#93c47d]Generous (+1) +1, Munificent (+2) +2.[/color]
-[color=#e06666]Closefisted (-1) -1, Tightfisted (-2) -2[/color] - [color=#93c47d]but every boost on the leader himself is +7.5% / +15% stronger.[/color]
+[color=#ffd966]   Generosity[/color] - uses per boost and starting boosts.
+[color=#93c47d]   Generous (+1) +1, Munificent (+2) +2.[/color]
+[color=#e06666]   Closefisted (-1) -1, Tightfisted (-2) -2[/color] - [color=#93c47d]but every boost on the leader himself is +7.5% / +15% stronger.[/color]
 
-[color=#ffd966]Mercy[/color] - Morale gain and Health Regeneration healing.
-[color=#93c47d]Merciful (+1) +15%, Compassionate (+2) +30%.[/color]
-[color=#e06666]Cruel (-1) -15%, Sadistic (-2) -30%[/color] - [color=#93c47d]but Attack Damage +7.5% / +15%.[/color]
+[color=#ffd966]   Mercy[/color] - Morale gain and Health Regeneration healing.
+[color=#93c47d]   Merciful (+1) +15%, Compassionate (+2) +30%.[/color]
+[color=#e06666]   Cruel (-1) -15%, Sadistic (-2) -30%[/color] - [color=#93c47d]but Attack Damage +7.5% / +15%.[/color]
 
-[color=#6fa8dc]Limits:[/color] the trait bonuses on one boost add up, then stop at [color=#93c47d]±30%[/color]. Attack Damage, and boosts a leader gives himself, can reach [color=#93c47d]±50%[/color] (Attack Speed and Movement Speed stay at ±30%). Mercy and Cautious together heal at most +30% more.
+[color=#6fa8dc]   Limits:[/color] the trait bonuses on one boost add up, then stop at [color=#93c47d]±30%[/color]. Attack Damage, and boosts a leader gives himself, can reach [color=#93c47d]±50%[/color] (Attack Speed and Movement Speed stay at ±30%). Mercy and Cautious together heal at most +30% more.
 
 [center][i][color=#93c47d]A hero's encyclopedia page shows all of this for that hero:[/color][/i]
 [img]https://i.ibb.co/R4ZZ1LBz/Encyclopedia-Example.png[/img][/center]
 
-[color=#6fa8dc]Example playstyle - The Turtle:[/color]
-[color=#ffd966]Valor -2[/color] Very Cautious - Defence is not weakened and Health Regeneration heals more.
-[color=#ffd966]Calculating +2[/color] Cerebral - boosts last 30% longer.
-[color=#ffd966]Honor +2[/color] Honorable - 30% shorter cooldown.
-[color=#ffd966]Mercy +2[/color] Compassionate - Morale and Health Regeneration 30% stronger.
-[i][color=#93c47d]This nice little feature gives more meaning to trait farming. I love it. Those world events might have more meaning now. :][/color][/i]
+[color=#6fa8dc][size=3]Example playstyle - The Turtle[/size][/color]
+[color=#ffd966]   Valor -2[/color] Very Cautious - Defence is not weakened and Health Regeneration heals more.
+[color=#ffd966]   Calculating +2[/color] Cerebral - boosts last 30% longer.
+[color=#ffd966]   Honor +2[/color] Honorable - 30% shorter cooldown.
+[color=#ffd966]   Mercy +2[/color] Compassionate - Morale and Health Regeneration 30% stronger.
+[i][color=#93c47d]   This nice little feature gives more meaning to trait farming. I love it. Those world events might have more meaning now. :][/color][/i]
 
 [color=#ffff00][size=4]How are boosts calculated?[/size][/color]
-Every boost is built from the same three numbers (all settings at their defaults):
-[color=#ffd966]Skill share[/color] = [color=#93c47d]0.3[/color] × leader's Leadership + [color=#93c47d]0.7[/color] × troop's skill. Each skill counts up to 300, so the share goes from 0 to 1.
-[color=#ffd966]Max bonus[/color] = [color=#93c47d]1.00[/color] (Maximum Boost Bonus Multiplier) × (1 + the leader's trait bonus for this boost).
-[color=#ffd966]Boost[/color] = 1 + Max bonus × Skill share. A 300 Leadership leader and a 300 skill troop give [color=#93c47d]×2.00[/color] before traits.
+   Every boost is built from the same three numbers (all settings at their defaults):
+[color=#ffd966]   Skill share[/color] = [color=#93c47d]0.3[/color] × leader's Leadership + [color=#93c47d]0.7[/color] × troop's skill. Each skill counts up to 300, so the share goes from 0 to 1.
+[color=#ffd966]   Max bonus[/color] = [color=#93c47d]1.00[/color] (Maximum Boost Bonus Multiplier) × (1 + the leader's trait bonus for this boost).
+[color=#ffd966]   Boost[/color] = 1 + Max bonus × Skill share. A 300 Leadership leader and a 300 skill troop give [color=#93c47d]×2.00[/color] before traits.
+   Leadership also decides how many followers hear the leader: 300 Leadership reaches all of them.
 
-[color=#6fa8dc]What each boost uses:[/color]
-[color=#ffd966]Attack Damage[/color] - troop's skill with the weapon in hand - damage × Boost.
-[color=#ffd966]Attack Speed[/color] - troop's skill with the weapon in hand - swing, thrust, aim and reload speed × Boost.
-[color=#ffd966]Defence[/color] - troop's One Handed with a shield, Athletics without - armor × Boost, the horse's armor too.
-[color=#ffd966]Movement Speed[/color] - troop's Riding when mounted, Athletics on foot - horse or running speed × Boost.
-[color=#ffd966]Morale[/color] - the leader's Charm instead of the troop's skill - morale gained = [color=#93c47d]25[/color] (Maximum Morale Gain, changed by Mercy) × (Boost - 1), never more than that maximum.
-[color=#ffd966]Health Regeneration[/color] - the leader's Medicine instead of the troop's skill - heals [color=#93c47d]2[/color] HP (changed by Mercy and Cautious) × Boost every [color=#93c47d]5[/color] seconds.
-Captains who are not heroes use their tier instead of Leadership, Charm and Medicine: tier 3 counts as 100, tier 6 as 200.
+[color=#6fa8dc][size=3]What each boost uses[/size][/color]
+[color=#ffd966]   Attack Damage[/color] - troop's skill with the weapon in hand - damage × Boost.
+[color=#ffd966]   Attack Speed[/color] - troop's skill with the weapon in hand - swing, thrust, aim and reload speed × Boost.
+[color=#ffd966]   Defence[/color] - troop's One Handed with a shield, Athletics without - armor × Boost, the horse's armor too.
+[color=#ffd966]   Movement Speed[/color] - troop's Riding when mounted, Athletics on foot - horse or running speed × Boost.
+[color=#ffd966]   Morale[/color] - the leader's Charm instead of the troop's skill - morale gained = [color=#93c47d]25[/color] (Maximum Morale Gain, changed by Mercy) × (Boost - 1), never more than that maximum.
+[color=#ffd966]   Health Regeneration[/color] - the leader's Medicine instead of the troop's skill - heals [color=#93c47d]2[/color] HP (changed by Mercy and Cautious) × Boost every [color=#93c47d]5[/color] seconds.
+   Captains who are not heroes use their tier instead of Leadership, Charm and Medicine: tier 3 counts as 100, tier 6 as 200.
 
-[color=#6fa8dc]Example: [/color][color=#ffd966]Derthert[/color] - Leadership [color=#93c47d]227[/color], Valor [color=#e06666]-1[/color], Calculating [color=#93c47d]+1[/color], Mercy [color=#93c47d]+1[/color] - uses the Attack Damage boost.
+[color=#6fa8dc][size=3]Example - Derthert[/size][/color]
+[color=#ffd966]   Derthert[/color] - Leadership [color=#93c47d]227[/color], Valor [color=#e06666]-1[/color], Calculating [color=#93c47d]+1[/color], Mercy [color=#93c47d]+1[/color] - uses the Attack Damage boost.
 [center][img]https://i.ibb.co/j92pX6qv/Nexus-Boost-Example.png[/img][/center]
-It reaches a [color=#ffd966]Vlandian Miles[/color] with a One Handed Spiked Battle Axe (One Handed [color=#93c47d]100[/color]).
-[color=#93c47d]1.[/color] Calculating +1: the AI chance to boost rises from 40% to 46%, and the boost lasts 30 × 1.15 = 34.5 seconds.
-[color=#93c47d]2.[/color] Max bonus: Valor -1 makes Attack Damage 15% weaker, Mercy +1 does nothing for it, so 1.00 × 0.85 = 0.85.
-[color=#93c47d]3.[/color] Skill share: 0.3 × 227/300 + 0.7 × 100/300 = 0.227 + 0.233 = 0.46.
-[color=#93c47d]4.[/color] Boost: 1 + 0.85 × 0.46 = [color=#93c47d]×1.39[/color] Attack Damage for this soldier.
-[color=#93c47d]5.[/color] Leadership 227 reaches 227/300 = [color=#93c47d]76%[/color] of Derthert's followers; the others get nothing.
-[i][color=#93c47d]And this is only Attack Damage... *sigh* ...but it's fun. ^^[/color][/i]
+   It reaches a [color=#ffd966]Vlandian Miles[/color] with a One Handed Spiked Battle Axe (One Handed [color=#93c47d]100[/color]).
+[color=#93c47d]   1.[/color] Calculating +1: the AI chance to boost rises from 40% to 46%, and the boost lasts 30 × 1.15 = 34.5 seconds.
+[color=#93c47d]   2.[/color] Max bonus: Valor -1 makes Attack Damage 15% weaker, Mercy +1 does nothing for it, so 1.00 × 0.85 = 0.85.
+[color=#93c47d]   3.[/color] Skill share: 0.3 × 227/300 + 0.7 × 100/300 = 0.227 + 0.233 = 0.46.
+[color=#93c47d]   4.[/color] Boost: 1 + 0.85 × 0.46 = [color=#93c47d]×1.39[/color] Attack Damage for this soldier.
+[color=#93c47d]   5.[/color] Leadership 227 reaches 227/300 = [color=#93c47d]76%[/color] of Derthert's followers; the others get nothing.
+[i][color=#93c47d]   And this is only Attack Damage... *sigh* ...but it's fun. ^^[/color][/i]
 
 [color=#ffff00][size=4]How does the AI decide to boost?[/size][/color]
-Every [color=#93c47d]20[/color] to [color=#93c47d]60[/color] seconds each AI general and captain looks at the battle, unless one of their own boosts is still running. A boost is a candidate when it has uses left, is off cooldown, is not already on the troops and its condition below is met. Each candidate then rolls the [color=#93c47d]40%[/color] AI chance (changed by Calculating), and one of the boosts that won is used.
-[color=#ffd966]Attack Damage, Attack Speed, Defence[/color] - an enemy formation is close: infantry [color=#93c47d]20[/color] m, cavalry [color=#93c47d]50[/color] m, archers and mounted archers [color=#93c47d]150[/color] m. A general also needs more than 40% archers or 30% mounted archers in the army for those two.
-[color=#ffd966]Movement Speed[/color] - the formation is moving and the nearest enemy is neither too close nor too far: infantry and cavalry [color=#93c47d]50-200[/color] m, archers [color=#93c47d]30-200[/color] m, mounted archers [color=#93c47d]50-300[/color] m.
-[color=#ffd966]Morale[/color] - average morale is [color=#93c47d]60[/color] or lower and no enemy is near: for a general every formation (except mounted archers) is [color=#93c47d]50[/color] m away, for a captain his formation is [color=#93c47d]100[/color] m away (mounted archers 50 m).
-[color=#ffd966]Health Regeneration[/color] - at least [color=#93c47d]20%[/color] of a formation is wounded and the nearest enemy (not counting mounted archers) is far: infantry and archers [color=#93c47d]150[/color] m, cavalry and mounted archers [color=#93c47d]100[/color] m.
-A general checks his biggest infantry and cavalry formations and his archer formations; a captain checks his own formation. Every distance is a setting.
-[i][color=#93c47d]Combined with the battle situation and different traits, this little decision system becomes quite a thrilling experience. :][/color][/i]
-
-[color=#ffff00][size=4]What's new in v1.5.7.1 (since v1.5.7.0)[/size][/color]
-[color=#93c47d]New: the boost wheel. Hold V (or D-pad right), point at a boost and release - no more cycling with B. It shows uses, cooldowns, how many troops a boost reaches and how strong it is.[/color]
-[color=#ffd966]Changed: the general of every team the AI leads is its leading lord - the kingdom's ruler, then an army leader, then the highest rank - not just the lord whose party started the battle.[/color]
-[color=#93c47d]Fixed: with Immersive Battlefields, formations in sieges, sally-outs and bandit battles, formations whose captain fell and formations where it picked you got no captain and no captain boosts.[/color]
-
-[color=#ffff00][size=4]Features[/size][/color]
-[color=#ffd966]Army generals and formation captains boost their troops in battle - the player and the AI alike.[/color]
-[color=#93c47d]Take control of another general or captain and you use that character's boosts; your own character, now led by the AI, keeps boosting by itself.[/color]
-[color=#ffd966]Boost wheel: hold a key, point at a boost, release - with mouse or controller, like the game's own cheer wheel.[/color]
-[color=#93c47d]The wheel shows uses, cooldowns, how many troops a boost reaches and how strong it is, and greys out what you can't use yet.[/color]
-[color=#ffd966]Six boosts: Attack Damage, Attack Speed, Defence, Movement Speed, Morale and Health Regeneration.[/color]
-[color=#93c47d]A troop can carry two boosts at once - one from the general and one from its captain - each with its own timer. The same boost never stacks twice.[/color]
-[color=#ffd966]Fully English-voiced shouts for male and female leaders when they boost and when they earn a new boost.[/color]
-[color=#93c47d]Troops answer with cheers and victory shouts - but skip the cheer when an enemy is within 5 m.[/color]
-[color=#ffd966]Leadership decides how many followers hear the leader: 300 Leadership reaches all of them.[/color]
-[color=#93c47d]Boost strength comes from the leader's Leadership and each troop's own skill, so every troop benefits differently.[/color]
-[color=#ffd966]Personality traits shape every boost - negative traits cost something but give a unique edge.[/color]
-[color=#93c47d]Cavalry benefits fully: horse armor and horse speed are boosted along with the rider.[/color]
-[color=#ffd966]Boost icons above every boosted troop's head, [/color][color=#ff3b3b]red[/color][color=#ffd966] for enemies. They shrink and fade with distance.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#93c47d]Boost uses are limited and grow with Leadership; older and more generous leaders start with more boosts.[/color]
-[color=#ffd966]Kills refill boost uses; killing an enemy hero refills more.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#93c47d]AI leaders read the battle before boosting: enemy distance, morale, wounded troops and army make-up.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#ffd966]Battle messages announce friendly and enemy AI boosts.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#93c47d]Every hero's encyclopedia page shows exactly how their boosts will perform.[/color]
-[color=#ffd966]Formations without a captain get one: Immersive Battlefields' captain when it has one, otherwise a hero or the highest-level troop - also in sieges and other battles Immersive Battlefields skips.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#93c47d]The general of every team the AI leads is its leading lord: the kingdom's ruler, then an army leader, then the highest rank.[/color]
-[color=#ffd966]Compatible with Realistic Battle Mod, Realistic Combat Mod, Immersive Battlefields, Serve as Soldier and All Heroes Are Visible In Battle.[/color]
-[color=#93c47d]Nearly everything is a setting: durations, cooldowns, power, trait strength, AI behavior, distances.[/color]
-[color=#ffd966]Works with or without Mod Configuration Menu.[/color]
-[color=#93c47d]Translations for 12 languages.[/color]
+   Every [color=#93c47d]20[/color] to [color=#93c47d]60[/color] seconds each AI general and captain looks at the battle, unless one of their own boosts is still running. A boost is a candidate when it has uses left, is off cooldown, is not already on the troops and its condition below is met. Each candidate then rolls the [color=#93c47d]40%[/color] AI chance (changed by Calculating), and one of the boosts that won is used.
+[color=#ffd966]   Attack Damage, Attack Speed, Defence[/color] - an enemy formation is close: infantry [color=#93c47d]20[/color] m, cavalry [color=#93c47d]50[/color] m, archers and mounted archers [color=#93c47d]150[/color] m. A general also needs more than 40% archers or 30% mounted archers in the army for those two.
+[color=#ffd966]   Movement Speed[/color] - the formation is moving and the nearest enemy is neither too close nor too far: infantry and cavalry [color=#93c47d]50-200[/color] m, archers [color=#93c47d]30-200[/color] m, mounted archers [color=#93c47d]50-300[/color] m.
+[color=#ffd966]   Morale[/color] - average morale is [color=#93c47d]60[/color] or lower and no enemy is near: for a general every formation (except mounted archers) is [color=#93c47d]50[/color] m away, for a captain his formation is [color=#93c47d]100[/color] m away (mounted archers 50 m).
+[color=#ffd966]   Health Regeneration[/color] - at least [color=#93c47d]20%[/color] of a formation is wounded and the nearest enemy (not counting mounted archers) is far: infantry and archers [color=#93c47d]150[/color] m, cavalry and mounted archers [color=#93c47d]100[/color] m.
+   A general checks his biggest infantry and cavalry formations and his archer formations; a captain checks his own formation. Every distance is a setting.
+[i][color=#93c47d]   Combined with the battle situation and different traits, this little decision system becomes quite a thrilling experience. :][/color][/i]
 
 [center][color=#6fa8dc][size=4]Additional languages included (no extra file needed)[/size][/color]
 Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日本語, 한국어, Polski, Русский, Español (LA), Türkçe
-简体中文 and 繁體中文 by [url=https://www.nexusmods.com/profile/Cartoonist57]Cartoonist57[/url], the others using copilot ai translation.
+简体中文 and 繁體中文 by [url=https://www.nexusmods.com/profile/Cartoonist57]Cartoonist57[/url], the others using AI translation.
 Want to translate or fix a translation? [color=#93c47d]You have the permission[/color].[/center]
 
 [color=#ffff00][size=4]Settings[/size][/color]
 [color=#6fa8dc]Main settings[/color]
-[color=#ffd966]Enable This Modification[/color] - default [color=#6aa84f]on[/color]
-[color=#ffd966]Boost Wheel Key[/color] - a key name, default [color=#f1c232]V[/color]
-[color=#ffd966]Boost Wheel Controller Button[/color] - a controller button name, default [color=#f1c232]ControllerLRight[/color] (D-pad right)
-[color=#ffd966]Boost Duration[/color] - 5 to 120 seconds, default [color=#93c47d]30[/color]
-[color=#ffd966]Boost Cooldown[/color] - 10 to 300 seconds, default [color=#93c47d]60[/color]
+[color=#ffd966]   Enable This Modification[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Boost Wheel Key[/color] - a key name, default [color=#f1c232]V[/color]
+[color=#ffd966]   Boost Wheel Controller Button[/color] - a controller button name, default [color=#f1c232]ControllerLRight[/color] (D-pad right)
+[color=#ffd966]   Boost Duration[/color] - 5 to 120 seconds, default [color=#93c47d]30[/color]
+[color=#ffd966]   Boost Cooldown[/color] - 10 to 300 seconds, default [color=#93c47d]60[/color]
 [color=#6fa8dc]AI Boosting[/color]
-[color=#ffd966]Enable AI Boosting[/color] - default [color=#6aa84f]on[/color]
-[color=#ffd966]Announce Friendly Boosts[/color] - default [color=#6aa84f]on[/color]
-[color=#ffd966]Announce Enemy Boosts[/color] - default [color=#e06666]off[/color]
-[color=#ffd966]AI Boost Decision Chance[/color] - 0 to 1, default [color=#93c47d]0.40[/color]
+[color=#ffd966]   Enable AI Boosting[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Announce Friendly Boosts[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Announce Enemy Boosts[/color] - default [color=#e06666]off[/color]
+[color=#ffd966]   AI Boost Decision Chance[/color] - 0 to 1, default [color=#93c47d]0.40[/color]
 [color=#6fa8dc]Personality (Traits)[/color]
-[color=#ffd966]Trait Influence Strength[/color] - 0 Off / 1 Subtle / 2 Moderate / 3 Strong, default [color=#93c47d]2[/color]
+[color=#ffd966]   Trait Influence Strength[/color] - 0 Off / 1 Subtle / 2 Moderate / 3 Strong, default [color=#93c47d]2[/color]
 [color=#6fa8dc]Boost Benefits[/color]
-[color=#ffd966]Maximum Morale Gain[/color] - 1 to 100, default [color=#93c47d]25[/color]
-[color=#ffd966]Health Regeneration Amount[/color] - 1 to 20 HP, default [color=#93c47d]2.0[/color]
-[color=#ffd966]Health Regeneration Interval[/color] - 1 to 30 seconds, default [color=#93c47d]5.0[/color]
-[color=#ffd966]Maximum Boost Bonus Multiplier[/color] - 0 to 3, default [color=#93c47d]1.00[/color] (up to +100% at full skill)
+[color=#ffd966]   Maximum Morale Gain[/color] - 1 to 100, default [color=#93c47d]25[/color]
+[color=#ffd966]   Health Regeneration Amount[/color] - 1 to 20 HP, default [color=#93c47d]2.0[/color]
+[color=#ffd966]   Health Regeneration Interval[/color] - 1 to 30 seconds, default [color=#93c47d]5.0[/color]
+[color=#ffd966]   Maximum Boost Bonus Multiplier[/color] - 0 to 3, default [color=#93c47d]1.00[/color] (up to +100% at full skill)
 [color=#6fa8dc]Boost Conditions: General[/color]
-[color=#ffd966]Skill Level for Maximum Boost[/color] - 50 to 500, default [color=#93c47d]300[/color]
+[color=#ffd966]   Skill Level for Maximum Boost[/color] - 50 to 500, default [color=#93c47d]300[/color]
 [color=#6fa8dc]Boost Conditions: Attack Damage, Attack Speed & Defence[/color] (AI only)
-[color=#ffd966]Enemy Distance[/color] (Infantry / Cavalry / Archers / Mounted Archers) - 5 to 500 m, defaults [color=#93c47d]20 / 50 / 150 / 150[/color]
-[color=#ffd966]Ranged Troop Ratio[/color] - 0 to 1, default [color=#93c47d]0.40[/color]
-[color=#ffd966]Mounted Archer Troop Ratio[/color] - 0 to 1, default [color=#93c47d]0.30[/color]
+[color=#ffd966]   Enemy Distance[/color] (Infantry / Cavalry / Archers / Mounted Archers) - 5 to 500 m, defaults [color=#93c47d]20 / 50 / 150 / 150[/color]
+[color=#ffd966]   Ranged Troop Ratio[/color] - 0 to 1, default [color=#93c47d]0.40[/color]
+[color=#ffd966]   Mounted Archer Troop Ratio[/color] - 0 to 1, default [color=#93c47d]0.30[/color]
 [color=#6fa8dc]Boost Conditions: Movement Speed[/color] (AI only)
-[color=#ffd966]Minimum Enemy Distance[/color] (Infantry / Cavalry / Archers / Mounted Archers) - 0 to 500 m, defaults [color=#93c47d]50 / 50 / 30 / 50[/color]
-[color=#ffd966]Enemy Radius[/color] (Infantry / Cavalry / Archers / Mounted Archers) - 50 to 2000 m, defaults [color=#93c47d]200 / 200 / 200 / 300[/color]
+[color=#ffd966]   Minimum Enemy Distance[/color] (Infantry / Cavalry / Archers / Mounted Archers) - 0 to 500 m, defaults [color=#93c47d]50 / 50 / 30 / 50[/color]
+[color=#ffd966]   Enemy Radius[/color] (Infantry / Cavalry / Archers / Mounted Archers) - 50 to 2000 m, defaults [color=#93c47d]200 / 200 / 200 / 300[/color]
 [color=#6fa8dc]Boost Conditions: Morale[/color] (AI only)
-[color=#ffd966]Morale Threshold[/color] - 20 to 100, default [color=#93c47d]60[/color]
-[color=#ffd966]General Safe Distance[/color] - 0 to 300 m, default [color=#93c47d]50[/color]
-[color=#ffd966]Captain Safe Distance[/color] (Infantry / Cavalry / Archers / Mounted Archers) - 0 to 300 m, defaults [color=#93c47d]100 / 100 / 100 / 50[/color]
+[color=#ffd966]   Morale Threshold[/color] - 20 to 100, default [color=#93c47d]60[/color]
+[color=#ffd966]   General Safe Distance[/color] - 0 to 300 m, default [color=#93c47d]50[/color]
+[color=#ffd966]   Captain Safe Distance[/color] (Infantry / Cavalry / Archers / Mounted Archers) - 0 to 300 m, defaults [color=#93c47d]100 / 100 / 100 / 50[/color]
 [color=#6fa8dc]Boost Conditions: Health Regeneration[/color] (AI only)
-[color=#ffd966]Wounded Troop Ratio[/color] - 0 to 0.6, default [color=#93c47d]0.20[/color]
-[color=#ffd966]Minimum Safe Distance[/color] (Infantry / Cavalry / Archers / Mounted Archers) - 0 to 300 m, defaults [color=#93c47d]150 / 100 / 150 / 100[/color]
+[color=#ffd966]   Wounded Troop Ratio[/color] - 0 to 0.6, default [color=#93c47d]0.20[/color]
+[color=#ffd966]   Minimum Safe Distance[/color] (Infantry / Cavalry / Archers / Mounted Archers) - 0 to 300 m, defaults [color=#93c47d]150 / 100 / 150 / 100[/color]
 [color=#6fa8dc]Boost Refills[/color]
-[color=#ffd966]Enable Boost Refills on Kill[/color] - default [color=#6aa84f]on[/color]
-[color=#ffd966]Kills Required for AI Refill[/color] - 1 to 20, default [color=#93c47d]1[/color]
-[color=#ffd966]Kills Required for Player Refill[/color] - 1 to 20, default [color=#93c47d]5[/color]
-[color=#ffd966]Max Uses Per Boost[/color] - 1 to 10, default [color=#93c47d]5[/color] (limits the uses from Leadership, before Generosity)
-[color=#ffd966]Announce AI Hero-Kill Refill[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Enable Boost Refills on Kill[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Kills Required for AI Refill[/color] - 1 to 20, default [color=#93c47d]1[/color]
+[color=#ffd966]   Kills Required for Player Refill[/color] - 1 to 20, default [color=#93c47d]5[/color]
+[color=#ffd966]   Max Uses Per Boost[/color] - 1 to 10, default [color=#93c47d]5[/color] (limits the uses from Leadership, before Generosity)
+[color=#ffd966]   Announce AI Hero-Kill Refill[/color] - default [color=#6aa84f]on[/color]
 [color=#6fa8dc]Formation Captain Assignment[/color]
-[color=#ffd966]Adopt Immersive Battlefields Captains[/color] - default [color=#6aa84f]on[/color]
-[color=#ffd966]Assign Fallback Formation Captains[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Adopt Immersive Battlefields Captains[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Assign Fallback Formation Captains[/color] - default [color=#6aa84f]on[/color]
 [color=#6fa8dc]Boost Icons[/color]
-[color=#ffd966]Enable Boost Icons[/color] - default [color=#6aa84f]on[/color]
-[color=#ffd966]Maximum Icon Opacity[/color] - 0.1 to 1, default [color=#93c47d]1.00[/color]
+[color=#ffd966]   Enable Boost Icons[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Maximum Icon Opacity[/color] - 0.1 to 1, default [color=#93c47d]1.00[/color]
 [color=#6fa8dc]Technical settings[/color]
-[color=#ffd966]Log for Player Only[/color] - default [color=#e06666]off[/color]
-[color=#ffd966]Infinite Boosts (Debug)[/color] - default [color=#e06666]off[/color] (for testing only)
-[color=#ffd966]Logging for debugging[/color] - default [color=#e06666]off[/color]
+[color=#ffd966]   Log for Player Only[/color] - default [color=#e06666]off[/color]
+[color=#ffd966]   Infinite Boosts (Debug)[/color] - default [color=#e06666]off[/color] (for testing only)
+[color=#ffd966]   Logging for debugging[/color] - default [color=#e06666]off[/color]
 
-[color=#6fa8dc]With Mod Configuration Menu:[/color] change them in game under [color=#ffd966]Options > Mod Options[/color]. Changes apply at once.
-[color=#6fa8dc]Without Mod Configuration Menu:[/color] open [color=#ffd966]Modules[/color]\[color=#f1c232]BattleBoosts[/color]\[color=#ffd966]ModConfiguration.xml[/color] in any text editor. The file is read every time a campaign is started or loaded. If it is deleted or broken, the mod creates a new one with the default values.
+[color=#6fa8dc]   With Mod Configuration Menu:[/color] change them in game under [color=#ffd966]Options > Mod Options[/color]. Changes apply at once.
+[color=#6fa8dc]   Without Mod Configuration Menu:[/color] open [color=#ffd966]Modules[/color]\[color=#f1c232]BattleBoosts[/color]\[color=#ffd966]ModConfiguration.xml[/color] in any text editor. The file is read every time a campaign or custom battle starts. If it is deleted or broken, the mod creates a new one with the default values.
 
 [color=#ffff00][size=4]Game versions[/size][/color]
-[color=#93c47d]1.5.7[/color], [color=#93c47d]1.4.8[/color] in the same download. The mod picks the right files for your game by itself.
+[color=#93c47d]   1.5.7[/color]. For 1.4.8, use the last version for it under "Old files".
 
 [color=#ffff00][size=4]Compatibility[/size][/color]
-Can be added/removed [color=#93c47d]anytime[/color].
-Does [color=#93c47d]not add data[/color] to save game files.
-Two small Harmony patches (keep boosts on troops when the game recalculates their stats, and pick the general of each team the AI leads); everything else uses mission events. With Realistic Battle Mod or Realistic Combat Mod installed, small extra patches make Defence and Attack Damage work with their combat.
-[color=#93c47d]Works with [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/791]Realistic Battle Mod[/url], [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11507]Realistic Combat Mod[/url] and [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/4633]Immersive Battlefields[/url]. Load [color=#ffd966]Battle Boosts[/color] after them. I use Realistic Combat Mod and Immersive Battlefields myself; their load order is in my [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11354]Vanilla Plus Modding Notes[/url].
-With [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/3242]Serve as Soldier[/url] a plain soldier is never made a captain: his formation's captain and the general boost him. As an officer he leads a formation and boosts it.
-[url=https://www.nexusmods.com/mountandblade2bannerlord/mods/9587]All Heroes Are Visible In Battle[/url] outlines every friendly general in cyan and every friendly captain, including the ones Battle Boosts appoints, in blue.
-The boost wheel shows in the middle of the screen only while you hold its key, so it stays out of the way of HUD mods like Ulfkarl's [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/7933]Stamina System[/url].
-This mod is a part of [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11354]Vanilla Plus Modding Notes[/url], so the [color=#93c47d]best compatibility[/color] is with [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/4924]Novus Bannerlord Launcher[/url]. I do not use the vanilla or BLSE launcher, Vortex or collections, so I cannot help with problems that only happen there, [color=#93c47d]sorry for that[/color].
+   Can be added/removed [color=#93c47d]anytime[/color].
+   Does [color=#93c47d]not add data[/color] to save game files.
+   Two small Harmony patches (keep boosts on troops when the game recalculates their stats, and pick the general of each team the AI leads); everything else uses mission events. With Realistic Battle Mod or Realistic Combat Mod installed, small extra patches make Defence and Attack Damage work with their combat.
+   Works with [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/791]Realistic Battle Mod[/url], [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11507]Realistic Combat Mod[/url] and [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/4633]Immersive Battlefields[/url]. Load [color=#ffd966]Battle Boosts[/color] after them. I use Realistic Combat Mod and Immersive Battlefields myself; their load order is in my [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11354]Vanilla Plus Modding Notes[/url].
+   Works with [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/3242]Serve as Soldier[/url]: a plain soldier is never made a captain, his formation's captain and the general boost him. As an officer he leads a formation and boosts it.
+   Works with [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/9587]All Heroes Are Visible In Battle[/url]: it outlines every friendly general in cyan and every friendly captain, including the ones Battle Boosts appoints, in blue.
+   The boost wheel shows in the middle of the screen only while you hold its key, so it stays out of the way of HUD mods like Ulfkarl's [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/7933]Stamina System[/url].
+   This mod is a part of [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11354]Vanilla Plus Modding Notes[/url], so the [color=#93c47d]best compatibility[/color] is with [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/4924]Novus Bannerlord Launcher[/url]. I do not use the vanilla or BLSE launcher, Vortex or collections, so I cannot help with problems that only happen there, [color=#93c47d]sorry for that[/color].
 
 [color=#ffff00][size=4]Requirements[/size][/color]
-[url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url] - [color=#e06666]required[/color].
-[url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2102]UIExtenderEx[/url] - [color=#e06666]required[/color].
-[url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url] - [color=#6aa84f]optional[/color], for changing the settings in game.
-War Sails - [color=#6aa84f]not needed[/color].
+[color=#e06666]   Required: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url]
+[color=#e06666]   Required: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2102]UIExtenderEx[/url]
+[color=#6aa84f]   Optional: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url], for changing the settings in game.
 
 [color=#ffff00][size=4]Installation[/size][/color]
-Updating? [color=#e06666]Delete the old mod folder first[/color], never overwrite it.
-Advisable to use [color=#ffd966]7zip[/color] to extract archive.
-Put it in [color=#ffd966]Mount & Blade II Bannerlord[/color]\[color=#f1c232]Modules[/color] folder.
-Enable the mod in the launcher. [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url], [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2102]UIExtenderEx[/url] (and [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url], if you use it) must be above it.
+   Updating? [color=#e06666]Delete the old mod folder first[/color], never overwrite it.
+   Advisable to use [color=#ffd966]7zip[/color] to extract archive.
+   Put it in [color=#ffd966]Mount & Blade II Bannerlord[/color]\[color=#f1c232]Modules[/color] folder.
+   Enable the mod in the launcher. [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url], [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2102]UIExtenderEx[/url] and [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url] (if you use it) must be above it.
 
 [color=#ffff00][size=4]Found a problem?[/size][/color]
-Generate a crash report link using [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] mod. How to do that the mini guide is here: [url=http://bannerlordmodding.lt/guides/how_to_report_a_crash/]How To Report A Crash[/url]
-Turn on [color=#ffd966]Logging for debugging[/color] in [color=#ffd966]MCM[/color] settings or [color=#ffd966]ModConfiguration.xml[/color] in mod folder, [color=#f6b26b]repeat the problem[/color], then attach the file from [color=#ffd966]Modules[/color]\[color=#f1c232]BattleBoosts[/color]\[color=#ffd966]logs[/color] to your [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] crash report.
+   Generate a crash report link using [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] mod. How to do that the mini guide is here: [url=http://bannerlordmodding.lt/guides/how_to_report_a_crash/]How To Report A Crash[/url]
+   Turn on [color=#ffd966]Logging for debugging[/color] in [color=#ffd966]MCM[/color] settings or [color=#ffd966]ModConfiguration.xml[/color] in mod folder, [color=#f6b26b]repeat the problem[/color], then attach the file from [color=#ffd966]Modules[/color]\[color=#f1c232]BattleBoosts[/color]\[color=#ffd966]logs[/color] to your [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] crash report.
 
 [color=#a4c2f4]General Credits:[/color]
-[url=https://www.nexusmods.com/profile/Cartoonist57]Cartoonist57[/url] for the Simplified and Traditional Chinese translations.
-[url=https://next.nexusmods.com/profile/LesserScholar]Lesser Scholar[/url] who made extensive [url=https://www.youtube.com/watch?v=tOziMRXJ7tM&list=PLzebdAxJeltRwfJ8jzsNolgHkRvLjoCRC]Artisan Workshop Mod Tutorial[/url].
-[url=https://next.nexusmods.com/profile/LitauenLitauen]LitauenLitauen[/url] for his priceless modding documentation at [url=http://bannerlordmodding.lt/]BannerlordModding.lt[/url].
-Mount & Blade Modding community [url=https://discord.gg/TGpNRpXGQq]Discord Channel[/url].
+   Thanks to [url=https://www.nexusmods.com/profile/Cartoonist57]Cartoonist57[/url] for the Simplified and Traditional Chinese translations.
+   Thanks to [url=https://next.nexusmods.com/profile/LesserScholar]Lesser Scholar[/url], who made the extensive [url=https://www.youtube.com/watch?v=tOziMRXJ7tM&list=PLzebdAxJeltRwfJ8jzsNolgHkRvLjoCRC]Artisan Workshop Mod Tutorial[/url].
+   Thanks to [url=https://next.nexusmods.com/profile/LitauenLitauen]LitauenLitauen[/url] for his priceless modding documentation at [url=http://bannerlordmodding.lt/]BannerlordModding.lt[/url].
+   Thanks to the Mount & Blade Modding community and its [url=https://discord.gg/TGpNRpXGQq]Discord Channel[/url].
 
 [color=#a4c2f4]Source On GitHub: [/color][url=https://github.com/tadastalalas/BattleBoosts]https://github.com/tadastalalas/BattleBoosts[/url]
 [color=#a4c2f4]Issues, Suggestions & Other Miscellaneous: [/color][url=https://discord.gg/NwS7yQgxvu]https://discord.gg/NwS7yQgxvu[/url]
